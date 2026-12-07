@@ -1,0 +1,2237 @@
+{
+  "protocol": "sightline-music-v2-free-timbre",
+  "status": "valid",
+  "score_100": 97.21795594,
+  "weights": {
+    "pitch": 0.25,
+    "onset": 0.25,
+    "duration": 0.15,
+    "attribution": 0.2,
+    "balance": 0.15
+  },
+  "alignment": "absolute sample timeline; no shifts or time warp",
+  "source_sha256": "46e20b339c47d0a745a8c8fbef95cba27e6db9496b3486db845f87c5d8a03e35",
+  "consistency": {
+    "code_replay_melody": {
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "rms_error": 0.0,
+      "max_allowed": 0.0001220703125,
+      "rms_allowed": 4.57763671875e-05,
+      "label": "melody"
+    },
+    "code_replay_bass": {
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "rms_error": 0.0,
+      "max_allowed": 0.0001220703125,
+      "rms_allowed": 4.57763671875e-05,
+      "label": "bass"
+    },
+    "code_replay_drums": {
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "rms_error": 0.0,
+      "max_allowed": 0.0001220703125,
+      "rms_allowed": 4.57763671875e-05,
+      "label": "drums"
+    },
+    "code_replay_mix": {
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "rms_error": 0.0,
+      "max_allowed": 0.0001220703125,
+      "rms_allowed": 4.57763671875e-05,
+      "label": "mix"
+    },
+    "stem_sum": {
+      "passed": true,
+      "max_absolute_error": 3.0517578125e-05,
+      "rms_error": 1.5337613278181547e-05,
+      "max_allowed": 0.0001220703125,
+      "rms_allowed": 4.57763671875e-05,
+      "label": "mix equals quantized stem sum"
+    },
+    "final_mux": {
+      "codec": "aac",
+      "duration": 10.0,
+      "sample_rate": 48000,
+      "channels": 2,
+      "passed": true,
+      "rms_error": 0.00033401836541601553,
+      "normalized_rms_error": 0.004149831490551682,
+      "cosine": 0.9999914103897626,
+      "max_nrmse": 0.2,
+      "min_cosine": 0.97
+    }
+  },
+  "components": {
+    "pitch": {
+      "score": 100.0,
+      "weight": 0.25,
+      "contribution": 25.0,
+      "symbolic_score": 100.0,
+      "acoustic_score": 100.0
+    },
+    "onset": {
+      "score": 95.23809524,
+      "weight": 0.25,
+      "contribution": 23.80952381,
+      "symbolic_score": 100.0,
+      "acoustic_score": 95.23809524
+    },
+    "duration": {
+      "score": 100.0,
+      "weight": 0.15,
+      "contribution": 15.0,
+      "symbolic_score": 100.0,
+      "acoustic_score": 100.0
+    },
+    "attribution": {
+      "score": 95.83333333,
+      "weight": 0.2,
+      "contribution": 19.166666666,
+      "symbolic_score": 100.0,
+      "acoustic_score": 95.83333333
+    },
+    "balance": {
+      "score": 94.94510307,
+      "weight": 0.15,
+      "contribution": 14.241765460870607
+    }
+  },
+  "matches": {
+    "melody": {
+      "reference_count": 15,
+      "candidate_count": 15,
+      "matched_count": 15,
+      "pairs": [
+        {
+          "reference_index": 0,
+          "candidate_index": 0,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "pitch": 64,
+            "onset": 0.0,
+            "duration": 0.535,
+            "velocity": 0.9,
+            "track": "melody",
+            "ordinal": 0,
+            "audible": true
+          },
+          "candidate": {
+            "pitch": 64,
+            "onset": 0,
+            "duration": 0.54,
+            "velocity": 0.96,
+            "track": "melody",
+            "ordinal": 0,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 1,
+          "candidate_index": 1,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "pitch": 64,
+            "onset": 0.625,
+            "duration": 0.535,
+            "velocity": 0.77,
+            "track": "melody",
+            "ordinal": 1,
+            "audible": true
+          },
+          "candidate": {
+            "pitch": 64,
+            "onset": 0.625,
+            "duration": 0.54,
+            "velocity": 0.82,
+            "track": "melody",
+            "ordinal": 1,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 2,
+          "candidate_index": 2,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "pitch": 65,
+            "onset": 1.25,
+            "duration": 0.535,
+            "velocity": 0.77,
+            "track": "melody",
+            "ordinal": 2,
+            "audible": true
+          },
+          "candidate": {
+            "pitch": 65,
+            "onset": 1.25,
+            "duration": 0.54,
+            "velocity": 0.82,
+            "track": "melody",
+            "ordinal": 2,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 3,
+          "candidate_index": 3,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "pitch": 67,
+            "onset": 1.875,
+            "duration": 0.535,
+            "velocity": 0.83,
+            "track": "melody",
+            "ordinal": 3,
+            "audible": true
+          },
+          "candidate": {
+            "pitch": 67,
+            "onset": 1.875,
+            "duration": 0.54,
+            "velocity": 0.885,
+            "track": "melody",
+            "ordinal": 3,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 4,
+          "candidate_index": 4,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "pitch": 67,
+            "onset": 2.5,
+            "duration": 0.535,
+            "velocity": 0.9,
+            "track": "melody",
+            "ordinal": 4,
+            "audible": true
+          },
+          "candidate": {
+            "pitch": 67,
+            "onset": 2.5,
+            "duration": 0.54,
+            "velocity": 0.96,
+            "track": "melody",
+            "ordinal": 4,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 5,
+          "candidate_index": 5,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "pitch": 65,
+            "onset": 3.125,
+            "duration": 0.535,
+            "velocity": 0.77,
+            "track": "melody",
+            "ordinal": 5,
+            "audible": true
+          },
+          "candidate": {
+            "pitch": 65,
+            "onset": 3.125,
+            "duration": 0.54,
+            "velocity": 0.82,
+            "track": "melody",
+            "ordinal": 5,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 6,
+          "candidate_index": 6,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "pitch": 64,
+            "onset": 3.75,
+            "duration": 0.535,
+            "velocity": 0.83,
+            "track": "melody",
+            "ordinal": 6,
+            "audible": true
+          },
+          "candidate": {
+            "pitch": 64,
+            "onset": 3.75,
+            "duration": 0.54,
+            "velocity": 0.885,
+            "track": "melody",
+            "ordinal": 6,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 7,
+          "candidate_index": 7,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "pitch": 62,
+            "onset": 4.375,
+            "duration": 0.535,
+            "velocity": 0.77,
+            "track": "melody",
+            "ordinal": 7,
+            "audible": true
+          },
+          "candidate": {
+            "pitch": 62,
+            "onset": 4.375,
+            "duration": 0.54,
+            "velocity": 0.82,
+            "track": "melody",
+            "ordinal": 7,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 8,
+          "candidate_index": 8,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "pitch": 60,
+            "onset": 5.0,
+            "duration": 0.535,
+            "velocity": 0.9,
+            "track": "melody",
+            "ordinal": 8,
+            "audible": true
+          },
+          "candidate": {
+            "pitch": 60,
+            "onset": 5,
+            "duration": 0.54,
+            "velocity": 0.96,
+            "track": "melody",
+            "ordinal": 8,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 9,
+          "candidate_index": 9,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "pitch": 60,
+            "onset": 5.625,
+            "duration": 0.535,
+            "velocity": 0.83,
+            "track": "melody",
+            "ordinal": 9,
+            "audible": true
+          },
+          "candidate": {
+            "pitch": 60,
+            "onset": 5.625,
+            "duration": 0.54,
+            "velocity": 0.885,
+            "track": "melody",
+            "ordinal": 9,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 10,
+          "candidate_index": 10,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "pitch": 62,
+            "onset": 6.25,
+            "duration": 0.535,
+            "velocity": 0.77,
+            "track": "melody",
+            "ordinal": 10,
+            "audible": true
+          },
+          "candidate": {
+            "pitch": 62,
+            "onset": 6.25,
+            "duration": 0.54,
+            "velocity": 0.82,
+            "track": "melody",
+            "ordinal": 10,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 11,
+          "candidate_index": 11,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "pitch": 64,
+            "onset": 6.875,
+            "duration": 0.535,
+            "velocity": 0.77,
+            "track": "melody",
+            "ordinal": 11,
+            "audible": true
+          },
+          "candidate": {
+            "pitch": 64,
+            "onset": 6.875,
+            "duration": 0.54,
+            "velocity": 0.82,
+            "track": "melody",
+            "ordinal": 11,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 12,
+          "candidate_index": 12,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "pitch": 62,
+            "onset": 7.5,
+            "duration": 0.8475,
+            "velocity": 0.9,
+            "track": "melody",
+            "ordinal": 12,
+            "audible": true
+          },
+          "candidate": {
+            "pitch": 62,
+            "onset": 7.5,
+            "duration": 0.85,
+            "velocity": 0.96,
+            "track": "melody",
+            "ordinal": 12,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 13,
+          "candidate_index": 13,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "pitch": 60,
+            "onset": 8.4375,
+            "duration": 0.2375,
+            "velocity": 0.77,
+            "track": "melody",
+            "ordinal": 13,
+            "audible": true
+          },
+          "candidate": {
+            "pitch": 60,
+            "onset": 8.4375,
+            "duration": 0.23,
+            "velocity": 0.82,
+            "track": "melody",
+            "ordinal": 13,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 14,
+          "candidate_index": 14,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "pitch": 60,
+            "onset": 8.75,
+            "duration": 1.16,
+            "velocity": 0.77,
+            "track": "melody",
+            "ordinal": 14,
+            "audible": true
+          },
+          "candidate": {
+            "pitch": 60,
+            "onset": 8.75,
+            "duration": 1.16,
+            "velocity": 0.82,
+            "track": "melody",
+            "ordinal": 14,
+            "audible": true
+          }
+        }
+      ]
+    },
+    "bass": {
+      "reference_count": 8,
+      "candidate_count": 8,
+      "matched_count": 8,
+      "pairs": [
+        {
+          "reference_index": 0,
+          "candidate_index": 0,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "pitch": 36,
+            "onset": 0.0,
+            "duration": 0.8575,
+            "velocity": 0.84,
+            "track": "bass",
+            "ordinal": 0,
+            "audible": true
+          },
+          "candidate": {
+            "pitch": 36,
+            "onset": 0,
+            "duration": 0.85,
+            "velocity": 0.86,
+            "track": "bass",
+            "ordinal": 0,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 1,
+          "candidate_index": 1,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "pitch": 43,
+            "onset": 1.25,
+            "duration": 0.8575,
+            "velocity": 0.7,
+            "track": "bass",
+            "ordinal": 1,
+            "audible": true
+          },
+          "candidate": {
+            "pitch": 43,
+            "onset": 1.25,
+            "duration": 0.85,
+            "velocity": 0.72,
+            "track": "bass",
+            "ordinal": 1,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 2,
+          "candidate_index": 2,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "pitch": 43,
+            "onset": 2.5,
+            "duration": 0.8575,
+            "velocity": 0.82,
+            "track": "bass",
+            "ordinal": 2,
+            "audible": true
+          },
+          "candidate": {
+            "pitch": 43,
+            "onset": 2.5,
+            "duration": 0.85,
+            "velocity": 0.84,
+            "track": "bass",
+            "ordinal": 2,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 3,
+          "candidate_index": 3,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "pitch": 38,
+            "onset": 3.75,
+            "duration": 0.8575,
+            "velocity": 0.69,
+            "track": "bass",
+            "ordinal": 3,
+            "audible": true
+          },
+          "candidate": {
+            "pitch": 38,
+            "onset": 3.75,
+            "duration": 0.85,
+            "velocity": 0.71,
+            "track": "bass",
+            "ordinal": 3,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 4,
+          "candidate_index": 4,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "pitch": 36,
+            "onset": 5.0,
+            "duration": 0.8575,
+            "velocity": 0.86,
+            "track": "bass",
+            "ordinal": 4,
+            "audible": true
+          },
+          "candidate": {
+            "pitch": 36,
+            "onset": 5,
+            "duration": 0.85,
+            "velocity": 0.88,
+            "track": "bass",
+            "ordinal": 4,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 5,
+          "candidate_index": 5,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "pitch": 43,
+            "onset": 6.25,
+            "duration": 0.8575,
+            "velocity": 0.72,
+            "track": "bass",
+            "ordinal": 5,
+            "audible": true
+          },
+          "candidate": {
+            "pitch": 43,
+            "onset": 6.25,
+            "duration": 0.85,
+            "velocity": 0.74,
+            "track": "bass",
+            "ordinal": 5,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 6,
+          "candidate_index": 6,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "pitch": 43,
+            "onset": 7.5,
+            "duration": 0.8575,
+            "velocity": 0.83,
+            "track": "bass",
+            "ordinal": 6,
+            "audible": true
+          },
+          "candidate": {
+            "pitch": 43,
+            "onset": 7.5,
+            "duration": 0.85,
+            "velocity": 0.85,
+            "track": "bass",
+            "ordinal": 6,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 7,
+          "candidate_index": 7,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "pitch": 36,
+            "onset": 8.75,
+            "duration": 1.01375,
+            "velocity": 0.89,
+            "track": "bass",
+            "ordinal": 7,
+            "audible": true
+          },
+          "candidate": {
+            "pitch": 36,
+            "onset": 8.75,
+            "duration": 1.03,
+            "velocity": 0.91,
+            "track": "bass",
+            "ordinal": 7,
+            "audible": true
+          }
+        }
+      ]
+    },
+    "drums": {
+      "reference_count": 48,
+      "candidate_count": 48,
+      "matched_count": 48,
+      "pairs": [
+        {
+          "reference_index": 0,
+          "candidate_index": 1,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 0.0,
+            "velocity": 0.55,
+            "track": "drums",
+            "ordinal": 0,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 0,
+            "velocity": 0.8,
+            "track": "drums",
+            "ordinal": 1,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 1,
+          "candidate_index": 0,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "kick",
+            "onset": 0.0,
+            "velocity": 0.82,
+            "track": "drums",
+            "ordinal": 1,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "kick",
+            "onset": 0,
+            "velocity": 0.92,
+            "track": "drums",
+            "ordinal": 0,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 2,
+          "candidate_index": 2,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 0.3125,
+            "velocity": 0.38,
+            "track": "drums",
+            "ordinal": 2,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 0.3125,
+            "velocity": 0.47,
+            "track": "drums",
+            "ordinal": 2,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 3,
+          "candidate_index": 4,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 0.625,
+            "velocity": 0.55,
+            "track": "drums",
+            "ordinal": 3,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 0.625,
+            "velocity": 0.47,
+            "track": "drums",
+            "ordinal": 4,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 4,
+          "candidate_index": 3,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "snare",
+            "onset": 0.625,
+            "velocity": 0.66,
+            "track": "drums",
+            "ordinal": 4,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "snare",
+            "onset": 0.625,
+            "velocity": 0.86,
+            "track": "drums",
+            "ordinal": 3,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 5,
+          "candidate_index": 5,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 0.9375,
+            "velocity": 0.38,
+            "track": "drums",
+            "ordinal": 5,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 0.9375,
+            "velocity": 0.47,
+            "track": "drums",
+            "ordinal": 5,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 6,
+          "candidate_index": 7,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 1.25,
+            "velocity": 0.55,
+            "track": "drums",
+            "ordinal": 6,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 1.25,
+            "velocity": 0.8,
+            "track": "drums",
+            "ordinal": 7,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 7,
+          "candidate_index": 6,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "kick",
+            "onset": 1.25,
+            "velocity": 0.66,
+            "track": "drums",
+            "ordinal": 7,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "kick",
+            "onset": 1.25,
+            "velocity": 0.73,
+            "track": "drums",
+            "ordinal": 6,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 8,
+          "candidate_index": 8,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 1.5625,
+            "velocity": 0.38,
+            "track": "drums",
+            "ordinal": 8,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 1.5625,
+            "velocity": 0.47,
+            "track": "drums",
+            "ordinal": 8,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 9,
+          "candidate_index": 10,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 1.875,
+            "velocity": 0.55,
+            "track": "drums",
+            "ordinal": 9,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 1.875,
+            "velocity": 0.47,
+            "track": "drums",
+            "ordinal": 10,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 10,
+          "candidate_index": 9,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "snare",
+            "onset": 1.875,
+            "velocity": 0.66,
+            "track": "drums",
+            "ordinal": 10,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "snare",
+            "onset": 1.875,
+            "velocity": 0.86,
+            "track": "drums",
+            "ordinal": 9,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 11,
+          "candidate_index": 11,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 2.1875,
+            "velocity": 0.38,
+            "track": "drums",
+            "ordinal": 11,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 2.1875,
+            "velocity": 0.47,
+            "track": "drums",
+            "ordinal": 11,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 12,
+          "candidate_index": 13,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 2.5,
+            "velocity": 0.55,
+            "track": "drums",
+            "ordinal": 12,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 2.5,
+            "velocity": 0.8,
+            "track": "drums",
+            "ordinal": 13,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 13,
+          "candidate_index": 12,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "kick",
+            "onset": 2.5,
+            "velocity": 0.82,
+            "track": "drums",
+            "ordinal": 13,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "kick",
+            "onset": 2.5,
+            "velocity": 0.89,
+            "track": "drums",
+            "ordinal": 12,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 14,
+          "candidate_index": 14,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 2.8125,
+            "velocity": 0.38,
+            "track": "drums",
+            "ordinal": 14,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 2.8125,
+            "velocity": 0.47,
+            "track": "drums",
+            "ordinal": 14,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 15,
+          "candidate_index": 16,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 3.125,
+            "velocity": 0.55,
+            "track": "drums",
+            "ordinal": 15,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 3.125,
+            "velocity": 0.47,
+            "track": "drums",
+            "ordinal": 16,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 16,
+          "candidate_index": 15,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "snare",
+            "onset": 3.125,
+            "velocity": 0.66,
+            "track": "drums",
+            "ordinal": 16,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "snare",
+            "onset": 3.125,
+            "velocity": 0.86,
+            "track": "drums",
+            "ordinal": 15,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 17,
+          "candidate_index": 17,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 3.4375,
+            "velocity": 0.38,
+            "track": "drums",
+            "ordinal": 17,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 3.4375,
+            "velocity": 0.47,
+            "track": "drums",
+            "ordinal": 17,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 18,
+          "candidate_index": 19,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 3.75,
+            "velocity": 0.55,
+            "track": "drums",
+            "ordinal": 18,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 3.75,
+            "velocity": 0.8,
+            "track": "drums",
+            "ordinal": 19,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 19,
+          "candidate_index": 18,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "kick",
+            "onset": 3.75,
+            "velocity": 0.66,
+            "track": "drums",
+            "ordinal": 19,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "kick",
+            "onset": 3.75,
+            "velocity": 0.74,
+            "track": "drums",
+            "ordinal": 18,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 20,
+          "candidate_index": 20,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 4.0625,
+            "velocity": 0.38,
+            "track": "drums",
+            "ordinal": 20,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 4.0625,
+            "velocity": 0.47,
+            "track": "drums",
+            "ordinal": 20,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 21,
+          "candidate_index": 22,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 4.375,
+            "velocity": 0.55,
+            "track": "drums",
+            "ordinal": 21,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 4.375,
+            "velocity": 0.47,
+            "track": "drums",
+            "ordinal": 22,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 22,
+          "candidate_index": 21,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "snare",
+            "onset": 4.375,
+            "velocity": 0.66,
+            "track": "drums",
+            "ordinal": 22,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "snare",
+            "onset": 4.375,
+            "velocity": 0.86,
+            "track": "drums",
+            "ordinal": 21,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 23,
+          "candidate_index": 23,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 4.6875,
+            "velocity": 0.38,
+            "track": "drums",
+            "ordinal": 23,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 4.6875,
+            "velocity": 0.47,
+            "track": "drums",
+            "ordinal": 23,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 24,
+          "candidate_index": 25,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 5.0,
+            "velocity": 0.55,
+            "track": "drums",
+            "ordinal": 24,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 5,
+            "velocity": 0.8,
+            "track": "drums",
+            "ordinal": 25,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 25,
+          "candidate_index": 24,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "kick",
+            "onset": 5.0,
+            "velocity": 0.82,
+            "track": "drums",
+            "ordinal": 25,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "kick",
+            "onset": 5,
+            "velocity": 0.93,
+            "track": "drums",
+            "ordinal": 24,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 26,
+          "candidate_index": 26,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 5.3125,
+            "velocity": 0.38,
+            "track": "drums",
+            "ordinal": 26,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 5.3125,
+            "velocity": 0.47,
+            "track": "drums",
+            "ordinal": 26,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 27,
+          "candidate_index": 28,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 5.625,
+            "velocity": 0.55,
+            "track": "drums",
+            "ordinal": 27,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 5.625,
+            "velocity": 0.47,
+            "track": "drums",
+            "ordinal": 28,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 28,
+          "candidate_index": 27,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "snare",
+            "onset": 5.625,
+            "velocity": 0.66,
+            "track": "drums",
+            "ordinal": 28,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "snare",
+            "onset": 5.625,
+            "velocity": 0.86,
+            "track": "drums",
+            "ordinal": 27,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 29,
+          "candidate_index": 29,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 5.9375,
+            "velocity": 0.38,
+            "track": "drums",
+            "ordinal": 29,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 5.9375,
+            "velocity": 0.47,
+            "track": "drums",
+            "ordinal": 29,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 30,
+          "candidate_index": 31,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 6.25,
+            "velocity": 0.55,
+            "track": "drums",
+            "ordinal": 30,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 6.25,
+            "velocity": 0.8,
+            "track": "drums",
+            "ordinal": 31,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 31,
+          "candidate_index": 30,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "kick",
+            "onset": 6.25,
+            "velocity": 0.66,
+            "track": "drums",
+            "ordinal": 31,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "kick",
+            "onset": 6.25,
+            "velocity": 0.73,
+            "track": "drums",
+            "ordinal": 30,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 32,
+          "candidate_index": 32,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 6.5625,
+            "velocity": 0.38,
+            "track": "drums",
+            "ordinal": 32,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 6.5625,
+            "velocity": 0.47,
+            "track": "drums",
+            "ordinal": 32,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 33,
+          "candidate_index": 34,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 6.875,
+            "velocity": 0.55,
+            "track": "drums",
+            "ordinal": 33,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 6.875,
+            "velocity": 0.47,
+            "track": "drums",
+            "ordinal": 34,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 34,
+          "candidate_index": 33,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "snare",
+            "onset": 6.875,
+            "velocity": 0.66,
+            "track": "drums",
+            "ordinal": 34,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "snare",
+            "onset": 6.875,
+            "velocity": 0.86,
+            "track": "drums",
+            "ordinal": 33,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 35,
+          "candidate_index": 35,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 7.1875,
+            "velocity": 0.38,
+            "track": "drums",
+            "ordinal": 35,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 7.1875,
+            "velocity": 0.47,
+            "track": "drums",
+            "ordinal": 35,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 36,
+          "candidate_index": 37,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 7.5,
+            "velocity": 0.55,
+            "track": "drums",
+            "ordinal": 36,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 7.5,
+            "velocity": 0.8,
+            "track": "drums",
+            "ordinal": 37,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 37,
+          "candidate_index": 36,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "kick",
+            "onset": 7.5,
+            "velocity": 0.82,
+            "track": "drums",
+            "ordinal": 37,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "kick",
+            "onset": 7.5,
+            "velocity": 0.89,
+            "track": "drums",
+            "ordinal": 36,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 38,
+          "candidate_index": 38,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 7.8125,
+            "velocity": 0.38,
+            "track": "drums",
+            "ordinal": 38,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 7.8125,
+            "velocity": 0.47,
+            "track": "drums",
+            "ordinal": 38,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 39,
+          "candidate_index": 40,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 8.125,
+            "velocity": 0.55,
+            "track": "drums",
+            "ordinal": 39,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 8.125,
+            "velocity": 0.47,
+            "track": "drums",
+            "ordinal": 40,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 40,
+          "candidate_index": 39,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "snare",
+            "onset": 8.125,
+            "velocity": 0.66,
+            "track": "drums",
+            "ordinal": 40,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "snare",
+            "onset": 8.125,
+            "velocity": 0.86,
+            "track": "drums",
+            "ordinal": 39,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 41,
+          "candidate_index": 41,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 8.4375,
+            "velocity": 0.38,
+            "track": "drums",
+            "ordinal": 41,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 8.4375,
+            "velocity": 0.47,
+            "track": "drums",
+            "ordinal": 41,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 42,
+          "candidate_index": 43,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 8.75,
+            "velocity": 0.55,
+            "track": "drums",
+            "ordinal": 42,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 8.75,
+            "velocity": 0.8,
+            "track": "drums",
+            "ordinal": 43,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 43,
+          "candidate_index": 42,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "kick",
+            "onset": 8.75,
+            "velocity": 0.66,
+            "track": "drums",
+            "ordinal": 43,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "kick",
+            "onset": 8.75,
+            "velocity": 0.82,
+            "track": "drums",
+            "ordinal": 42,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 44,
+          "candidate_index": 44,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 9.0625,
+            "velocity": 0.38,
+            "track": "drums",
+            "ordinal": 44,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 9.0625,
+            "velocity": 0.47,
+            "track": "drums",
+            "ordinal": 44,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 45,
+          "candidate_index": 46,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 9.375,
+            "velocity": 0.55,
+            "track": "drums",
+            "ordinal": 45,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 9.375,
+            "velocity": 0.47,
+            "track": "drums",
+            "ordinal": 46,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 46,
+          "candidate_index": 45,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "snare",
+            "onset": 9.375,
+            "velocity": 0.66,
+            "track": "drums",
+            "ordinal": 46,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "snare",
+            "onset": 9.375,
+            "velocity": 0.86,
+            "track": "drums",
+            "ordinal": 45,
+            "audible": true
+          }
+        },
+        {
+          "reference_index": 47,
+          "candidate_index": 47,
+          "onset_error_ms": 0.0,
+          "reference": {
+            "instrument": "hihat",
+            "onset": 9.6875,
+            "velocity": 0.38,
+            "track": "drums",
+            "ordinal": 47,
+            "audible": true
+          },
+          "candidate": {
+            "instrument": "hihat",
+            "onset": 9.6875,
+            "velocity": 0.47,
+            "track": "drums",
+            "ordinal": 47,
+            "audible": true
+          }
+        }
+      ]
+    }
+  },
+  "loudness": {
+    "melody": {
+      "score": 100.0,
+      "mean_abs_db_error_active": 0.37609452981328195,
+      "truth_rms": [
+        0.07416810600910566,
+        0.06822242922594507,
+        0.05531955349632857,
+        0.06070757576554677,
+        0.048637857722010715,
+        0.06346532467620966,
+        0.058345845893836554,
+        0.05600533684994238,
+        0.06550171553829742,
+        0.052383839643823926,
+        0.07413274790614591,
+        0.06828282822148347,
+        0.05521089492842666,
+        0.06082256370241833,
+        0.048584707300679826,
+        0.06839939136209239,
+        0.0629163030010292,
+        0.05389188566962793,
+        0.060814563451088065,
+        0.048610021264167684,
+        0.07417962083509912,
+        0.06820668474484129,
+        0.058200021493418776,
+        0.06555444216160201,
+        0.05240594312540833,
+        0.06344927518302484,
+        0.058373062670858275,
+        0.052914654683801514,
+        0.06070757576554677,
+        0.048637857722010715,
+        0.07416142490143399,
+        0.06822840062476081,
+        0.065678986187873,
+        0.05469249811847993,
+        0.055742869368092675,
+        0.06346474982778279,
+        0.05835451123498214,
+        0.05619924734012062,
+        0.05522345761574551,
+        0.046733885460356776
+      ],
+      "candidate_rms": [
+        0.07950603382627312,
+        0.06897754732396616,
+        0.06081575886695866,
+        0.06251980949426537,
+        0.050287169607464974,
+        0.06792820488666078,
+        0.05889561704160543,
+        0.0615603714541069,
+        0.06754167429825933,
+        0.05422965203870621,
+        0.07948049144012315,
+        0.06903928539916492,
+        0.060715026622695734,
+        0.06264064468300479,
+        0.05023381160757388,
+        0.07329461694287343,
+        0.06358855972522297,
+        0.05923507786782312,
+        0.06263392425650216,
+        0.05025850751422356,
+        0.07952591419759453,
+        0.0689613985623498,
+        0.0640340699213237,
+        0.06760069255068143,
+        0.054250965170817636,
+        0.06791146605655175,
+        0.058923160739279015,
+        0.05811078112290436,
+        0.06251980949426537,
+        0.050287169607464974,
+        0.079506082055882,
+        0.0689833045197251,
+        0.06523885452845456,
+        0.058180227633412365,
+        0.05863844008427669,
+        0.06792825134517794,
+        0.058904533489218314,
+        0.05573228452499412,
+        0.05448647090249877,
+        0.04706149080792892
+      ]
+    },
+    "bass": {
+      "score": 99.56641539142147,
+      "mean_abs_db_error_active": 0.5400217255034561,
+      "truth_rms": [
+        0.06461000885252752,
+        0.054236779695991014,
+        0.053335378477379534,
+        0.03798027430313463,
+        0.0,
+        0.053883267644912386,
+        0.04554683298211398,
+        0.04433795095869833,
+        0.031556234382566314,
+        0.0,
+        0.06312063865763932,
+        0.053354966542577396,
+        0.05193864147697677,
+        0.03696572204740847,
+        0.0,
+        0.05312219698037906,
+        0.04459237802692318,
+        0.04379348306652593,
+        0.03119119273276671,
+        0.0,
+        0.06614852000897747,
+        0.055527980383358606,
+        0.0546051744560681,
+        0.03888457171186451,
+        0.0,
+        0.05542280060409748,
+        0.04684819656707929,
+        0.045604602286788885,
+        0.03245770021007766,
+        0.0,
+        0.0638903277435011,
+        0.054005570110841436,
+        0.05257204297081144,
+        0.03741648436689613,
+        0.0,
+        0.06845589729497725,
+        0.05746519048937031,
+        0.05650992602881172,
+        0.05639449708018856,
+        0.020214658529397488
+      ],
+      "candidate_rms": [
+        0.05885940625380138,
+        0.05619746876378072,
+        0.05591569656506138,
+        0.0393910455126934,
+        0.0,
+        0.049092692740169294,
+        0.047408059716913066,
+        0.0466993776562278,
+        0.032893941764940676,
+        0.0,
+        0.05727482908246802,
+        0.05530958461004125,
+        0.05448256474020534,
+        0.03837640801517821,
+        0.0,
+        0.04859053038103452,
+        0.046437438466025216,
+        0.04614443843865803,
+        0.032519305214559334,
+        0.0,
+        0.060228400290093284,
+        0.057504591823274706,
+        0.057216001781562005,
+        0.04030714026183784,
+        0.0,
+        0.05045636015646168,
+        0.04872489521382366,
+        0.047996559984293086,
+        0.033807794547978685,
+        0.0,
+        0.057956778669258996,
+        0.0559678392634092,
+        0.055131136355670185,
+        0.038833216199312154,
+        0.0,
+        0.0622814345952515,
+        0.059464749617531225,
+        0.05916665787122064,
+        0.05900613471976641,
+        0.02718704562240262
+      ]
+    },
+    "drums": {
+      "score": 85.26889382599072,
+      "mean_abs_db_error_active": 2.2914553199423056,
+      "truth_rms": [
+        0.049118335030139716,
+        0.0030933832000707372,
+        0.018109316118315098,
+        0.00313689844491452,
+        5.0763096376663996e-05,
+        0.039620623975004425,
+        0.003070759035132929,
+        0.018109316118315098,
+        0.00313689844491452,
+        5.0763096376663996e-05,
+        0.049118335030139716,
+        0.0030933832000707372,
+        0.018109316118315098,
+        0.00313689844491452,
+        5.0763096376663996e-05,
+        0.039620623975004425,
+        0.003070759035132929,
+        0.018109316118315098,
+        0.00313689844491452,
+        5.0763096376663996e-05,
+        0.049118335030139716,
+        0.0030933832000707372,
+        0.018109316118315098,
+        0.00313689844491452,
+        5.0763096376663996e-05,
+        0.039620623975004425,
+        0.003070759035132929,
+        0.018109316118315098,
+        0.00313689844491452,
+        5.0763096376663996e-05,
+        0.049118335030139716,
+        0.0030933832000707372,
+        0.018109316118315098,
+        0.00313689844491452,
+        5.0763096376663996e-05,
+        0.039620623975004425,
+        0.003070759035132929,
+        0.018109316118315098,
+        0.00313689844491452,
+        5.0763096376663996e-05
+      ],
+      "candidate_rms": [
+        0.045725426095959566,
+        0.0014776216407403075,
+        0.0177053486896643,
+        0.002053449490067993,
+        5.329957123125302e-05,
+        0.03631937110255342,
+        0.001473359705806974,
+        0.017195586726724017,
+        0.0020259920887603596,
+        5.420343422748811e-05,
+        0.044238589014596104,
+        0.0015138089338414258,
+        0.017635386073127403,
+        0.0020565919639395146,
+        5.019074764349543e-05,
+        0.03680706292225001,
+        0.0014609198998429744,
+        0.01751987490738667,
+        0.002034906888092,
+        5.452677974395117e-05,
+        0.046214689300788495,
+        0.0015085525106072592,
+        0.017458261453750543,
+        0.002028304642626114,
+        5.285175528800107e-05,
+        0.03630450626024594,
+        0.0014213639411162677,
+        0.017534097349130588,
+        0.0020298259489511805,
+        5.2005764697681595e-05,
+        0.04423963868833604,
+        0.001546822565888693,
+        0.017590946014281447,
+        0.0020411103095826664,
+        5.343699677176486e-05,
+        0.04076711417473791,
+        0.001463148884965308,
+        0.01756359236381837,
+        0.002032548904823752,
+        5.359543316239794e-05
+      ]
+    }
+  },
+  "acoustic_evidence": {
+    "tracks": {
+      "melody": {
+        "pitch_support": 100.0,
+        "duration_support": 100.0,
+        "attack_support": 100.0,
+        "detected_onsets": [
+          0.0,
+          0.63,
+          1.25,
+          1.8800000000000001,
+          2.5,
+          3.13,
+          3.75,
+          4.38,
+          5.0,
+          5.63,
+          6.25,
+          6.88,
+          7.5,
+          8.44,
+          8.76
+        ],
+        "notes": [
+          {
+            "pitch": 64,
+            "onset": 0.0,
+            "duration": 0.535,
+            "interior_frames": 38,
+            "matched_frames": 38
+          },
+          {
+            "pitch": 64,
+            "onset": 0.625,
+            "duration": 0.535,
+            "interior_frames": 38,
+            "matched_frames": 38
+          },
+          {
+            "pitch": 65,
+            "onset": 1.25,
+            "duration": 0.535,
+            "interior_frames": 38,
+            "matched_frames": 38
+          },
+          {
+            "pitch": 67,
+            "onset": 1.875,
+            "duration": 0.535,
+            "interior_frames": 37,
+            "matched_frames": 37
+          },
+          {
+            "pitch": 67,
+            "onset": 2.5,
+            "duration": 0.535,
+            "interior_frames": 38,
+            "matched_frames": 38
+          },
+          {
+            "pitch": 65,
+            "onset": 3.125,
+            "duration": 0.535,
+            "interior_frames": 38,
+            "matched_frames": 38
+          },
+          {
+            "pitch": 64,
+            "onset": 3.75,
+            "duration": 0.535,
+            "interior_frames": 38,
+            "matched_frames": 38
+          },
+          {
+            "pitch": 62,
+            "onset": 4.375,
+            "duration": 0.535,
+            "interior_frames": 38,
+            "matched_frames": 38
+          },
+          {
+            "pitch": 60,
+            "onset": 5.0,
+            "duration": 0.535,
+            "interior_frames": 38,
+            "matched_frames": 38
+          },
+          {
+            "pitch": 60,
+            "onset": 5.625,
+            "duration": 0.535,
+            "interior_frames": 38,
+            "matched_frames": 38
+          },
+          {
+            "pitch": 62,
+            "onset": 6.25,
+            "duration": 0.535,
+            "interior_frames": 38,
+            "matched_frames": 38
+          },
+          {
+            "pitch": 64,
+            "onset": 6.875,
+            "duration": 0.535,
+            "interior_frames": 38,
+            "matched_frames": 38
+          },
+          {
+            "pitch": 62,
+            "onset": 7.5,
+            "duration": 0.8475,
+            "interior_frames": 69,
+            "matched_frames": 69
+          },
+          {
+            "pitch": 60,
+            "onset": 8.4375,
+            "duration": 0.2375,
+            "interior_frames": 15,
+            "matched_frames": 15
+          },
+          {
+            "pitch": 60,
+            "onset": 8.75,
+            "duration": 1.16,
+            "interior_frames": 100,
+            "matched_frames": 100
+          }
+        ],
+        "extra_active_frames": 0
+      },
+      "bass": {
+        "pitch_support": 100.0,
+        "duration_support": 100.0,
+        "attack_support": 100.0,
+        "detected_onsets": [
+          0.0,
+          1.25,
+          2.5,
+          3.7600000000000002,
+          5.01,
+          6.25,
+          7.5,
+          8.76
+        ],
+        "notes": [
+          {
+            "pitch": 36,
+            "onset": 0.0,
+            "duration": 0.8575,
+            "interior_frames": 70,
+            "matched_frames": 70
+          },
+          {
+            "pitch": 43,
+            "onset": 1.25,
+            "duration": 0.8575,
+            "interior_frames": 70,
+            "matched_frames": 70
+          },
+          {
+            "pitch": 43,
+            "onset": 2.5,
+            "duration": 0.8575,
+            "interior_frames": 70,
+            "matched_frames": 70
+          },
+          {
+            "pitch": 38,
+            "onset": 3.75,
+            "duration": 0.8575,
+            "interior_frames": 70,
+            "matched_frames": 70
+          },
+          {
+            "pitch": 36,
+            "onset": 5.0,
+            "duration": 0.8575,
+            "interior_frames": 70,
+            "matched_frames": 70
+          },
+          {
+            "pitch": 43,
+            "onset": 6.25,
+            "duration": 0.8575,
+            "interior_frames": 70,
+            "matched_frames": 70
+          },
+          {
+            "pitch": 43,
+            "onset": 7.5,
+            "duration": 0.8575,
+            "interior_frames": 70,
+            "matched_frames": 70
+          },
+          {
+            "pitch": 36,
+            "onset": 8.75,
+            "duration": 1.01375,
+            "interior_frames": 85,
+            "matched_frames": 85
+          }
+        ],
+        "extra_active_frames": 0
+      },
+      "kick": {
+        "band_attack_support": 100.0,
+        "detected_onsets": [
+          0.0,
+          0.62,
+          1.24,
+          1.87,
+          2.49,
+          3.12,
+          3.74,
+          4.37,
+          4.99,
+          5.62,
+          6.24,
+          6.87,
+          7.49,
+          8.120000000000001,
+          8.74,
+          9.370000000000001
+        ]
+      },
+      "snare": {
+        "band_attack_support": 100.0,
+        "detected_onsets": [
+          0.0,
+          0.62,
+          1.24,
+          1.87,
+          2.49,
+          3.12,
+          3.74,
+          4.37,
+          4.99,
+          5.62,
+          6.24,
+          6.87,
+          7.49,
+          8.120000000000001,
+          8.74,
+          9.370000000000001
+        ]
+      },
+      "hihat": {
+        "band_attack_support": 75.0,
+        "detected_onsets": [
+          0.0,
+          0.62,
+          0.93,
+          1.24,
+          1.87,
+          2.18,
+          2.49,
+          3.12,
+          3.43,
+          3.74,
+          4.37,
+          4.68,
+          4.99,
+          5.62,
+          5.93,
+          6.24,
+          6.87,
+          7.18,
+          7.49,
+          8.120000000000001,
+          8.43,
+          8.74,
+          9.370000000000001,
+          9.68
+        ]
+      }
+    },
+    "drum_attack_support": 85.71428571428571,
+    "method": "YIN absolute-pitch support, audible occupancy and independently detected broad-band attacks; no target timbre templates"
+  },
+  "declared_event_audio_support": {
+    "pitch": 100.0,
+    "onset": 95.23809523809524,
+    "duration": 100.0,
+    "attribution": 95.83333333333334
+  },
+  "reward": 0.9721795594,
+  "event_counts": {
+    "truth": {
+      "melody": 15,
+      "bass": 8,
+      "drums": 48
+    },
+    "candidate": {
+      "melody": 15,
+      "bass": 8,
+      "drums": 48
+    }
+  },
+  "artifacts_sha256": {
+    "audio/events.json": "3dd08421751174e850ba90082a803648c30ce4d2fe8f680693eb2591d6a6760d",
+    "audio/melody.wav": "4d9b06e3029cdfc368696c2c1fa90a627ad9ccd2415a448485aac52fc45da521",
+    "audio/bass.wav": "a57376eb3065567a0563cd4d643d0c47d3e71e5b4ddb732b816377e5702e461c",
+    "audio/drums.wav": "bbf1d1154f65d4db0cbe80a2e6e1d80c22a9304abac87534483376db59b32eb8",
+    "audio/mix.wav": "b90b73d35f4e7cdebf450e21f1e9b171eaecc3b335da13ea74ba2f586852b64a",
+    "output.mp4": "87ea8fd3b096940b736bcfe0f7b63a2d5b873748ea99e8278ad4bda03fa3ad51"
+  }
+}

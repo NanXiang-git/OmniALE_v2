@@ -1,0 +1,480 @@
+{
+  "schema_version": "omniale-eval-1",
+  "task_id": "sightline-music",
+  "task_revision": "2.0.0-free-synthesis-no-anchors",
+  "aggregation_revision": "visual85-audio15-v1",
+  "status": "invalid_submission",
+  "score": 0.0,
+  "score_100": 0.0,
+  "passed": null,
+  "pass_policy": "not_defined_per_specification",
+  "hard_gates": {
+    "required_deliverables": {
+      "passed": true,
+      "evidence": []
+    },
+    "no_symlinks": {
+      "passed": true,
+      "evidence": "Submission symlinks prohibited"
+    },
+    "size_limit": {
+      "passed": true,
+      "evidence": "Source and runtime assets <=512 MiB"
+    },
+    "parse_video": {
+      "passed": true,
+      "evidence": ""
+    },
+    "video_spec": {
+      "passed": true,
+      "evidence": {
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+            "profile": "High",
+            "codec_type": "video",
+            "codec_tag_string": "avc1",
+            "codec_tag": "0x31637661",
+            "width": 1920,
+            "height": 1080,
+            "coded_width": 1920,
+            "coded_height": 1080,
+            "closed_captions": 0,
+            "has_b_frames": 2,
+            "sample_aspect_ratio": "1:1",
+            "display_aspect_ratio": "16:9",
+            "pix_fmt": "yuvj420p",
+            "level": 40,
+            "color_range": "pc",
+            "color_space": "bt470bg",
+            "chroma_location": "center",
+            "refs": 1,
+            "is_avc": "true",
+            "nal_length_size": "4",
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "time_base": "1/90000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 900000,
+            "duration": "10.000000",
+            "bit_rate": "20551744",
+            "bits_per_raw_sample": "8",
+            "nb_frames": "300",
+            "disposition": {
+              "default": 1,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0
+            },
+            "tags": {
+              "language": "und",
+              "handler_name": "VideoHandler",
+              "vendor_id": "[0][0][0][0]"
+            }
+          }
+        ]
+      }
+    },
+    "mux_audio_spec": {
+      "passed": true,
+      "evidence": [
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_long_name": "AAC (Advanced Audio Coding)",
+          "profile": "LC",
+          "codec_type": "audio",
+          "codec_tag_string": "mp4a",
+          "codec_tag": "0x6134706d",
+          "sample_fmt": "fltp",
+          "sample_rate": "48000",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "bits_per_sample": 0,
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/48000",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 480000,
+          "duration": "10.000000",
+          "bit_rate": "229032",
+          "nb_frames": "470",
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0
+          },
+          "tags": {
+            "language": "und",
+            "handler_name": "SoundHandler",
+            "vendor_id": "[0][0][0][0]"
+          }
+        }
+      ]
+    },
+    "audio_non_silent": {
+      "passed": true,
+      "evidence": {
+        "melody": 0.060621993168240934,
+        "bass": 0.045887010323438934,
+        "drums": 0.021626334268695497,
+        "mix": 0.07971227926025909
+      }
+    },
+    "decode_frames": {
+      "passed": true,
+      "evidence": ""
+    },
+    "visual_nonblank": {
+      "passed": true,
+      "evidence": {
+        "sample_std": [
+          0.1790107545493181,
+          0.37866272225687586,
+          0.2588760601989645
+        ],
+        "minimum": 0.00392156862745098
+      }
+    },
+    "audio_code_replay": {
+      "passed": true,
+      "evidence": {
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 0.43987059593200684,
+        "network": "isolated",
+        "source_read_only": true
+      }
+    },
+    "audio_consistency": {
+      "passed": true,
+      "evidence": {
+        "reason": null,
+        "consistency": {
+          "code_replay_melody": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "melody"
+          },
+          "code_replay_bass": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "bass"
+          },
+          "code_replay_drums": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "drums"
+          },
+          "code_replay_mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "mix"
+          },
+          "stem_sum": {
+            "passed": true,
+            "max_absolute_error": 3.0517578125e-05,
+            "rms_error": 1.472031653964008e-05,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "mix equals quantized stem sum"
+          },
+          "final_mux": {
+            "codec": "aac",
+            "duration": 10.0,
+            "sample_rate": 48000,
+            "channels": 2,
+            "passed": true,
+            "rms_error": 0.004228354127997938,
+            "normalized_rms_error": 0.053045204167258116,
+            "cosine": 0.9985921335975644,
+            "max_nrmse": 0.2,
+            "min_cosine": 0.97
+          }
+        }
+      }
+    },
+    "audio_variant_execution": {
+      "passed": true,
+      "evidence": {
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 0.42900800704956055,
+        "network": "isolated",
+        "source_read_only": true
+      }
+    },
+    "audio_event_editability": {
+      "passed": true,
+      "evidence": {
+        "melody": {
+          "passed": true,
+          "max_absolute_error": 2.6245117187503886e-05,
+          "rms_error": 1.0667578914685012e-05,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "melody"
+        },
+        "bass": {
+          "passed": true,
+          "max_absolute_error": 2.6245117187503886e-05,
+          "rms_error": 9.432508472510296e-06,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "bass"
+        },
+        "drums": {
+          "passed": true,
+          "max_absolute_error": 2.6245117187503886e-05,
+          "rms_error": 7.731930957870425e-06,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "drums"
+        },
+        "mix": {
+          "passed": true,
+          "max_absolute_error": 2.6245117187517764e-05,
+          "rms_error": 1.076879939798587e-05,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "mix"
+        }
+      }
+    },
+    "audio_probe_execution": {
+      "passed": true,
+      "evidence": {
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 0.4281151294708252,
+        "network": "isolated",
+        "source_read_only": true
+      }
+    },
+    "audio_event_music_editability": {
+      "passed": true,
+      "evidence": {
+        "passed": true,
+        "checks": {
+          "pitched_notes_audible_at_declared_absolute_pitch": true,
+          "declared_note_gates_audible": true,
+          "declared_onsets_audible": true,
+          "drum_roles_have_expected_broad_frequency_attacks": true,
+          "all_tracks_audible": true,
+          "isolated_drum_role_spectra": true
+        },
+        "scores": {
+          "pitch": 100.0,
+          "onset": 100.0,
+          "duration": 100.0,
+          "attribution": 100.0
+        },
+        "evidence": {
+          "tracks": {
+            "melody": {
+              "pitch_support": 100.0,
+              "duration_support": 100.0,
+              "attack_support": 100.0,
+              "detected_onsets": [
+                0.74
+              ],
+              "notes": [
+                {
+                  "pitch": 67,
+                  "onset": 0.73,
+                  "duration": 0.62,
+                  "interior_frames": 46,
+                  "matched_frames": 46
+                }
+              ],
+              "extra_active_frames": 0
+            },
+            "bass": {
+              "pitch_support": 100.0,
+              "duration_support": 100.0,
+              "attack_support": 100.0,
+              "detected_onsets": [
+                2.17
+              ],
+              "notes": [
+                {
+                  "pitch": 43,
+                  "onset": 2.17,
+                  "duration": 0.91,
+                  "interior_frames": 75,
+                  "matched_frames": 75
+                }
+              ],
+              "extra_active_frames": 0
+            },
+            "kick": {
+              "band_attack_support": 100.0,
+              "detected_onsets": [
+                4.09,
+                5.19
+              ]
+            },
+            "snare": {
+              "band_attack_support": 100.0,
+              "detected_onsets": [
+                4.09,
+                5.19
+              ]
+            },
+            "hihat": {
+              "band_attack_support": 100.0,
+              "detected_onsets": [
+                5.19,
+                6.29
+              ]
+            }
+          },
+          "drum_attack_support": 100.0,
+          "method": "YIN absolute-pitch support, audible occupancy and independently detected broad-band attacks; no target timbre templates"
+        },
+        "track_rms": {
+          "melody": 0.00873722638150206,
+          "bass": 0.010319721993622228,
+          "drums": 0.005795081524635387
+        },
+        "drum_role_spectra": [
+          {
+            "instrument": "kick",
+            "low_fraction": 0.9999751460465127,
+            "body_fraction": 0.9999780531784643,
+            "high_fraction": 1.9215452891366874e-06,
+            "passed": true
+          },
+          {
+            "instrument": "snare",
+            "low_fraction": 0.0859929472685126,
+            "body_fraction": 0.09105729682910021,
+            "high_fraction": 0.749788090793088,
+            "passed": true
+          },
+          {
+            "instrument": "hihat",
+            "low_fraction": 5.599168970334417e-07,
+            "body_fraction": 0.0002488103672075319,
+            "high_fraction": 0.8326784759779913,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "audio_empty_execution": {
+      "passed": true,
+      "evidence": {
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 0.3297717571258545,
+        "network": "isolated",
+        "source_read_only": true
+      }
+    },
+    "audio_event_deletion": {
+      "passed": true,
+      "evidence": {
+        "melody": 0.0,
+        "bass": 0.0,
+        "drums": 0.0,
+        "mix": 0.0
+      }
+    },
+    "visual_native_valid": {
+      "passed": true,
+      "evidence": null
+    },
+    "visible_annotated_objects": {
+      "passed": true,
+      "evidence": {
+        "present_objects": 47
+      }
+    },
+    "source_frame_render_0": {
+      "passed": true,
+      "evidence": {
+        "cache_hit": true,
+        "trusted_manifest_sha256": "36cca56e7a3bcf3cdee9d1b02cd91e16e2af35deb9fc1d9c1e0b4c2832f3c333"
+      }
+    },
+    "source_frame_render_1": {
+      "passed": true,
+      "evidence": {
+        "cache_hit": true,
+        "trusted_manifest_sha256": "36cca56e7a3bcf3cdee9d1b02cd91e16e2af35deb9fc1d9c1e0b4c2832f3c333"
+      }
+    },
+    "source_frame_render_2": {
+      "passed": true,
+      "evidence": {
+        "cache_hit": true,
+        "trusted_manifest_sha256": "36cca56e7a3bcf3cdee9d1b02cd91e16e2af35deb9fc1d9c1e0b4c2832f3c333"
+      }
+    },
+    "source_video_binding": {
+      "passed": false,
+      "evidence": [
+        {
+          "frame": 0,
+          "rgb_mae": 0.010449659081739691,
+          "tolerance": 0.025,
+          "passed": true
+        },
+        {
+          "frame": 149,
+          "rgb_mae": 0.15656176684922943,
+          "tolerance": 0.025,
+          "passed": false
+        },
+        {
+          "frame": 299,
+          "rgb_mae": 0.16083527936637618,
+          "tolerance": 0.025,
+          "passed": false
+        }
+      ]
+    }
+  },
+  "components": {},
+  "formal_gpu_container_validated": false,
+  "reason": "source_video_binding: [{'frame': 0, 'rgb_mae': 0.010449659081739691, 'tolerance': 0.025, 'passed': True}, {'frame': 149, 'rgb_mae': 0.15656176684922943, 'tolerance': 0.025, 'passed': False}, {'frame': 299, 'rgb_mae': 0.16083527936637618, 'tolerance': 0.025, 'passed': False}]",
+  "seconds": 10.420763492584229
+}

@@ -1,0 +1,52 @@
+schema_version: omniale-rubric-1
+task_id: sightline-music
+revision: 2.0.0-free-synthesis-no-anchors
+scoring_revision: visual85-audio15-v1
+passed: null
+pass_policy: not_defined_per_specification
+status: prelabeled
+judge: null
+layers:
+  hard_gates:
+    failure_score: 0
+    infrastructure_failure: unscored
+    requirements:
+      - required_deliverables
+      - no_symlinks
+      - size_limit_src_public_512MiB
+      - video_h264_1920x1080_30fps_300frames_10s
+      - mux_aac_48khz_stereo
+      - audio_each_stem_and_mix_rms_above_0.00001
+      - visual_nonblank_sample_std_above_0.0039215686
+      - isolated_audio_code_replay
+      - audio_render_responds_to_gain_pitch_timing_drum_and_deletion_probes
+      - self_written_audio_replay_stem_sum_and_final_mux_consistency
+      - visual_native_valid
+      - at_least_one_visible_annotated_object
+      - independent_source_video_binding_rgb_mae_at_most_0.025
+  objective:
+    visual:
+      weight: 0.85
+      protocol: gt-film-annotated-v1-with-global-class-identity-v2
+      quality_protocol: reconstruction-four-attributes-v2
+      quality_formula_unchanged: true
+      identity_policy_changed: true
+    audio:
+      weight: 0.15
+      protocol: sightline-music-v2-free-timbre
+      components:
+        pitch: 0.25
+        onset: 0.25
+        duration: 0.15
+        attribution: 0.20
+        balance: 0.15
+  checklist:
+    weight: 0
+    reason: All scored criteria use deterministic measurements; human review is admission sign-off, not a fabricated model judge.
+calibration:
+  reference: reference_solution
+  partial: audio_onsets_shifted_300ms
+  single_modality: visual_only_and_audio_only
+  empty: empty_shell
+  human_judge_agreement: not_applicable_no_model_judge
+formal_gpu_container_validation: pending

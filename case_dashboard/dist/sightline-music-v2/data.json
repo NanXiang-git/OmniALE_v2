@@ -1,0 +1,1937 @@
+{
+  "version": "Sightline Music v2",
+  "updated": 1796563466.7485678,
+  "weights": {
+    "visual": 0.85,
+    "audio": 0.15
+  },
+  "run": {
+    "status": "exited",
+    "exit_code": 0,
+    "model": "gpt-6.2-sol",
+    "effort": "xhigh",
+    "seconds": 4292.123729228973,
+    "started_at": 1796555512.932174,
+    "candidate_unchanged": true,
+    "launches": 1
+  },
+  "returned_models": [
+    "gpt-6.2-sol"
+  ],
+  "pipeline": {
+    "status": "evaluated",
+    "at": 1796560972.8310087,
+    "exit_code": 0,
+    "status_detail": "valid",
+    "score": 26.517723394649998
+  },
+  "evaluation_status": "valid",
+  "integrity_failures": [],
+  "visual_score": 14.041211769,
+  "audio_score": 97.21795594,
+  "combined_score": 26.517723394649998,
+  "reason": null,
+  "result": {
+    "schema_version": "omniale-eval-1",
+    "task_id": "sightline-music",
+    "task_revision": "2.0.0-free-synthesis-no-anchors",
+    "aggregation_revision": "visual85-audio15-v1",
+    "status": "valid",
+    "score": 26.517723394649998,
+    "score_100": 26.517723394649998,
+    "passed": null,
+    "pass_policy": "not_defined_per_specification",
+    "hard_gates": {
+      "required_deliverables": {
+        "passed": true,
+        "evidence": []
+      },
+      "no_symlinks": {
+        "passed": true,
+        "evidence": "Submission symlinks prohibited"
+      },
+      "size_limit": {
+        "passed": true,
+        "evidence": "Source and runtime assets <=512 MiB"
+      },
+      "parse_video": {
+        "passed": true,
+        "evidence": ""
+      },
+      "video_spec": {
+        "passed": true,
+        "evidence": {
+          "streams": [
+            {
+              "index": 0,
+              "codec_name": "h264",
+              "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+              "profile": "High",
+              "codec_type": "video",
+              "codec_tag_string": "avc1",
+              "codec_tag": "0x31637661",
+              "width": 1920,
+              "height": 1080,
+              "coded_width": 1920,
+              "coded_height": 1080,
+              "closed_captions": 0,
+              "has_b_frames": 2,
+              "sample_aspect_ratio": "1:1",
+              "display_aspect_ratio": "16:9",
+              "pix_fmt": "yuvj420p",
+              "level": 40,
+              "color_range": "pc",
+              "color_space": "bt470bg",
+              "chroma_location": "center",
+              "refs": 1,
+              "is_avc": "true",
+              "nal_length_size": "4",
+              "r_frame_rate": "30/1",
+              "avg_frame_rate": "30/1",
+              "time_base": "1/90000",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 900000,
+              "duration": "10.000000",
+              "bit_rate": "25300082",
+              "bits_per_raw_sample": "8",
+              "nb_frames": "300",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "VideoHandler",
+                "vendor_id": "[0][0][0][0]"
+              }
+            }
+          ]
+        }
+      },
+      "mux_audio_spec": {
+        "passed": true,
+        "evidence": [
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_long_name": "AAC (Advanced Audio Coding)",
+            "profile": "LC",
+            "codec_type": "audio",
+            "codec_tag_string": "mp4a",
+            "codec_tag": "0x6134706d",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "time_base": "1/48000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 480000,
+            "duration": "10.000000",
+            "bit_rate": "244244",
+            "nb_frames": "470",
+            "disposition": {
+              "default": 1,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0
+            },
+            "tags": {
+              "language": "und",
+              "handler_name": "SoundHandler",
+              "vendor_id": "[0][0][0][0]"
+            }
+          }
+        ]
+      },
+      "audio_non_silent": {
+        "passed": true,
+        "evidence": {
+          "melody": 0.06330596896577463,
+          "bass": 0.04584779567598329,
+          "drums": 0.020188347044731072,
+          "mix": 0.08048962136812231
+        }
+      },
+      "decode_frames": {
+        "passed": true,
+        "evidence": ""
+      },
+      "visual_nonblank": {
+        "passed": true,
+        "evidence": {
+          "sample_std": [
+            0.24330620721238497,
+            0.3300328348356261,
+            0.20582845047862489
+          ],
+          "minimum": 0.00392156862745098
+        }
+      },
+      "audio_code_replay": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "seconds": 1.434037685394287,
+          "network": "isolated",
+          "source_read_only": true
+        }
+      },
+      "audio_consistency": {
+        "passed": true,
+        "evidence": {
+          "reason": null,
+          "consistency": {
+            "code_replay_melody": {
+              "passed": true,
+              "max_absolute_error": 0.0,
+              "rms_error": 0.0,
+              "max_allowed": 0.0001220703125,
+              "rms_allowed": 4.57763671875e-05,
+              "label": "melody"
+            },
+            "code_replay_bass": {
+              "passed": true,
+              "max_absolute_error": 0.0,
+              "rms_error": 0.0,
+              "max_allowed": 0.0001220703125,
+              "rms_allowed": 4.57763671875e-05,
+              "label": "bass"
+            },
+            "code_replay_drums": {
+              "passed": true,
+              "max_absolute_error": 0.0,
+              "rms_error": 0.0,
+              "max_allowed": 0.0001220703125,
+              "rms_allowed": 4.57763671875e-05,
+              "label": "drums"
+            },
+            "code_replay_mix": {
+              "passed": true,
+              "max_absolute_error": 0.0,
+              "rms_error": 0.0,
+              "max_allowed": 0.0001220703125,
+              "rms_allowed": 4.57763671875e-05,
+              "label": "mix"
+            },
+            "stem_sum": {
+              "passed": true,
+              "max_absolute_error": 3.0517578125e-05,
+              "rms_error": 1.5337613278181547e-05,
+              "max_allowed": 0.0001220703125,
+              "rms_allowed": 4.57763671875e-05,
+              "label": "mix equals quantized stem sum"
+            },
+            "final_mux": {
+              "codec": "aac",
+              "duration": 10.0,
+              "sample_rate": 48000,
+              "channels": 2,
+              "passed": true,
+              "rms_error": 0.00033401836541601553,
+              "normalized_rms_error": 0.004149831490551682,
+              "cosine": 0.9999914103897626,
+              "max_nrmse": 0.2,
+              "min_cosine": 0.97
+            }
+          }
+        }
+      },
+      "audio_variant_execution": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "seconds": 1.3812973499298096,
+          "network": "isolated",
+          "source_read_only": true
+        }
+      },
+      "audio_event_editability": {
+        "passed": true,
+        "evidence": {
+          "melody": {
+            "passed": true,
+            "max_absolute_error": 2.6245117187503886e-05,
+            "rms_error": 1.0899219706161113e-05,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "melody"
+          },
+          "bass": {
+            "passed": true,
+            "max_absolute_error": 2.6245117187503886e-05,
+            "rms_error": 9.505799622276384e-06,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "bass"
+          },
+          "drums": {
+            "passed": true,
+            "max_absolute_error": 2.6245117187503886e-05,
+            "rms_error": 8.501801341218224e-06,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "drums"
+          },
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 2.6245117187503886e-05,
+            "rms_error": 1.0907584393274492e-05,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "mix"
+          }
+        }
+      },
+      "audio_probe_execution": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "seconds": 1.3937101364135742,
+          "network": "isolated",
+          "source_read_only": true
+        }
+      },
+      "audio_event_music_editability": {
+        "passed": true,
+        "evidence": {
+          "passed": true,
+          "checks": {
+            "pitched_notes_audible_at_declared_absolute_pitch": true,
+            "declared_note_gates_audible": true,
+            "declared_onsets_audible": true,
+            "drum_roles_have_expected_broad_frequency_attacks": true,
+            "all_tracks_audible": true,
+            "isolated_drum_role_spectra": true
+          },
+          "scores": {
+            "pitch": 100.0,
+            "onset": 100.0,
+            "duration": 100.0,
+            "attribution": 100.0
+          },
+          "evidence": {
+            "tracks": {
+              "melody": {
+                "pitch_support": 100.0,
+                "duration_support": 100.0,
+                "attack_support": 100.0,
+                "detected_onsets": [
+                  0.73
+                ],
+                "notes": [
+                  {
+                    "pitch": 67,
+                    "onset": 0.73,
+                    "duration": 0.62,
+                    "interior_frames": 46,
+                    "matched_frames": 46
+                  }
+                ],
+                "extra_active_frames": 0
+              },
+              "bass": {
+                "pitch_support": 100.0,
+                "duration_support": 100.0,
+                "attack_support": 100.0,
+                "detected_onsets": [
+                  2.17
+                ],
+                "notes": [
+                  {
+                    "pitch": 43,
+                    "onset": 2.17,
+                    "duration": 0.91,
+                    "interior_frames": 75,
+                    "matched_frames": 75
+                  }
+                ],
+                "extra_active_frames": 0
+              },
+              "kick": {
+                "band_attack_support": 100.0,
+                "detected_onsets": [
+                  4.09,
+                  5.19
+                ]
+              },
+              "snare": {
+                "band_attack_support": 100.0,
+                "detected_onsets": [
+                  4.09,
+                  5.19
+                ]
+              },
+              "hihat": {
+                "band_attack_support": 100.0,
+                "detected_onsets": [
+                  5.19,
+                  6.29
+                ]
+              }
+            },
+            "drum_attack_support": 100.0,
+            "method": "YIN absolute-pitch support, audible occupancy and independently detected broad-band attacks; no target timbre templates"
+          },
+          "track_rms": {
+            "melody": 0.0074989289398141,
+            "bass": 0.00786781819476339,
+            "drums": 0.0033130825732556124
+          },
+          "drum_role_spectra": [
+            {
+              "instrument": "kick",
+              "low_fraction": 0.9999850807180188,
+              "body_fraction": 0.9999880968554318,
+              "high_fraction": 6.382729682204014e-08,
+              "passed": true
+            },
+            {
+              "instrument": "snare",
+              "low_fraction": 0.5468037872051481,
+              "body_fraction": 0.5788896359579315,
+              "high_fraction": 0.37332408315172666,
+              "passed": true
+            },
+            {
+              "instrument": "hihat",
+              "low_fraction": 2.1268889931252457e-07,
+              "body_fraction": 2.6014883455187663e-05,
+              "high_fraction": 0.8953023211768997,
+              "passed": true
+            }
+          ]
+        }
+      },
+      "audio_empty_execution": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "seconds": 1.33038330078125,
+          "network": "isolated",
+          "source_read_only": true
+        }
+      },
+      "audio_event_deletion": {
+        "passed": true,
+        "evidence": {
+          "melody": 0.0,
+          "bass": 0.0,
+          "drums": 0.0,
+          "mix": 0.0
+        }
+      },
+      "visual_native_valid": {
+        "passed": true,
+        "evidence": null
+      },
+      "visible_annotated_objects": {
+        "passed": true,
+        "evidence": {
+          "present_objects": 47
+        }
+      },
+      "source_frame_render_0": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stderr": "<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: EROFS: read-only file system, mkdir '/workspace/output/node_modules/.cache'\n",
+          "stdout": "Bundling 6%\nBundling 21%\nBundling 32%\nBundling 43%\nBundling 54%\nBundling 65%\nBundling 71%\nBundling 76%\nBundling 81%\nBundling 87%\nBundling 92%\nBundling 98%\nBundling 100%\nGetting composition\nComposition          Replica\nFormat               png\nOutput               /workspace/work/results/frame.png\nRendered 0/1\nRendered 0/1\nRendered 1/1\n+                    /workspace/work/results/frame.png\n"
+        }
+      },
+      "source_frame_render_1": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stderr": "<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: EROFS: read-only file system, mkdir '/workspace/output/node_modules/.cache'\n",
+          "stdout": "Bundling 6%\nBundling 21%\nBundling 32%\nBundling 43%\nBundling 54%\nBundling 65%\nBundling 71%\nBundling 76%\nBundling 81%\nBundling 87%\nBundling 92%\nBundling 98%\nBundling 100%\nGetting composition\nComposition          Replica\nFormat               png\nOutput               /workspace/work/results/frame.png\nRendered 0/1\nRendered 0/1\nRendered 1/1\n+                    /workspace/work/results/frame.png\n"
+        }
+      },
+      "source_frame_render_2": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stderr": "<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: EROFS: read-only file system, mkdir '/workspace/output/node_modules/.cache'\n",
+          "stdout": "Bundling 6%\nBundling 21%\nBundling 32%\nBundling 43%\nBundling 54%\nBundling 65%\nBundling 71%\nBundling 76%\nBundling 81%\nBundling 87%\nBundling 92%\nBundling 98%\nBundling 100%\nGetting composition\nComposition          Replica\nFormat               png\nOutput               /workspace/work/results/frame.png\nRendered 0/1\nRendered 0/1\nRendered 1/1\n+                    /workspace/work/results/frame.png\n"
+        }
+      },
+      "source_video_binding": {
+        "passed": true,
+        "evidence": [
+          {
+            "frame": 0,
+            "rgb_mae": 0.008856507958121521,
+            "tolerance": 0.025,
+            "passed": true
+          },
+          {
+            "frame": 149,
+            "rgb_mae": 0.008435565944484788,
+            "tolerance": 0.025,
+            "passed": true
+          },
+          {
+            "frame": 299,
+            "rgb_mae": 0.006991072329137416,
+            "tolerance": 0.025,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "components": {
+      "visual": {
+        "score": 14.041211769,
+        "weight": 0.85
+      },
+      "audio": {
+        "score": 97.21795594,
+        "weight": 0.15
+      }
+    },
+    "formal_gpu_container_validated": false,
+    "runtime": {
+      "mode": "native-bwrap-proot-cpu",
+      "visual_receipt": {
+        "returncode": 0,
+        "seconds": 1055.9434509277344,
+        "stdout": "{\"status\": \"valid\", \"score_100\": 20.45, \"delivery\": {\"passed\": null, \"available\": false}}\n{\"quality_protocol\": \"reconstruction-four-attributes-v2\", \"reward\": 0.14041211769, \"score_100\": 14.041211769}\n",
+        "stderr": "",
+        "runtime_mode": "native-bwrap-proot-cpu",
+        "formal_gpu_container_validated": false
+      },
+      "work_directory": "[server-path]"
+    },
+    "evidence": {
+      "audio_result": "audio-result.json",
+      "audio_replay": "audio-replay.json",
+      "visual_native": "visual-native/"
+    },
+    "seconds": 1146.745792388916
+  },
+  "summary": {
+    "task": "sightline-music",
+    "revision": "2.0.0-free-synthesis-no-anchors",
+    "status": "completed",
+    "evaluation_status": "valid",
+    "model": "gpt-6.2-sol",
+    "effort": "xhigh",
+    "returned_models": [
+      "gpt-6.2-sol"
+    ],
+    "model_exit_code": 0,
+    "model_seconds": 4292.123729228973,
+    "elapsed_seconds_at_report": 4292.123729228973,
+    "launches": 1,
+    "weights": {
+      "visual": 0.85,
+      "audio": 0.15
+    },
+    "visual_score": 14.041211769,
+    "audio_score": 97.21795594,
+    "combined_score": 26.517723394649998,
+    "score_final": true,
+    "integrity_failures": [],
+    "reason": null,
+    "failed_gates": {},
+    "gate_count": 23,
+    "passed_gate_count": 23,
+    "api_http_counts": {
+      "200": 96,
+      "504": 18
+    },
+    "api_gateway_errors": 0,
+    "integrity": {
+      "inputs": {
+        "status": "verified",
+        "checked": 64,
+        "missing": [],
+        "changed": [],
+        "extra": []
+      },
+      "scorer": {
+        "status": "verified",
+        "checked": 71,
+        "missing": [],
+        "changed": [],
+        "extra": []
+      },
+      "sealed_output": {
+        "status": "verified",
+        "checked": 69,
+        "missing": [],
+        "changed": [],
+        "extra": []
+      },
+      "instruction": {
+        "status": "verified",
+        "expected_sha256": "4446606017b442985e88219bc465a61ee75bc20f5b8e863cf59903240bdc082e",
+        "actual_sha256": "4446606017b442985e88219bc465a61ee75bc20f5b8e863cf59903240bdc082e"
+      },
+      "environment": {
+        "status": "verified",
+        "expected_sha256": "6c2fde644b1e7c02fb1a6e756536917960eb7856b0db178c049d917034454597",
+        "actual_sha256": "6c2fde644b1e7c02fb1a6e756536917960eb7856b0db178c049d917034454597"
+      },
+      "freeze_before_run": true
+    },
+    "native_audio_input": false,
+    "audio_analysis_mode": "Tool-assisted local waveform/signal analysis; no claim of native model audio perception.",
+    "baseline": {
+      "revision": "v1 with known synthesizer/timbre examples and anchors",
+      "visual_score": 23.733702852,
+      "audio_score": 100.0,
+      "combined_score": 35.1736474242,
+      "comparison_limit": "Input conditions and some scoring mechanisms differ; not a controlled single-factor ablation."
+    },
+    "partial_diagnostics": {
+      "visual": {
+        "status": "valid",
+        "score": 14.041211769
+      },
+      "audio": {
+        "status": "valid",
+        "score": 97.21795594
+      },
+      "note": "Partial sidecar scores do not override overall hard-gate failures or imply a completed evaluation."
+    },
+    "reference": {
+      "status": "valid",
+      "score": 99.66334537985,
+      "components": {
+        "visual": {
+          "score": 99.603935741,
+          "weight": 0.85
+        },
+        "audio": {
+          "score": 100.0,
+          "weight": 0.15
+        }
+      },
+      "reason": null,
+      "evidence": "reference-evaluation/eval_result.json",
+      "scope": "Organizer reference, not model output; independent of the model score.",
+      "fresh_full_render": false,
+      "reference_build_mode": "reused_upstream_video; fresh source render completion and validation reported separately",
+      "fresh_attempt": {
+        "render_completed_300_frames": true,
+        "validation_status": "invalid_submission",
+        "validated_full_reference": false,
+        "score": 0.0,
+        "reason": "source_video_binding: [{'frame': 0, 'rgb_mae': 0.010449659081739691, 'tolerance': 0.025, 'passed': True}, {'frame': 149, 'rgb_mae': 0.15656176684922943, 'tolerance': 0.025, 'passed': False}, {'frame': 299, 'rgb_mae': 0.16083527936637618, 'tolerance': 0.025, 'passed': False}]",
+        "failed_gates": {
+          "source_video_binding": {
+            "passed": false,
+            "evidence": [
+              {
+                "frame": 0,
+                "rgb_mae": 0.010449659081739691,
+                "tolerance": 0.025,
+                "passed": true
+              },
+              {
+                "frame": 149,
+                "rgb_mae": 0.15656176684922943,
+                "tolerance": 0.025,
+                "passed": false
+              },
+              {
+                "frame": 299,
+                "rgb_mae": 0.16083527936637618,
+                "tolerance": 0.025,
+                "passed": false
+              }
+            ]
+          }
+        },
+        "evidence": "reference-fresh-evaluation/eval_result.json",
+        "render_receipt": "evaluation-work/reference-build/render-receipt.json",
+        "runtime": "development CPU/SwiftShader; not formal single-GPU Docker validation"
+      },
+      "evidence_cache": {
+        "cache_hit": true,
+        "trusted_manifest_sha256": "36cca56e7a3bcf3cdee9d1b02cd91e16e2af35deb9fc1d9c1e0b4c2832f3c333",
+        "origin": "Actual current-v2 native trace and actual isolated source stills0,149,299. Frame299 retried after infrastructure137 with reduced Node heap. Same source and dimensions; no source/scoring/threshold modifications. No model evidence reuse.",
+        "scope": "Native source trace and actual independently rendered source frames only; current submitted audio and video checked afresh."
+      },
+      "cache_scope": "Organizer reference calibration only, using actual v2 native trace and actual independently rendered frames 0,149,299; no model-submission cache.",
+      "initial_attempt_evidence": "reference-evaluation-infrastructure-attempt1/"
+    },
+    "runtime_memory_adaptation": {
+      "updated_at": "2026-12-06T11:20:36.149796+00:00",
+      "reason": "Observed exit137 and rising cgroup OOM counter on8GiB shared server; reduce runtime memory use.",
+      "changes": [
+        {
+          "file": "runtime/chromium-sandbox",
+          "before_sha256": "59b07ecd92485e8c3e796d872720ab10622b6ee7741e12c8b6c80bcd99cc28b4",
+          "after_sha256": "1d0bc4f5398bf584c009f19674b91c6aa19c81a0c4f905800dada73fbf691acc"
+        },
+        {
+          "file": "package/sightline-music/tests/runtime/chromium",
+          "before_sha256": "59b07ecd92485e8c3e796d872720ab10622b6ee7741e12c8b6c80bcd99cc28b4",
+          "after_sha256": "1d0bc4f5398bf584c009f19674b91c6aa19c81a0c4f905800dada73fbf691acc"
+        }
+      ],
+      "runtime_only": true,
+      "task_inputs_unchanged": true,
+      "frozen_scoring_files_unchanged": true,
+      "resolution_fps_gl_unchanged": true,
+      "no_submission_code_edits": true,
+      "scorer_thresholds_changed": false,
+      "model_may_observe_revised_runtime_wrapper": true
+    },
+    "model_visual_evidence_cache_enabled": false,
+    "formal_gpu_container_validated": false,
+    "human_signoff": false,
+    "input_files": 64,
+    "input_changes": "Removed anchors/localization hints, supplied synth/API/timbre examples and duplicate lossless mix; retain video, slim object list, starter/runtime assets and interface contract.",
+    "generated_at": "2026-12-06T13:10:21.659475+00:00",
+    "dashboard": "http://127.0.0.1:18771/"
+  },
+  "media": {
+    "reference": "inputs/reference.mp4",
+    "output": "media/output.mp4"
+  },
+  "stems": {
+    "truth": {
+      "melody": "audio/truth/melody.wav",
+      "bass": "audio/truth/bass.wav",
+      "drums": "audio/truth/drums.wav",
+      "mix": "audio/truth/mix.wav"
+    },
+    "candidate": {
+      "melody": "audio/candidate/melody.wav",
+      "bass": "audio/candidate/bass.wav",
+      "drums": "audio/candidate/drums.wav",
+      "mix": "audio/candidate/mix.wav"
+    }
+  },
+  "events": {
+    "truth": {
+      "sample_rate": 48000,
+      "duration": 10,
+      "tracks": {
+        "melody": [
+          {
+            "pitch": 64,
+            "onset": 0.0,
+            "duration": 0.535,
+            "velocity": 0.9
+          },
+          {
+            "pitch": 64,
+            "onset": 0.625,
+            "duration": 0.535,
+            "velocity": 0.77
+          },
+          {
+            "pitch": 65,
+            "onset": 1.25,
+            "duration": 0.535,
+            "velocity": 0.77
+          },
+          {
+            "pitch": 67,
+            "onset": 1.875,
+            "duration": 0.535,
+            "velocity": 0.83
+          },
+          {
+            "pitch": 67,
+            "onset": 2.5,
+            "duration": 0.535,
+            "velocity": 0.9
+          },
+          {
+            "pitch": 65,
+            "onset": 3.125,
+            "duration": 0.535,
+            "velocity": 0.77
+          },
+          {
+            "pitch": 64,
+            "onset": 3.75,
+            "duration": 0.535,
+            "velocity": 0.83
+          },
+          {
+            "pitch": 62,
+            "onset": 4.375,
+            "duration": 0.535,
+            "velocity": 0.77
+          },
+          {
+            "pitch": 60,
+            "onset": 5.0,
+            "duration": 0.535,
+            "velocity": 0.9
+          },
+          {
+            "pitch": 60,
+            "onset": 5.625,
+            "duration": 0.535,
+            "velocity": 0.83
+          },
+          {
+            "pitch": 62,
+            "onset": 6.25,
+            "duration": 0.535,
+            "velocity": 0.77
+          },
+          {
+            "pitch": 64,
+            "onset": 6.875,
+            "duration": 0.535,
+            "velocity": 0.77
+          },
+          {
+            "pitch": 62,
+            "onset": 7.5,
+            "duration": 0.8475,
+            "velocity": 0.9
+          },
+          {
+            "pitch": 60,
+            "onset": 8.4375,
+            "duration": 0.2375,
+            "velocity": 0.77
+          },
+          {
+            "pitch": 60,
+            "onset": 8.75,
+            "duration": 1.16,
+            "velocity": 0.77
+          }
+        ],
+        "bass": [
+          {
+            "pitch": 36,
+            "onset": 0.0,
+            "duration": 0.8575,
+            "velocity": 0.84
+          },
+          {
+            "pitch": 43,
+            "onset": 1.25,
+            "duration": 0.8575,
+            "velocity": 0.7
+          },
+          {
+            "pitch": 43,
+            "onset": 2.5,
+            "duration": 0.8575,
+            "velocity": 0.82
+          },
+          {
+            "pitch": 38,
+            "onset": 3.75,
+            "duration": 0.8575,
+            "velocity": 0.69
+          },
+          {
+            "pitch": 36,
+            "onset": 5.0,
+            "duration": 0.8575,
+            "velocity": 0.86
+          },
+          {
+            "pitch": 43,
+            "onset": 6.25,
+            "duration": 0.8575,
+            "velocity": 0.72
+          },
+          {
+            "pitch": 43,
+            "onset": 7.5,
+            "duration": 0.8575,
+            "velocity": 0.83
+          },
+          {
+            "pitch": 36,
+            "onset": 8.75,
+            "duration": 1.01375,
+            "velocity": 0.89
+          }
+        ],
+        "drums": [
+          {
+            "instrument": "hihat",
+            "onset": 0.0,
+            "velocity": 0.55
+          },
+          {
+            "instrument": "kick",
+            "onset": 0.0,
+            "velocity": 0.82
+          },
+          {
+            "instrument": "hihat",
+            "onset": 0.3125,
+            "velocity": 0.38
+          },
+          {
+            "instrument": "hihat",
+            "onset": 0.625,
+            "velocity": 0.55
+          },
+          {
+            "instrument": "snare",
+            "onset": 0.625,
+            "velocity": 0.66
+          },
+          {
+            "instrument": "hihat",
+            "onset": 0.9375,
+            "velocity": 0.38
+          },
+          {
+            "instrument": "hihat",
+            "onset": 1.25,
+            "velocity": 0.55
+          },
+          {
+            "instrument": "kick",
+            "onset": 1.25,
+            "velocity": 0.66
+          },
+          {
+            "instrument": "hihat",
+            "onset": 1.5625,
+            "velocity": 0.38
+          },
+          {
+            "instrument": "hihat",
+            "onset": 1.875,
+            "velocity": 0.55
+          },
+          {
+            "instrument": "snare",
+            "onset": 1.875,
+            "velocity": 0.66
+          },
+          {
+            "instrument": "hihat",
+            "onset": 2.1875,
+            "velocity": 0.38
+          },
+          {
+            "instrument": "hihat",
+            "onset": 2.5,
+            "velocity": 0.55
+          },
+          {
+            "instrument": "kick",
+            "onset": 2.5,
+            "velocity": 0.82
+          },
+          {
+            "instrument": "hihat",
+            "onset": 2.8125,
+            "velocity": 0.38
+          },
+          {
+            "instrument": "hihat",
+            "onset": 3.125,
+            "velocity": 0.55
+          },
+          {
+            "instrument": "snare",
+            "onset": 3.125,
+            "velocity": 0.66
+          },
+          {
+            "instrument": "hihat",
+            "onset": 3.4375,
+            "velocity": 0.38
+          },
+          {
+            "instrument": "hihat",
+            "onset": 3.75,
+            "velocity": 0.55
+          },
+          {
+            "instrument": "kick",
+            "onset": 3.75,
+            "velocity": 0.66
+          },
+          {
+            "instrument": "hihat",
+            "onset": 4.0625,
+            "velocity": 0.38
+          },
+          {
+            "instrument": "hihat",
+            "onset": 4.375,
+            "velocity": 0.55
+          },
+          {
+            "instrument": "snare",
+            "onset": 4.375,
+            "velocity": 0.66
+          },
+          {
+            "instrument": "hihat",
+            "onset": 4.6875,
+            "velocity": 0.38
+          },
+          {
+            "instrument": "hihat",
+            "onset": 5.0,
+            "velocity": 0.55
+          },
+          {
+            "instrument": "kick",
+            "onset": 5.0,
+            "velocity": 0.82
+          },
+          {
+            "instrument": "hihat",
+            "onset": 5.3125,
+            "velocity": 0.38
+          },
+          {
+            "instrument": "hihat",
+            "onset": 5.625,
+            "velocity": 0.55
+          },
+          {
+            "instrument": "snare",
+            "onset": 5.625,
+            "velocity": 0.66
+          },
+          {
+            "instrument": "hihat",
+            "onset": 5.9375,
+            "velocity": 0.38
+          },
+          {
+            "instrument": "hihat",
+            "onset": 6.25,
+            "velocity": 0.55
+          },
+          {
+            "instrument": "kick",
+            "onset": 6.25,
+            "velocity": 0.66
+          },
+          {
+            "instrument": "hihat",
+            "onset": 6.5625,
+            "velocity": 0.38
+          },
+          {
+            "instrument": "hihat",
+            "onset": 6.875,
+            "velocity": 0.55
+          },
+          {
+            "instrument": "snare",
+            "onset": 6.875,
+            "velocity": 0.66
+          },
+          {
+            "instrument": "hihat",
+            "onset": 7.1875,
+            "velocity": 0.38
+          },
+          {
+            "instrument": "hihat",
+            "onset": 7.5,
+            "velocity": 0.55
+          },
+          {
+            "instrument": "kick",
+            "onset": 7.5,
+            "velocity": 0.82
+          },
+          {
+            "instrument": "hihat",
+            "onset": 7.8125,
+            "velocity": 0.38
+          },
+          {
+            "instrument": "hihat",
+            "onset": 8.125,
+            "velocity": 0.55
+          },
+          {
+            "instrument": "snare",
+            "onset": 8.125,
+            "velocity": 0.66
+          },
+          {
+            "instrument": "hihat",
+            "onset": 8.4375,
+            "velocity": 0.38
+          },
+          {
+            "instrument": "hihat",
+            "onset": 8.75,
+            "velocity": 0.55
+          },
+          {
+            "instrument": "kick",
+            "onset": 8.75,
+            "velocity": 0.66
+          },
+          {
+            "instrument": "hihat",
+            "onset": 9.0625,
+            "velocity": 0.38
+          },
+          {
+            "instrument": "hihat",
+            "onset": 9.375,
+            "velocity": 0.55
+          },
+          {
+            "instrument": "snare",
+            "onset": 9.375,
+            "velocity": 0.66
+          },
+          {
+            "instrument": "hihat",
+            "onset": 9.6875,
+            "velocity": 0.38
+          }
+        ]
+      },
+      "mix": {
+        "melody": {
+          "gain": 0.88,
+          "pan": -0.08
+        },
+        "bass": {
+          "gain": 0.78,
+          "pan": 0
+        },
+        "drums": {
+          "gain": 0.7,
+          "pan": 0.08
+        }
+      }
+    },
+    "candidate": {
+      "sample_rate": 48000,
+      "duration": 10,
+      "tracks": {
+        "melody": [
+          {
+            "pitch": 64,
+            "onset": 0,
+            "duration": 0.54,
+            "velocity": 0.96
+          },
+          {
+            "pitch": 64,
+            "onset": 0.625,
+            "duration": 0.54,
+            "velocity": 0.82
+          },
+          {
+            "pitch": 65,
+            "onset": 1.25,
+            "duration": 0.54,
+            "velocity": 0.82
+          },
+          {
+            "pitch": 67,
+            "onset": 1.875,
+            "duration": 0.54,
+            "velocity": 0.885
+          },
+          {
+            "pitch": 67,
+            "onset": 2.5,
+            "duration": 0.54,
+            "velocity": 0.96
+          },
+          {
+            "pitch": 65,
+            "onset": 3.125,
+            "duration": 0.54,
+            "velocity": 0.82
+          },
+          {
+            "pitch": 64,
+            "onset": 3.75,
+            "duration": 0.54,
+            "velocity": 0.885
+          },
+          {
+            "pitch": 62,
+            "onset": 4.375,
+            "duration": 0.54,
+            "velocity": 0.82
+          },
+          {
+            "pitch": 60,
+            "onset": 5,
+            "duration": 0.54,
+            "velocity": 0.96
+          },
+          {
+            "pitch": 60,
+            "onset": 5.625,
+            "duration": 0.54,
+            "velocity": 0.885
+          },
+          {
+            "pitch": 62,
+            "onset": 6.25,
+            "duration": 0.54,
+            "velocity": 0.82
+          },
+          {
+            "pitch": 64,
+            "onset": 6.875,
+            "duration": 0.54,
+            "velocity": 0.82
+          },
+          {
+            "pitch": 62,
+            "onset": 7.5,
+            "duration": 0.85,
+            "velocity": 0.96
+          },
+          {
+            "pitch": 60,
+            "onset": 8.4375,
+            "duration": 0.23,
+            "velocity": 0.82
+          },
+          {
+            "pitch": 60,
+            "onset": 8.75,
+            "duration": 1.16,
+            "velocity": 0.82
+          }
+        ],
+        "bass": [
+          {
+            "pitch": 36,
+            "onset": 0,
+            "duration": 0.85,
+            "velocity": 0.86
+          },
+          {
+            "pitch": 43,
+            "onset": 1.25,
+            "duration": 0.85,
+            "velocity": 0.72
+          },
+          {
+            "pitch": 43,
+            "onset": 2.5,
+            "duration": 0.85,
+            "velocity": 0.84
+          },
+          {
+            "pitch": 38,
+            "onset": 3.75,
+            "duration": 0.85,
+            "velocity": 0.71
+          },
+          {
+            "pitch": 36,
+            "onset": 5,
+            "duration": 0.85,
+            "velocity": 0.88
+          },
+          {
+            "pitch": 43,
+            "onset": 6.25,
+            "duration": 0.85,
+            "velocity": 0.74
+          },
+          {
+            "pitch": 43,
+            "onset": 7.5,
+            "duration": 0.85,
+            "velocity": 0.85
+          },
+          {
+            "pitch": 36,
+            "onset": 8.75,
+            "duration": 1.03,
+            "velocity": 0.91
+          }
+        ],
+        "drums": [
+          {
+            "instrument": "kick",
+            "onset": 0,
+            "velocity": 0.92
+          },
+          {
+            "instrument": "hihat",
+            "onset": 0,
+            "velocity": 0.8
+          },
+          {
+            "instrument": "hihat",
+            "onset": 0.3125,
+            "velocity": 0.47
+          },
+          {
+            "instrument": "snare",
+            "onset": 0.625,
+            "velocity": 0.86
+          },
+          {
+            "instrument": "hihat",
+            "onset": 0.625,
+            "velocity": 0.47
+          },
+          {
+            "instrument": "hihat",
+            "onset": 0.9375,
+            "velocity": 0.47
+          },
+          {
+            "instrument": "kick",
+            "onset": 1.25,
+            "velocity": 0.73
+          },
+          {
+            "instrument": "hihat",
+            "onset": 1.25,
+            "velocity": 0.8
+          },
+          {
+            "instrument": "hihat",
+            "onset": 1.5625,
+            "velocity": 0.47
+          },
+          {
+            "instrument": "snare",
+            "onset": 1.875,
+            "velocity": 0.86
+          },
+          {
+            "instrument": "hihat",
+            "onset": 1.875,
+            "velocity": 0.47
+          },
+          {
+            "instrument": "hihat",
+            "onset": 2.1875,
+            "velocity": 0.47
+          },
+          {
+            "instrument": "kick",
+            "onset": 2.5,
+            "velocity": 0.89
+          },
+          {
+            "instrument": "hihat",
+            "onset": 2.5,
+            "velocity": 0.8
+          },
+          {
+            "instrument": "hihat",
+            "onset": 2.8125,
+            "velocity": 0.47
+          },
+          {
+            "instrument": "snare",
+            "onset": 3.125,
+            "velocity": 0.86
+          },
+          {
+            "instrument": "hihat",
+            "onset": 3.125,
+            "velocity": 0.47
+          },
+          {
+            "instrument": "hihat",
+            "onset": 3.4375,
+            "velocity": 0.47
+          },
+          {
+            "instrument": "kick",
+            "onset": 3.75,
+            "velocity": 0.74
+          },
+          {
+            "instrument": "hihat",
+            "onset": 3.75,
+            "velocity": 0.8
+          },
+          {
+            "instrument": "hihat",
+            "onset": 4.0625,
+            "velocity": 0.47
+          },
+          {
+            "instrument": "snare",
+            "onset": 4.375,
+            "velocity": 0.86
+          },
+          {
+            "instrument": "hihat",
+            "onset": 4.375,
+            "velocity": 0.47
+          },
+          {
+            "instrument": "hihat",
+            "onset": 4.6875,
+            "velocity": 0.47
+          },
+          {
+            "instrument": "kick",
+            "onset": 5,
+            "velocity": 0.93
+          },
+          {
+            "instrument": "hihat",
+            "onset": 5,
+            "velocity": 0.8
+          },
+          {
+            "instrument": "hihat",
+            "onset": 5.3125,
+            "velocity": 0.47
+          },
+          {
+            "instrument": "snare",
+            "onset": 5.625,
+            "velocity": 0.86
+          },
+          {
+            "instrument": "hihat",
+            "onset": 5.625,
+            "velocity": 0.47
+          },
+          {
+            "instrument": "hihat",
+            "onset": 5.9375,
+            "velocity": 0.47
+          },
+          {
+            "instrument": "kick",
+            "onset": 6.25,
+            "velocity": 0.73
+          },
+          {
+            "instrument": "hihat",
+            "onset": 6.25,
+            "velocity": 0.8
+          },
+          {
+            "instrument": "hihat",
+            "onset": 6.5625,
+            "velocity": 0.47
+          },
+          {
+            "instrument": "snare",
+            "onset": 6.875,
+            "velocity": 0.86
+          },
+          {
+            "instrument": "hihat",
+            "onset": 6.875,
+            "velocity": 0.47
+          },
+          {
+            "instrument": "hihat",
+            "onset": 7.1875,
+            "velocity": 0.47
+          },
+          {
+            "instrument": "kick",
+            "onset": 7.5,
+            "velocity": 0.89
+          },
+          {
+            "instrument": "hihat",
+            "onset": 7.5,
+            "velocity": 0.8
+          },
+          {
+            "instrument": "hihat",
+            "onset": 7.8125,
+            "velocity": 0.47
+          },
+          {
+            "instrument": "snare",
+            "onset": 8.125,
+            "velocity": 0.86
+          },
+          {
+            "instrument": "hihat",
+            "onset": 8.125,
+            "velocity": 0.47
+          },
+          {
+            "instrument": "hihat",
+            "onset": 8.4375,
+            "velocity": 0.47
+          },
+          {
+            "instrument": "kick",
+            "onset": 8.75,
+            "velocity": 0.82
+          },
+          {
+            "instrument": "hihat",
+            "onset": 8.75,
+            "velocity": 0.8
+          },
+          {
+            "instrument": "hihat",
+            "onset": 9.0625,
+            "velocity": 0.47
+          },
+          {
+            "instrument": "snare",
+            "onset": 9.375,
+            "velocity": 0.86
+          },
+          {
+            "instrument": "hihat",
+            "onset": 9.375,
+            "velocity": 0.47
+          },
+          {
+            "instrument": "hihat",
+            "onset": 9.6875,
+            "velocity": 0.47
+          }
+        ]
+      },
+      "mix": {
+        "melody": {
+          "gain": 1,
+          "pan": -0.08
+        },
+        "bass": {
+          "gain": 1,
+          "pan": 0
+        },
+        "drums": {
+          "gain": 1,
+          "pan": 0.08
+        }
+      }
+    }
+  },
+  "links": [
+    {
+      "label": "当前题面",
+      "url": "records/instruction.md"
+    },
+    {
+      "label": "环境说明",
+      "url": "records/ENVIRONMENT.md"
+    },
+    {
+      "label": "音频评分说明",
+      "url": "records/AUDIO-SCORING.md"
+    },
+    {
+      "label": "评分配置",
+      "url": "records/rubric.yaml"
+    },
+    {
+      "label": "评测冻结记录",
+      "url": "records/scorer_freeze.json"
+    },
+    {
+      "label": "版权清单",
+      "url": "records/asset_register.json"
+    },
+    {
+      "label": "完整评测结果",
+      "url": "records/model-eval-result.json"
+    },
+    {
+      "label": "音频结果",
+      "url": "records/audio-result.json"
+    },
+    {
+      "label": "实验报告",
+      "url": "records/REPORT.md"
+    },
+    {
+      "label": "汇总与完整性核验",
+      "url": "records/summary.json"
+    },
+    {
+      "label": "运行时内存调整记录",
+      "url": "records/runtime-memory-adaptation.json"
+    },
+    {
+      "label": "参考解完整重渲染验证（失败记录）",
+      "url": "records/eval_result.json"
+    },
+    {
+      "label": "版权与发布说明",
+      "url": "ATTRIBUTION.md"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "ANNOTATION-PROTOCOL.md",
+      "url": "inputs/ANNOTATION-PROTOCOL.md",
+      "bytes": 2260
+    },
+    {
+      "path": "LEGAL-NOTICES.txt",
+      "url": "inputs/LEGAL-NOTICES.txt",
+      "bytes": 3031
+    },
+    {
+      "path": "MOTION-GUIDE.md",
+      "url": "inputs/MOTION-GUIDE.md",
+      "bytes": 1565
+    },
+    {
+      "path": "audio/events-format.md",
+      "url": "inputs/audio/events-format.md",
+      "bytes": 2568
+    },
+    {
+      "path": "format.md",
+      "url": "inputs/format.md",
+      "bytes": 4495
+    },
+    {
+      "path": "materials.json",
+      "url": "inputs/materials.json",
+      "bytes": 14508
+    },
+    {
+      "path": "motion-contract.json",
+      "url": "inputs/motion-contract.json",
+      "bytes": 1371
+    },
+    {
+      "path": "motion.cjs",
+      "url": "inputs/motion.cjs",
+      "bytes": 5539
+    },
+    {
+      "path": "objects.json",
+      "url": "inputs/objects.json",
+      "bytes": 6471
+    },
+    {
+      "path": "reference.mp4",
+      "url": "inputs/reference.mp4",
+      "bytes": 42245028
+    },
+    {
+      "path": "render.sh",
+      "url": "inputs/render.sh",
+      "bytes": 67
+    },
+    {
+      "path": "starter/package-lock.json",
+      "url": "inputs/starter/package-lock.json",
+      "bytes": 161109
+    },
+    {
+      "path": "starter/package.json",
+      "url": "inputs/starter/package.json",
+      "bytes": 929
+    },
+    {
+      "path": "starter/public/LEGAL-NOTICES.txt",
+      "url": "inputs/starter/public/LEGAL-NOTICES.txt",
+      "bytes": 3031
+    },
+    {
+      "path": "starter/public/fonts/README.md",
+      "url": "inputs/starter/public/fonts/README.md",
+      "bytes": 1292
+    },
+    {
+      "path": "starter/public/fonts/ibm-plex-mono/IBMPlexMono-Bold.ttf",
+      "url": "inputs/starter/public/fonts/ibm-plex-mono/IBMPlexMono-Bold.ttf",
+      "bytes": 137784
+    },
+    {
+      "path": "starter/public/fonts/ibm-plex-mono/IBMPlexMono-Italic.ttf",
+      "url": "inputs/starter/public/fonts/ibm-plex-mono/IBMPlexMono-Italic.ttf",
+      "bytes": 143920
+    },
+    {
+      "path": "starter/public/fonts/ibm-plex-mono/IBMPlexMono-Light.ttf",
+      "url": "inputs/starter/public/fonts/ibm-plex-mono/IBMPlexMono-Light.ttf",
+      "bytes": 135216
+    },
+    {
+      "path": "starter/public/fonts/ibm-plex-mono/IBMPlexMono-Medium.ttf",
+      "url": "inputs/starter/public/fonts/ibm-plex-mono/IBMPlexMono-Medium.ttf",
+      "bytes": 136704
+    },
+    {
+      "path": "starter/public/fonts/ibm-plex-mono/IBMPlexMono-Regular.ttf",
+      "url": "inputs/starter/public/fonts/ibm-plex-mono/IBMPlexMono-Regular.ttf",
+      "bytes": 135580
+    },
+    {
+      "path": "starter/public/fonts/ibm-plex-mono/IBMPlexMono-SemiBold.ttf",
+      "url": "inputs/starter/public/fonts/ibm-plex-mono/IBMPlexMono-SemiBold.ttf",
+      "bytes": 140216
+    },
+    {
+      "path": "starter/public/fonts/ibm-plex-mono/OFL.txt",
+      "url": "inputs/starter/public/fonts/ibm-plex-mono/OFL.txt",
+      "bytes": 4456
+    },
+    {
+      "path": "starter/public/fonts/ibm-plex-sans/IBMPlexSans-Italic-VF.ttf",
+      "url": "inputs/starter/public/fonts/ibm-plex-sans/IBMPlexSans-Italic-VF.ttf",
+      "bytes": 599624
+    },
+    {
+      "path": "starter/public/fonts/ibm-plex-sans/IBMPlexSans-VF.ttf",
+      "url": "inputs/starter/public/fonts/ibm-plex-sans/IBMPlexSans-VF.ttf",
+      "bytes": 537244
+    },
+    {
+      "path": "starter/public/fonts/ibm-plex-sans/OFL.txt",
+      "url": "inputs/starter/public/fonts/ibm-plex-sans/OFL.txt",
+      "bytes": 4456
+    },
+    {
+      "path": "starter/public/fonts/inter/Inter-Italic-VF.ttf",
+      "url": "inputs/starter/public/fonts/inter/Inter-Italic-VF.ttf",
+      "bytes": 906596
+    },
+    {
+      "path": "starter/public/fonts/inter/Inter-VF.ttf",
+      "url": "inputs/starter/public/fonts/inter/Inter-VF.ttf",
+      "bytes": 876576
+    },
+    {
+      "path": "starter/public/fonts/inter/OFL.txt",
+      "url": "inputs/starter/public/fonts/inter/OFL.txt",
+      "bytes": 4377
+    },
+    {
+      "path": "starter/public/fonts/jetbrains-mono/JetBrainsMono-Italic-VF.ttf",
+      "url": "inputs/starter/public/fonts/jetbrains-mono/JetBrainsMono-Italic-VF.ttf",
+      "bytes": 191556
+    },
+    {
+      "path": "starter/public/fonts/jetbrains-mono/JetBrainsMono-VF.ttf",
+      "url": "inputs/starter/public/fonts/jetbrains-mono/JetBrainsMono-VF.ttf",
+      "bytes": 187208
+    },
+    {
+      "path": "starter/public/fonts/jetbrains-mono/OFL.txt",
+      "url": "inputs/starter/public/fonts/jetbrains-mono/OFL.txt",
+      "bytes": 4399
+    },
+    {
+      "path": "starter/public/fonts/playfair-display/OFL.txt",
+      "url": "inputs/starter/public/fonts/playfair-display/OFL.txt",
+      "bytes": 4449
+    },
+    {
+      "path": "starter/public/fonts/playfair-display/PlayfairDisplay-Italic-VF.ttf",
+      "url": "inputs/starter/public/fonts/playfair-display/PlayfairDisplay-Italic-VF.ttf",
+      "bytes": 278688
+    },
+    {
+      "path": "starter/public/fonts/playfair-display/PlayfairDisplay-VF.ttf",
+      "url": "inputs/starter/public/fonts/playfair-display/PlayfairDisplay-VF.ttf",
+      "bytes": 300724
+    },
+    {
+      "path": "starter/public/fonts/source-serif-4/OFL.txt",
+      "url": "inputs/starter/public/fonts/source-serif-4/OFL.txt",
+      "bytes": 4400
+    },
+    {
+      "path": "starter/public/fonts/source-serif-4/SourceSerif4-Italic-VF.ttf",
+      "url": "inputs/starter/public/fonts/source-serif-4/SourceSerif4-Italic-VF.ttf",
+      "bytes": 855432
+    },
+    {
+      "path": "starter/public/fonts/source-serif-4/SourceSerif4-VF.ttf",
+      "url": "inputs/starter/public/fonts/source-serif-4/SourceSerif4-VF.ttf",
+      "bytes": 1209508
+    },
+    {
+      "path": "starter/public/hdri/venice_sunset_2k.hdr",
+      "url": "inputs/starter/public/hdri/venice_sunset_2k.hdr",
+      "bytes": 5723224
+    },
+    {
+      "path": "starter/public/tex/concrete_wall_003_diff_2k.jpg",
+      "url": "inputs/starter/public/tex/concrete_wall_003_diff_2k.jpg",
+      "bytes": 1083378
+    },
+    {
+      "path": "starter/public/tex/concrete_wall_003_nor_gl_2k.jpg",
+      "url": "inputs/starter/public/tex/concrete_wall_003_nor_gl_2k.jpg",
+      "bytes": 978992
+    },
+    {
+      "path": "starter/public/tex/concrete_wall_003_rough_2k.jpg",
+      "url": "inputs/starter/public/tex/concrete_wall_003_rough_2k.jpg",
+      "bytes": 1043780
+    },
+    {
+      "path": "starter/public/tex/marble_01_diff_2k.jpg",
+      "url": "inputs/starter/public/tex/marble_01_diff_2k.jpg",
+      "bytes": 1269188
+    },
+    {
+      "path": "starter/public/tex/marble_01_nor_gl_2k.jpg",
+      "url": "inputs/starter/public/tex/marble_01_nor_gl_2k.jpg",
+      "bytes": 409581
+    },
+    {
+      "path": "starter/public/tex/marble_01_rough_2k.jpg",
+      "url": "inputs/starter/public/tex/marble_01_rough_2k.jpg",
+      "bytes": 281388
+    },
+    {
+      "path": "starter/public/tex/metal009_nor_gl.jpg",
+      "url": "inputs/starter/public/tex/metal009_nor_gl.jpg",
+      "bytes": 4120356
+    },
+    {
+      "path": "starter/public/tex/metal009_rough.jpg",
+      "url": "inputs/starter/public/tex/metal009_rough.jpg",
+      "bytes": 1891607
+    },
+    {
+      "path": "starter/public/tex/rough_concrete_diff_2k.jpg",
+      "url": "inputs/starter/public/tex/rough_concrete_diff_2k.jpg",
+      "bytes": 4355641
+    },
+    {
+      "path": "starter/public/tex/rough_concrete_nor_gl_2k.jpg",
+      "url": "inputs/starter/public/tex/rough_concrete_nor_gl_2k.jpg",
+      "bytes": 5351725
+    },
+    {
+      "path": "starter/public/tex/rough_concrete_rough_2k.jpg",
+      "url": "inputs/starter/public/tex/rough_concrete_rough_2k.jpg",
+      "bytes": 2338332
+    },
+    {
+      "path": "starter/public/vendor/three/APACHE-2.0.txt",
+      "url": "inputs/starter/public/vendor/three/APACHE-2.0.txt",
+      "bytes": 11357
+    },
+    {
+      "path": "starter/public/vendor/three/README.md",
+      "url": "inputs/starter/public/vendor/three/README.md",
+      "bytes": 517
+    },
+    {
+      "path": "starter/public/vendor/three/THREE-LICENSE.txt",
+      "url": "inputs/starter/public/vendor/three/THREE-LICENSE.txt",
+      "bytes": 1081
+    },
+    {
+      "path": "starter/public/vendor/three/basis/README.md",
+      "url": "inputs/starter/public/vendor/three/basis/README.md",
+      "bytes": 1448
+    },
+    {
+      "path": "starter/public/vendor/three/basis/basis_transcoder.js",
+      "url": "inputs/starter/public/vendor/three/basis/basis_transcoder.js",
+      "bytes": 57529
+    },
+    {
+      "path": "starter/public/vendor/three/basis/basis_transcoder.wasm",
+      "url": "inputs/starter/public/vendor/three/basis/basis_transcoder.wasm",
+      "bytes": 527333
+    },
+    {
+      "path": "starter/public/vendor/three/draco/README.md",
+      "url": "inputs/starter/public/vendor/three/draco/README.md",
+      "bytes": 1489
+    },
+    {
+      "path": "starter/public/vendor/three/draco/gltf/draco_decoder.js",
+      "url": "inputs/starter/public/vendor/three/draco/gltf/draco_decoder.js",
+      "bytes": 512465
+    },
+    {
+      "path": "starter/public/vendor/three/draco/gltf/draco_decoder.wasm",
+      "url": "inputs/starter/public/vendor/three/draco/gltf/draco_decoder.wasm",
+      "bytes": 192420
+    },
+    {
+      "path": "starter/public/vendor/three/draco/gltf/draco_wasm_wrapper.js",
+      "url": "inputs/starter/public/vendor/three/draco/gltf/draco_wasm_wrapper.js",
+      "bytes": 58456
+    },
+    {
+      "path": "starter/remotion.config.ts",
+      "url": "inputs/starter/remotion.config.ts",
+      "bytes": 154
+    },
+    {
+      "path": "starter/src/Replica.tsx",
+      "url": "inputs/starter/src/Replica.tsx",
+      "bytes": 150
+    },
+    {
+      "path": "starter/src/index.tsx",
+      "url": "inputs/starter/src/index.tsx",
+      "bytes": 243
+    },
+    {
+      "path": "starter/tsconfig.json",
+      "url": "inputs/starter/tsconfig.json",
+      "bytes": 371
+    },
+    {
+      "path": "submission_schema.json",
+      "url": "inputs/submission_schema.json",
+      "bytes": 5103
+    }
+  ],
+  "baseline": {
+    "visual_score": 23.733702852,
+    "audio_score": 100,
+    "combined_score": 35.1736474242,
+    "note": "v1 提供固定音源、音色样例和 anchors；v2 已移除，音频与对象匹配评分也有变化。仅作历史记录，不能把分数差解释为单一因素造成的能力变化。"
+  },
+  "publication": {
+    "date": "2026-12-08",
+    "scope": "dashboard, exact candidate inputs, output video, listening stems and selected reports",
+    "repository": "https://github.com/NanXiang-git/OmniALE_v2",
+    "hidden_organizer_bundle_published": false
+  }
+}

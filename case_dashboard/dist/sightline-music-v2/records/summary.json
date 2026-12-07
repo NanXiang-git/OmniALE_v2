@@ -1,0 +1,179 @@
+{
+  "task": "sightline-music",
+  "revision": "2.0.0-free-synthesis-no-anchors",
+  "status": "completed",
+  "evaluation_status": "valid",
+  "model": "gpt-6.2-sol",
+  "effort": "xhigh",
+  "returned_models": [
+    "gpt-6.2-sol"
+  ],
+  "model_exit_code": 0,
+  "model_seconds": 4292.123729228973,
+  "elapsed_seconds_at_report": 4292.123729228973,
+  "launches": 1,
+  "weights": {
+    "visual": 0.85,
+    "audio": 0.15
+  },
+  "visual_score": 14.041211769,
+  "audio_score": 97.21795594,
+  "combined_score": 26.517723394649998,
+  "score_final": true,
+  "integrity_failures": [],
+  "reason": null,
+  "failed_gates": {},
+  "gate_count": 23,
+  "passed_gate_count": 23,
+  "api_http_counts": {
+    "200": 96,
+    "504": 18
+  },
+  "api_gateway_errors": 0,
+  "integrity": {
+    "inputs": {
+      "status": "verified",
+      "checked": 64,
+      "missing": [],
+      "changed": [],
+      "extra": []
+    },
+    "scorer": {
+      "status": "verified",
+      "checked": 71,
+      "missing": [],
+      "changed": [],
+      "extra": []
+    },
+    "sealed_output": {
+      "status": "verified",
+      "checked": 69,
+      "missing": [],
+      "changed": [],
+      "extra": []
+    },
+    "instruction": {
+      "status": "verified",
+      "expected_sha256": "4446606017b442985e88219bc465a61ee75bc20f5b8e863cf59903240bdc082e",
+      "actual_sha256": "4446606017b442985e88219bc465a61ee75bc20f5b8e863cf59903240bdc082e"
+    },
+    "environment": {
+      "status": "verified",
+      "expected_sha256": "6c2fde644b1e7c02fb1a6e756536917960eb7856b0db178c049d917034454597",
+      "actual_sha256": "6c2fde644b1e7c02fb1a6e756536917960eb7856b0db178c049d917034454597"
+    },
+    "freeze_before_run": true
+  },
+  "native_audio_input": false,
+  "audio_analysis_mode": "Tool-assisted local waveform/signal analysis; no claim of native model audio perception.",
+  "baseline": {
+    "revision": "v1 with known synthesizer/timbre examples and anchors",
+    "visual_score": 23.733702852,
+    "audio_score": 100.0,
+    "combined_score": 35.1736474242,
+    "comparison_limit": "Input conditions and some scoring mechanisms differ; not a controlled single-factor ablation."
+  },
+  "partial_diagnostics": {
+    "visual": {
+      "status": "valid",
+      "score": 14.041211769
+    },
+    "audio": {
+      "status": "valid",
+      "score": 97.21795594
+    },
+    "note": "Partial sidecar scores do not override overall hard-gate failures or imply a completed evaluation."
+  },
+  "reference": {
+    "status": "valid",
+    "score": 99.66334537985,
+    "components": {
+      "visual": {
+        "score": 99.603935741,
+        "weight": 0.85
+      },
+      "audio": {
+        "score": 100.0,
+        "weight": 0.15
+      }
+    },
+    "reason": null,
+    "evidence": "reference-evaluation/eval_result.json",
+    "scope": "Organizer reference, not model output; independent of the model score.",
+    "fresh_full_render": false,
+    "reference_build_mode": "reused_upstream_video; fresh source render completion and validation reported separately",
+    "fresh_attempt": {
+      "render_completed_300_frames": true,
+      "validation_status": "invalid_submission",
+      "validated_full_reference": false,
+      "score": 0.0,
+      "reason": "source_video_binding: [{'frame': 0, 'rgb_mae': 0.010449659081739691, 'tolerance': 0.025, 'passed': True}, {'frame': 149, 'rgb_mae': 0.15656176684922943, 'tolerance': 0.025, 'passed': False}, {'frame': 299, 'rgb_mae': 0.16083527936637618, 'tolerance': 0.025, 'passed': False}]",
+      "failed_gates": {
+        "source_video_binding": {
+          "passed": false,
+          "evidence": [
+            {
+              "frame": 0,
+              "rgb_mae": 0.010449659081739691,
+              "tolerance": 0.025,
+              "passed": true
+            },
+            {
+              "frame": 149,
+              "rgb_mae": 0.15656176684922943,
+              "tolerance": 0.025,
+              "passed": false
+            },
+            {
+              "frame": 299,
+              "rgb_mae": 0.16083527936637618,
+              "tolerance": 0.025,
+              "passed": false
+            }
+          ]
+        }
+      },
+      "evidence": "reference-fresh-evaluation/eval_result.json",
+      "render_receipt": "evaluation-work/reference-build/render-receipt.json",
+      "runtime": "development CPU/SwiftShader; not formal single-GPU Docker validation"
+    },
+    "evidence_cache": {
+      "cache_hit": true,
+      "trusted_manifest_sha256": "36cca56e7a3bcf3cdee9d1b02cd91e16e2af35deb9fc1d9c1e0b4c2832f3c333",
+      "origin": "Actual current-v2 native trace and actual isolated source stills0,149,299. Frame299 retried after infrastructure137 with reduced Node heap. Same source and dimensions; no source/scoring/threshold modifications. No model evidence reuse.",
+      "scope": "Native source trace and actual independently rendered source frames only; current submitted audio and video checked afresh."
+    },
+    "cache_scope": "Organizer reference calibration only, using actual v2 native trace and actual independently rendered frames 0,149,299; no model-submission cache.",
+    "initial_attempt_evidence": "reference-evaluation-infrastructure-attempt1/"
+  },
+  "runtime_memory_adaptation": {
+    "updated_at": "2026-12-06T11:20:36.149796+00:00",
+    "reason": "Observed exit137 and rising cgroup OOM counter on8GiB shared server; reduce runtime memory use.",
+    "changes": [
+      {
+        "file": "runtime/chromium-sandbox",
+        "before_sha256": "59b07ecd92485e8c3e796d872720ab10622b6ee7741e12c8b6c80bcd99cc28b4",
+        "after_sha256": "1d0bc4f5398bf584c009f19674b91c6aa19c81a0c4f905800dada73fbf691acc"
+      },
+      {
+        "file": "package/sightline-music/tests/runtime/chromium",
+        "before_sha256": "59b07ecd92485e8c3e796d872720ab10622b6ee7741e12c8b6c80bcd99cc28b4",
+        "after_sha256": "1d0bc4f5398bf584c009f19674b91c6aa19c81a0c4f905800dada73fbf691acc"
+      }
+    ],
+    "runtime_only": true,
+    "task_inputs_unchanged": true,
+    "frozen_scoring_files_unchanged": true,
+    "resolution_fps_gl_unchanged": true,
+    "no_submission_code_edits": true,
+    "scorer_thresholds_changed": false,
+    "model_may_observe_revised_runtime_wrapper": true
+  },
+  "model_visual_evidence_cache_enabled": false,
+  "formal_gpu_container_validated": false,
+  "human_signoff": false,
+  "input_files": 64,
+  "input_changes": "Removed anchors/localization hints, supplied synth/API/timbre examples and duplicate lossless mix; retain video, slim object list, starter/runtime assets and interface contract.",
+  "generated_at": "2026-12-06T13:10:21.659475+00:00",
+  "dashboard": "http://127.0.0.1:18771/"
+}

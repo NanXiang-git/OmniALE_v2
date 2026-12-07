@@ -1,0 +1,23 @@
+{
+  "updated_at": "2026-12-06T11:20:36.149796+00:00",
+  "reason": "Observed exit137 and rising cgroup OOM counter on8GiB shared server; reduce runtime memory use.",
+  "changes": [
+    {
+      "file": "runtime/chromium-sandbox",
+      "before_sha256": "59b07ecd92485e8c3e796d872720ab10622b6ee7741e12c8b6c80bcd99cc28b4",
+      "after_sha256": "1d0bc4f5398bf584c009f19674b91c6aa19c81a0c4f905800dada73fbf691acc"
+    },
+    {
+      "file": "package/sightline-music/tests/runtime/chromium",
+      "before_sha256": "59b07ecd92485e8c3e796d872720ab10622b6ee7741e12c8b6c80bcd99cc28b4",
+      "after_sha256": "1d0bc4f5398bf584c009f19674b91c6aa19c81a0c4f905800dada73fbf691acc"
+    }
+  ],
+  "runtime_only": true,
+  "task_inputs_unchanged": true,
+  "frozen_scoring_files_unchanged": true,
+  "resolution_fps_gl_unchanged": true,
+  "no_submission_code_edits": true,
+  "scorer_thresholds_changed": false,
+  "model_may_observe_revised_runtime_wrapper": true
+}

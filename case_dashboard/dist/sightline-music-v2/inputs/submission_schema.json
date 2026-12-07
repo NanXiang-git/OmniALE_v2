@@ -1,0 +1,197 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Editable music events",
+  "type": "object",
+  "required": [
+    "tracks"
+  ],
+  "properties": {
+    "sample_rate": {
+      "type": "number",
+      "const": 48000,
+      "default": 48000
+    },
+    "duration": {
+      "type": "number",
+      "const": 10,
+      "default": 10
+    },
+    "tracks": {
+      "type": "object",
+      "required": [
+        "melody",
+        "bass",
+        "drums"
+      ],
+      "properties": {
+        "melody": {
+          "type": "array",
+          "maxItems": 2048,
+          "items": {
+            "type": "object",
+            "required": [
+              "pitch",
+              "onset",
+              "duration"
+            ],
+            "properties": {
+              "onset": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 10
+              },
+              "velocity": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1,
+                "default": 0.8
+              },
+              "pitch": {
+                "type": "integer",
+                "minimum": 21,
+                "maximum": 108
+              },
+              "duration": {
+                "type": "number",
+                "minimum": 0.02,
+                "maximum": 10
+              }
+            },
+            "additionalProperties": true
+          }
+        },
+        "bass": {
+          "type": "array",
+          "maxItems": 2048,
+          "items": {
+            "type": "object",
+            "required": [
+              "pitch",
+              "onset",
+              "duration"
+            ],
+            "properties": {
+              "onset": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 10
+              },
+              "velocity": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1,
+                "default": 0.8
+              },
+              "pitch": {
+                "type": "integer",
+                "minimum": 21,
+                "maximum": 108
+              },
+              "duration": {
+                "type": "number",
+                "minimum": 0.02,
+                "maximum": 10
+              }
+            },
+            "additionalProperties": true
+          }
+        },
+        "drums": {
+          "type": "array",
+          "maxItems": 2048,
+          "items": {
+            "type": "object",
+            "required": [
+              "instrument",
+              "onset"
+            ],
+            "properties": {
+              "onset": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 10
+              },
+              "velocity": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1,
+                "default": 0.8
+              },
+              "instrument": {
+                "enum": [
+                  "kick",
+                  "snare",
+                  "hihat"
+                ]
+              }
+            },
+            "additionalProperties": true
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "mix": {
+      "type": "object",
+      "properties": {
+        "melody": {
+          "type": "object",
+          "properties": {
+            "gain": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2,
+              "default": 1
+            },
+            "pan": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1,
+              "default": 0
+            }
+          },
+          "additionalProperties": true
+        },
+        "bass": {
+          "type": "object",
+          "properties": {
+            "gain": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2,
+              "default": 1
+            },
+            "pan": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1,
+              "default": 0
+            }
+          },
+          "additionalProperties": true
+        },
+        "drums": {
+          "type": "object",
+          "properties": {
+            "gain": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2,
+              "default": 1
+            },
+            "pan": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1,
+              "default": 0
+            }
+          },
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true,
+  "$comment": "File size at most 2000000 bytes. Numeric JSON values must be finite; booleans are not numbers. Pitched onset+duration must be <=10 seconds (1e-9 tolerance). Sample rate/duration, velocity and mix fields may be omitted and take documented defaults. JSON integer type permits numeric values such as 60.0. Extra metadata fields are allowed as editable metadata; the renderer must honor all defined music and mix fields."
+}
