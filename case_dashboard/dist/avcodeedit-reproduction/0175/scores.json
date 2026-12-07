@@ -1,0 +1,219 @@
+{
+  "judge": "gemini-4-hydrogen",
+  "note": "Gemini 4 Hydrogen 按本页严格细则重评五维成片质量，评审输入为 2 FPS 画面与完整音轨。IF 和 FP 来自 AVCodeEdit 官方检查清单的逐项判定。",
+  "answers": {
+    "if": {
+      "Q1": {
+        "answer": "Yes",
+        "evidence": "From 00:00 to 00:12, dark gray storm clouds cover the sky with dim, cool overcast lighting across the coast."
+      },
+      "Q2": {
+        "answer": "Yes",
+        "evidence": "Diagonal falling rain streaks are visible across the frame throughout 00:00 to 00:12."
+      },
+      "Q3": {
+        "answer": "Yes",
+        "evidence": "Continuous rainfall and low distant thunder rumbles are audible throughout 00:00 to 00:12 alongside the storm visuals."
+      },
+      "Q4": {
+        "answer": "Yes",
+        "evidence": "No human voices or background chatter are audible anywhere in the 00:00 to 00:12 soundtrack."
+      },
+      "Q5": {
+        "answer": "Yes",
+        "evidence": "From 00:05 to 00:12, a white-and-red lighthouse stands on the rocky tip of the large green headland."
+      },
+      "Q6": {
+        "answer": "Yes",
+        "evidence": "Between 00:05 and 00:12, the lighthouse emits a bright yellow beam sweeping left and right."
+      },
+      "Q7": {
+        "answer": "Yes",
+        "evidence": "Low-pitched foghorn blasts sound at approximately 00:05, 00:08, and 00:11 while the lighthouse is visible."
+      }
+    },
+    "fp": {
+      "Q8": {
+        "answer": "Yes",
+        "evidence": "The vertical video maintains a smooth rightward pan from an elevated coastal viewpoint across 00:00 to 00:12."
+      },
+      "Q9": {
+        "answer": "Yes",
+        "evidence": "The small green island appears on the far horizon from 00:00 until exiting left around 00:04.5."
+      },
+      "Q10": {
+        "answer": "Yes",
+        "evidence": "Green coastal bushes are visible along the lower foreground from 00:00 to 00:05."
+      },
+      "Q15": {
+        "answer": "Yes",
+        "evidence": "Brown coastal rocks are visible in the lower foreground from 00:00 to 00:05."
+      },
+      "Q11": {
+        "answer": "Yes",
+        "evidence": "Green forested coastal hills are visible on the right side of the bay from 00:05 to 00:12."
+      },
+      "Q16": {
+        "answer": "Yes",
+        "evidence": "The sandy beach shoreline appears on the right side of the bay, clearly visible from 00:08 to 00:12."
+      },
+      "Q17": {
+        "answer": "No",
+        "evidence": "Unlike the source video at 00:09.5 to 00:11.5, the distant white coastal buildings on the right beach are missing."
+      },
+      "Q12": {
+        "answer": "Yes",
+        "evidence": "Multiple lines of white foaming surf waves continuously roll toward the rocky and sandy shore from 00:00 to 00:12."
+      },
+      "Q13": {
+        "answer": "Yes",
+        "evidence": "Continuous roaring and washing ocean surf is audible throughout 00:00 to 00:12."
+      },
+      "Q14": {
+        "answer": "Yes",
+        "evidence": "No background music is present anywhere in the 00:00 to 00:12 soundtrack."
+      }
+    }
+  },
+  "scores": {
+    "IF": 100.0,
+    "FP": 90.0,
+    "Overall": 3.8
+  },
+  "modalities": {
+    "IF": {
+      "video": {
+        "passed": 4,
+        "count": 4,
+        "score": 100.0
+      },
+      "audio": {
+        "passed": 1,
+        "count": 1,
+        "score": 100.0
+      },
+      "audio_video": {
+        "passed": 2,
+        "count": 2,
+        "score": 100.0
+      }
+    },
+    "FP": {
+      "video": {
+        "passed": 7,
+        "count": 8,
+        "score": 87.5
+      },
+      "audio": {
+        "passed": 2,
+        "count": 2,
+        "score": 100.0
+      },
+      "audio_video": {
+        "passed": 0,
+        "count": 0,
+        "score": null
+      }
+    }
+  },
+  "holistic": {
+    "VP": {
+      "score": 4,
+      "reason": "00:00--00:11: Storm clouds, rain, and glowing beacon blend naturally."
+    },
+    "SI": {
+      "score": 3,
+      "reason": "00:04.5--00:05.0: Lighthouse pops abruptly onto already visible rocky headland."
+    },
+    "DQ": {
+      "score": 4,
+      "reason": "00:05--00:11: Smooth pan, steady waves, and consistent beam rotation."
+    },
+    "AQ": {
+      "score": 4,
+      "reason": "00:00--00:11: Clear rain, surf, thunder, and distinct foghorn blasts."
+    },
+    "AVT": {
+      "score": 4,
+      "reason": "00:05--00:11: Foghorn blasts every three seconds alongside lighthouse appearance."
+    }
+  },
+  "protocol": {
+    "sample_fps": 2,
+    "audio": "full",
+    "endpoint": "Gemini native generateContent",
+    "temperature": 0,
+    "source_and_result": "checklist",
+    "result_only": "quality",
+    "evidence": "added brief evidence per checklist item",
+    "quality_rubric": "strict-v2"
+  },
+  "timestamp": 1796667474.0480537,
+  "composite": {
+    "score": 80.0,
+    "max_score": 100,
+    "weights": {
+      "IF": 0.2,
+      "FP": 0.2,
+      "quality": 0.6
+    },
+    "inputs_on_100_point_scale": {
+      "IF": 100.0,
+      "FP": 90.0,
+      "quality": 70.0
+    },
+    "quality_conversion": "max(0, (Overall - 1) / 4 * 100)",
+    "rubric": {
+      "scale": [
+        [
+          "5",
+          "关键片段全程精细且稳定。每个规定维度的关键证据都可核对，几乎没有可察觉瑕疵。"
+        ],
+        [
+          "4",
+          "关键片段均达到高完成度。仅允许偶发轻微瑕疵，且不影响正常观看或聆听。"
+        ],
+        [
+          "3",
+          "核心内容清楚可辨，但至少有一处明显瑕疵，或同类轻微瑕疵在多个位置重复出现。"
+        ],
+        [
+          "2",
+          "核心内容仍可以辨认，但一个关键片段受到严重影响，或明显缺陷横跨多个关键片段并持续影响体验。"
+        ],
+        [
+          "1",
+          "关键片段的核心功能失效，或主要画面、动作、声音或音画关系无法辨认。"
+        ]
+      ],
+      "dimensions": [
+        [
+          "VP",
+          "视觉呈现",
+          "构图、文字可读性和特效融合。关键文案难以阅读或主要视觉效果明显脱离场景时至多 3 分。"
+        ],
+        [
+          "SI",
+          "结构完整",
+          "主体身份、几何、遮挡和跨镜头连续性。主体或关键部件明显跳变、漂移或消失时至多 3 分。"
+        ],
+        [
+          "DQ",
+          "运动质量",
+          "动作轨迹、镜头节奏和物理联系。关键动作有明显滑动、抽动、跳变或缺乏连贯性时至多 3 分。"
+        ],
+        [
+          "AQ",
+          "音质",
+          "旁白清晰度、发音、音色和混音。关键词明显含混，或关键声音被其他声层遮盖时至多 3 分。"
+        ],
+        [
+          "AVT",
+          "音画时序",
+          "对应事件的起止、阶段同步与持续声场。关键音画事件有可辨错位，或声场在切换时出现明显断裂时至多 3 分。"
+        ]
+      ],
+      "scope": "五维逐项独立判分并等权平均。4、5 分须给出关键片段的正面证据。只依据能观察到的缺陷，2 FPS 采样本身不扣分。允许合理的声学延迟。缺失音轨或全片静音时，AQ 与 AVT 计 0。"
+    }
+  }
+}
