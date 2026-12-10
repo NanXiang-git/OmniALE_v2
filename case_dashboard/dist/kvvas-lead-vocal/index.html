@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KVVAS 演唱会主唱提取 · OmniALE</title><link rel="stylesheet" href="style.css">
+<header><div class="wrap mast"><strong>OmniALE</strong><span>音视频编辑评测</span><a href="#method">评分方式 ↓</a></div></header>
+<main class="wrap">
+<div class="title"><small>第 26 题　 /　 KVVAS · FIGHTING</small><h1>演唱会主唱提取</h1><p>从现场混音中提取主唱的演唱与喊唱，包括主唱离开画面后持续的声音。保留原画面和音画同步，去除乐器、观众呼喊与回应。</p></div>
+<section class="grid" aria-label="输入输出与评分"><article class="listen"><div class="tabs" aria-label="试听版本"><button data-src="input.mp4" aria-pressed="true">输入 · 现场原声</button><button data-src="lead_vocal.mp4" aria-pressed="false">输出 · Astra 主唱提取</button></div>
+<video id="player" src="input.mp4" controls playsinline preload="metadata" poster="stage.jpg" aria-label="输入 · 现场原声"></video>
+<div class="caption"><div><b id="filename">input.mp4</b><span id="description">原视频节选 · 30 秒 · 720p / 60 fps</span></div><a id="download" href="input.mp4" download>下载 MP4 ↓</a></div><p id="playstatus" role="status"></p></article>
+<aside><small>GPT-6.2-ASTRA　/　XHIGH</small><h2>正式得分</h2><div class="score">23.88<span> / 100</span></div><div class="metric"><span>主唱保留 <i>R</i></span><b>23.88</b></div><div class="track"><i style="width:23.88%"></i></div><div class="metric"><span>非主唱去除 <i>C</i></span><b>24.87</b></div><div class="track alt"><i style="width:24.87%"></i></div><p>总分取两项中的较低分。</p></aside></section>
+<section class="panel"><div class="row"><h2>逐段试听</h2><span>30 秒 / 60 个窗口</span></div>
+<p>拖动滑块定位半秒片段。切换输入与输出时，播放器会保留当前时间。</p>
+<label for="window" id="windowlabel">选择评分窗口</label><input id="window" type="range" min="0" max="59" step="1" value="0">
+<div class="axis"><span>0 s</span><span>15 s</span><span>30 s</span></div>
+<div class="readout"><b id="time">0.0–0.5 秒</b><span>主唱保留 <strong id="r">—</strong></span><span>非主唱去除 <strong id="c">—</strong></span></div>
+<div class="jumps"><button data-window="54">定位主唱保留最低段 · 27.0 s</button><button data-window="7">定位非主唱去除最低段 · 3.5 s</button></div></section>
+<section class="panel" id="method"><div class="row"><h2>评分方式</h2><a href="scores.json">逐窗数据 JSON ↗</a></div>
+<div class="rules"><div><h3>交付检查</h3><p>仅提交一个 lead_vocal.mp4。核验完整原画面、帧序、时间戳和 30 秒时长，要求 H.264 视频及可听见的双声道 AAC（44.1 或 48 kHz）。交付检查失败得 0 分。</p></div>
+<div><h3>对齐与比较</h3><p>以经人工审核的 Seed 主唱 WAV 为隐藏参考。音频统一解码为 32 kHz 立体声，按原时间轴每 0.5 秒比较两种分辨率的频谱（512 和 2048 点），保留提交的音量与时序偏差。</p></div>
+<div><h3>主唱保留 · R</h3><p>参考主唱高于 −45 dBFS 的窗口才参与。频谱缺失占 75%，音量包络缺失占 25%。两种误差均从 0 dB 对应的 0 分线性映射至 −25 dB 对应的满分，超出范围按端点计。</p></div>
+<div><h3>非主唱去除 · C</h3><p>所有窗口都参与。计算输出超过参考幅度 110% 的部分，相对原混音能量衡量残留。参考幅度低于原混音 40% 的频点加倍计罚。残留 ≤ −30 dB 得满分，≥ −2 dB 得 0 分，中间线性计分。</p></div></div>
+<div class="formula"><b>如何合成总分</b><p>R 和 C 各自按全部有效窗口均值 × 50% ＋ 最低五分之一均值 × 30% ＋ 最差窗口 × 20% 汇总。最终取 min(R, C)，保留两位小数。</p></div></section>
+<footer><strong>KVVAS · Fighting</strong><p>演出与发布：KVVAS　/　影像：live moments　/　场地：Magasin4，2024。输入截取原片 00:38–01:08，输出在此基础上替换音轨。两段视频均沿用发布方标注的 CC BY-SA 许可。</p><a href="https://www.yiny.org/w/pEPatb6kCZ4bzx6jrck3uw">原始视频 ↗</a>　<a href="https://www.yiny.org/api/v1/videos/bfad8490-357a-4bd2-9c57-2413458dcc06">许可记录 ↗</a></footer>
+</main><script src="board.js"></script></html>
