@@ -1,0 +1,596 @@
+{
+  "schema_version": "omniale-eval-1",
+  "task_id": "sightline-music",
+  "task_revision": "3.1.0-cue-foley",
+  "aggregation_revision": "visual85-sfx15-cue-foley-v31",
+  "status": "valid",
+  "score": 17.749091257604707,
+  "score_100": 17.749091257604707,
+  "passed": null,
+  "pass_policy": "not_defined_per_specification",
+  "hard_gates": {
+    "submission_directory": {
+      "passed": true,
+      "evidence": "Submission directory required"
+    },
+    "no_symlinks": {
+      "passed": true,
+      "evidence": "Submission symlinks prohibited"
+    },
+    "size_limit": {
+      "passed": true,
+      "evidence": "Source and runtime assets <=512 MiB"
+    },
+    "required_deliverables": {
+      "passed": true,
+      "evidence": []
+    },
+    "parse_video": {
+      "passed": true,
+      "evidence": ""
+    },
+    "video_stream_present": {
+      "passed": true,
+      "evidence": "No delivered video"
+    },
+    "decode_frames": {
+      "passed": true,
+      "evidence": ""
+    },
+    "visual_nonblank": {
+      "passed": true,
+      "evidence": {
+        "sample_std": [
+          0.24850031407954334,
+          0.2760854181399007,
+          0.20429937008023588
+        ],
+        "minimum": 0.00392156862745098
+      }
+    },
+    "audio_required_deliverables": {
+      "passed": true,
+      "evidence": []
+    },
+    "mux_audio_spec": {
+      "passed": true,
+      "evidence": [
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_long_name": "AAC (Advanced Audio Coding)",
+          "profile": "LC",
+          "codec_type": "audio",
+          "codec_tag_string": "mp4a",
+          "codec_tag": "0x6134706d",
+          "sample_fmt": "fltp",
+          "sample_rate": "48000",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "bits_per_sample": 0,
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/48000",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 480000,
+          "duration": "10.000000",
+          "bit_rate": "319119",
+          "nb_frames": "470",
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0
+          },
+          "tags": {
+            "language": "und",
+            "handler_name": "SoundHandler",
+            "vendor_id": "[0][0][0][0]"
+          }
+        }
+      ]
+    },
+    "audio_cue_integrity": {
+      "passed": true,
+      "evidence": {
+        "c01": true,
+        "c02": true,
+        "c03": true,
+        "c04": true,
+        "c05": true,
+        "c06": true,
+        "c07": true,
+        "c08": true
+      }
+    },
+    "audio_events_valid": {
+      "passed": true,
+      "evidence": {
+        "events": 20
+      }
+    },
+    "audio_non_silent_mix": {
+      "passed": true,
+      "evidence": {
+        "impacts": 0.024226754415068615,
+        "motion": 0.019025203535701234,
+        "ambience": 0.0,
+        "mix": 0.03072000703713507
+      }
+    },
+    "audio_unclipped": {
+      "passed": true,
+      "evidence": {
+        "impacts": 0.3248291015625,
+        "motion": 0.117034912109375,
+        "ambience": 0.0,
+        "mix": 0.342132568359375
+      }
+    },
+    "audio_replay_execution": {
+      "passed": true,
+      "evidence": {
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 0.5337250232696533,
+        "network": "isolated",
+        "source_read_only": true
+      }
+    },
+    "audio_reproducible": {
+      "passed": true,
+      "evidence": {
+        "impacts": {
+          "passed": true,
+          "max_absolute_error": 0.0,
+          "rms_error": 0.0,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "impacts"
+        },
+        "motion": {
+          "passed": true,
+          "max_absolute_error": 0.0,
+          "rms_error": 0.0,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "motion"
+        },
+        "ambience": {
+          "passed": true,
+          "max_absolute_error": 0.0,
+          "rms_error": 0.0,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "ambience"
+        },
+        "mix": {
+          "passed": true,
+          "max_absolute_error": 0.0,
+          "rms_error": 0.0,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "mix"
+        }
+      }
+    },
+    "audio_stems_sum": {
+      "passed": true,
+      "evidence": {
+        "mix": {
+          "passed": true,
+          "max_absolute_error": 0.0,
+          "rms_error": 0.0,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "linear stem sum"
+        }
+      }
+    },
+    "audio_mux_binding": {
+      "passed": true,
+      "evidence": {
+        "cosine": 0.9993123545652508,
+        "rms_error": 0.0011406474865780264,
+        "max_rms": 0.0061440014074270145
+      }
+    },
+    "audio_declared_transform_binding": {
+      "passed": true,
+      "evidence": {
+        "impacts": {
+          "passed": true,
+          "max_absolute_error": 0.0,
+          "rms_error": 0.0,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "impacts"
+        },
+        "motion": {
+          "passed": true,
+          "max_absolute_error": 0.0,
+          "rms_error": 0.0,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "motion"
+        },
+        "ambience": {
+          "passed": true,
+          "max_absolute_error": 0.0,
+          "rms_error": 0.0,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "ambience"
+        },
+        "mix": {
+          "passed": true,
+          "max_absolute_error": 0.0,
+          "rms_error": 0.0,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "mix"
+        }
+      }
+    },
+    "audio_empty_execution": {
+      "passed": true,
+      "evidence": {
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 0.44660449028015137,
+        "network": "isolated",
+        "source_read_only": true
+      }
+    },
+    "audio_deletion": {
+      "passed": true,
+      "evidence": {
+        "impacts": {
+          "passed": true,
+          "max_absolute_error": 0.0,
+          "rms_error": 0.0,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "impacts"
+        },
+        "motion": {
+          "passed": true,
+          "max_absolute_error": 0.0,
+          "rms_error": 0.0,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "motion"
+        },
+        "ambience": {
+          "passed": true,
+          "max_absolute_error": 0.0,
+          "rms_error": 0.0,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "ambience"
+        },
+        "mix": {
+          "passed": true,
+          "max_absolute_error": 0.0,
+          "rms_error": 0.0,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "mix"
+        }
+      }
+    },
+    "audio_gain_execution": {
+      "passed": true,
+      "evidence": {
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 0.4835855960845947,
+        "network": "isolated",
+        "source_read_only": true
+      }
+    },
+    "audio_gain_edit": {
+      "passed": true,
+      "evidence": {
+        "impacts": {
+          "passed": true,
+          "max_absolute_error": 0.0,
+          "rms_error": 0.0,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "impacts"
+        },
+        "motion": {
+          "passed": true,
+          "max_absolute_error": 0.0,
+          "rms_error": 0.0,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "motion"
+        },
+        "ambience": {
+          "passed": true,
+          "max_absolute_error": 0.0,
+          "rms_error": 0.0,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "ambience"
+        },
+        "mix": {
+          "passed": true,
+          "max_absolute_error": 0.0,
+          "rms_error": 0.0,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "mix"
+        }
+      }
+    },
+    "audio_probe_execution": {
+      "passed": true,
+      "evidence": {
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 0.4844212532043457,
+        "network": "isolated",
+        "source_read_only": true
+      }
+    },
+    "audio_probe_transform": {
+      "passed": true,
+      "evidence": {
+        "impacts": {
+          "passed": true,
+          "max_absolute_error": 0.0,
+          "rms_error": 0.0,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "impacts"
+        },
+        "motion": {
+          "passed": true,
+          "max_absolute_error": 0.0,
+          "rms_error": 0.0,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "motion"
+        },
+        "ambience": {
+          "passed": true,
+          "max_absolute_error": 0.0,
+          "rms_error": 0.0,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "ambience"
+        },
+        "mix": {
+          "passed": true,
+          "max_absolute_error": 0.0,
+          "rms_error": 0.0,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "mix"
+        }
+      }
+    },
+    "audio_edit_execution": {
+      "passed": true,
+      "evidence": {
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "",
+        "seconds": 0.4807429313659668,
+        "network": "isolated",
+        "source_read_only": true
+      }
+    },
+    "audio_edit_transform": {
+      "passed": true,
+      "evidence": {
+        "impacts": {
+          "passed": true,
+          "max_absolute_error": 0.0,
+          "rms_error": 0.0,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "impacts"
+        },
+        "motion": {
+          "passed": true,
+          "max_absolute_error": 0.0,
+          "rms_error": 0.0,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "motion"
+        },
+        "ambience": {
+          "passed": true,
+          "max_absolute_error": 0.0,
+          "rms_error": 0.0,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "ambience"
+        },
+        "mix": {
+          "passed": true,
+          "max_absolute_error": 0.0,
+          "rms_error": 0.0,
+          "max_allowed": 0.0001220703125,
+          "rms_allowed": 4.57763671875e-05,
+          "label": "mix"
+        }
+      }
+    },
+    "visual_required_deliverables": {
+      "passed": true,
+      "evidence": []
+    },
+    "visual_binding_frames_available": {
+      "passed": true,
+      "evidence": {
+        "decoded": 3
+      }
+    },
+    "video_spec": {
+      "passed": true,
+      "evidence": {
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+            "profile": "High",
+            "codec_type": "video",
+            "codec_tag_string": "avc1",
+            "codec_tag": "0x31637661",
+            "width": 1920,
+            "height": 1080,
+            "coded_width": 1920,
+            "coded_height": 1080,
+            "closed_captions": 0,
+            "has_b_frames": 2,
+            "sample_aspect_ratio": "1:1",
+            "display_aspect_ratio": "16:9",
+            "pix_fmt": "yuvj420p",
+            "level": 40,
+            "color_range": "pc",
+            "color_space": "bt470bg",
+            "chroma_location": "center",
+            "refs": 1,
+            "is_avc": "true",
+            "nal_length_size": "4",
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "time_base": "1/90000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 900000,
+            "duration": "10.000000",
+            "bit_rate": "21782971",
+            "bits_per_raw_sample": "8",
+            "nb_frames": "300",
+            "disposition": {
+              "default": 1,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0
+            },
+            "tags": {
+              "language": "und",
+              "handler_name": "VideoHandler",
+              "vendor_id": "[0][0][0][0]"
+            }
+          }
+        ]
+      }
+    },
+    "visual_native_valid": {
+      "passed": true,
+      "evidence": null
+    },
+    "visible_annotated_objects": {
+      "passed": true,
+      "evidence": {
+        "present_objects": 46
+      }
+    },
+    "source_frame_render_0": {
+      "passed": true,
+      "evidence": {
+        "returncode": 0,
+        "stderr": "<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: EROFS: read-only file system, mkdir '/workspace/output/node_modules/.cache'\n",
+        "stdout": "Bundling 6%\nBundling 21%\nBundling 32%\nBundling 43%\nBundling 54%\nBundling 65%\nBundling 70%\nBundling 75%\nBundling 80%\nBundling 85%\nBundling 91%\nBundling 98%\nBundling 100%\nGetting composition\nComposition          Replica\nFormat               png\nOutput               /workspace/work/results/frame.png\nRendered 0/1\nRendered 0/1\nRendered 1/1\n+                    /workspace/work/results/frame.png\n"
+      }
+    },
+    "source_frame_render_1": {
+      "passed": true,
+      "evidence": {
+        "returncode": 0,
+        "stderr": "<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: EROFS: read-only file system, mkdir '/workspace/output/node_modules/.cache'\n",
+        "stdout": "Bundling 6%\nBundling 21%\nBundling 32%\nBundling 43%\nBundling 54%\nBundling 65%\nBundling 70%\nBundling 75%\nBundling 80%\nBundling 85%\nBundling 91%\nBundling 98%\nBundling 100%\nGetting composition\nComposition          Replica\nFormat               png\nOutput               /workspace/work/results/frame.png\nRendered 0/1\nRendered 0/1\nRendered 1/1\n+                    /workspace/work/results/frame.png\n"
+      }
+    },
+    "source_frame_render_2": {
+      "passed": true,
+      "evidence": {
+        "returncode": 0,
+        "stderr": "<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: EROFS: read-only file system, mkdir '/workspace/output/node_modules/.cache'\n",
+        "stdout": "Bundling 6%\nBundling 21%\nBundling 32%\nBundling 43%\nBundling 54%\nBundling 65%\nBundling 70%\nBundling 75%\nBundling 80%\nBundling 85%\nBundling 91%\nBundling 98%\nBundling 100%\nGetting composition\nComposition          Replica\nFormat               png\nOutput               /workspace/work/results/frame.png\nRendered 0/1\nRendered 0/1\nRendered 1/1\n+                    /workspace/work/results/frame.png\n"
+      }
+    },
+    "source_video_binding": {
+      "passed": true,
+      "evidence": [
+        {
+          "frame": 0,
+          "rgb_mae": 0.009209140240458324,
+          "tolerance": 0.025,
+          "passed": true
+        },
+        {
+          "frame": 149,
+          "rgb_mae": 0.007099400241063503,
+          "tolerance": 0.025,
+          "passed": true
+        },
+        {
+          "frame": 299,
+          "rgb_mae": 0.006111008356531913,
+          "tolerance": 0.025,
+          "passed": true
+        }
+      ]
+    }
+  },
+  "components": {
+    "audio": {
+      "score": 26.55531886836473,
+      "weight": 0.15,
+      "status": "valid"
+    },
+    "visual": {
+      "score": 16.195051091,
+      "weight": 0.85,
+      "status": "valid"
+    }
+  },
+  "formal_gpu_container_validated": false,
+  "runtime": {
+    "mode": "native-bwrap-proot-cpu",
+    "visual_receipt": {
+      "returncode": 0,
+      "seconds": 962.8132953643799,
+      "stdout": "{\"status\": \"valid\", \"score_100\": 18.46, \"delivery\": {\"passed\": null, \"available\": false}}\n{\"quality_protocol\": \"reconstruction-four-attributes-v2\", \"reward\": 0.16195051091, \"score_100\": 16.195051091}\n",
+      "stderr": "",
+      "runtime_mode": "native-bwrap-proot-cpu",
+      "formal_gpu_container_validated": false
+    },
+    "work_directory": "[server-workspace]/agent/sightline_sfx_v31_20261210/evaluation-work/sightline-ru9q4xqf"
+  },
+  "evidence": {
+    "audio_result": "audio-result.json",
+    "visual_native": "visual-native/"
+  },
+  "seconds": 1032.6328814029694
+}

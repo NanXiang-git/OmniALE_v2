@@ -1,0 +1,323 @@
+{
+  "task_id": "sightline-music",
+  "status": "prelabeled",
+  "judge_model": "gemini-4-hydrogen",
+  "fps": 30,
+  "events": [
+    {
+      "id": "M01",
+      "kind": "mechanism",
+      "source": "wheel-rotor",
+      "target": null,
+      "first_frame": 0,
+      "last_frame": 299,
+      "required": true,
+      "relative_strength": "medium",
+      "expectation": "Continuous bronze wheel mechanism, allowed to persist through offscreen shots. Required audible coverage is the union of visibly rotating wheel windows; split or full-length cues are both legitimate.",
+      "evidence": "00:00.000至00:03.100（第0-93帧），左侧青铜水车（wheel-rotor）持续转动，可见轮辐与悬挂铜桶沿圆周稳定移动。",
+      "status": "gemini_pilot",
+      "type": "sustained",
+      "duration_range": null,
+      "attribution_policy": "Audio attribution uses interchangeable marble/bucket/channel-seg families, not exact instance number; the visual matching rule is unchanged.",
+      "support_required_windows": [
+        [
+          0,
+          93
+        ],
+        [
+          172,
+          207
+        ],
+        [
+          242,
+          285
+        ]
+      ],
+      "allowed_frame_windows": [
+        [
+          0,
+          299
+        ]
+      ],
+      "allowed_windows": [
+        [
+          0,
+          299
+        ]
+      ]
+    },
+    {
+      "id": "W01",
+      "kind": "water_flow",
+      "source": "wheel-rotor",
+      "target": "pool-reflection",
+      "first_frame": 0,
+      "last_frame": 60,
+      "required": true,
+      "relative_strength": "quiet",
+      "expectation": "Soft continuous flowing/trickling water, may bridge offscreen shots.",
+      "evidence": "00:00.000至00:02.000（第0-60帧），水车旁有一股白色水流持续落入水面（pool-reflection），在落水点激起一圈圈白色涟漪。",
+      "status": "gemini_pilot",
+      "type": "sustained",
+      "duration_range": null,
+      "attribution_policy": "Audio attribution uses interchangeable marble/bucket/channel-seg families, not exact instance number; the visual matching rule is unchanged.",
+      "support_required_windows": [
+        [
+          0,
+          60
+        ]
+      ],
+      "allowed_frame_windows": [
+        [
+          0,
+          299
+        ]
+      ],
+      "accepted_source_families": [
+        "wheel-rotor",
+        "bucket"
+      ],
+      "accepted_target_families": [
+        "pool-reflection",
+        null
+      ],
+      "allowed_windows": [
+        [
+          0,
+          299
+        ]
+      ]
+    },
+    {
+      "id": "R01",
+      "kind": "rolling",
+      "source": "marble.00",
+      "target": "channel-seg.10",
+      "first_frame": 125,
+      "last_frame": 298,
+      "required": true,
+      "relative_strength": "quiet",
+      "expectation": "Quiet rolling/rattle of glass marbles on the aqueduct. Split visible intervals or a quiet continuous rolling bed are both legitimate.",
+      "evidence": "00:04.167至00:05.000（第125-150帧），近景中多颗彩色玻璃弹珠沿石质渡槽（channel-seg.10）由右向左清晰滚动。",
+      "status": "gemini_pilot",
+      "type": "sustained",
+      "duration_range": null,
+      "attribution_policy": "Audio attribution uses interchangeable marble/bucket/channel-seg families, not exact instance number; the visual matching rule is unchanged.",
+      "support_required_windows": [
+        [
+          125,
+          150
+        ],
+        [
+          287,
+          298
+        ]
+      ],
+      "allowed_frame_windows": [
+        [
+          0,
+          299
+        ]
+      ],
+      "accepted_target_families": [
+        "channel-seg",
+        "tower-helix",
+        null
+      ],
+      "allowed_windows": [
+        [
+          0,
+          299
+        ]
+      ]
+    },
+    {
+      "id": "E06",
+      "kind": "metal_hit",
+      "source": "marble.06",
+      "target": "gong-disc",
+      "first_frame": 204,
+      "last_frame": 210,
+      "required": true,
+      "relative_strength": "strong",
+      "expectation": "Resonant deep bronze gong strike with lingering metallic shimmer.",
+      "evidence": "00:06.800至00:07.000（第204-210帧），右侧青铜大锣（gong-disc）在第207帧前后（00:06.917）受撞击明显向右上方大幅摆动随后回荡。",
+      "status": "gemini_pilot",
+      "type": "instant",
+      "duration_range": [
+        0.12,
+        3.2
+      ],
+      "attribution_policy": "Audio attribution uses interchangeable marble/bucket/channel-seg families, not exact instance number; the visual matching rule is unchanged."
+    },
+    {
+      "id": "E07",
+      "kind": "splash",
+      "source": "marble.06",
+      "target": "pool-reflection",
+      "first_frame": 219,
+      "last_frame": 224,
+      "required": true,
+      "relative_strength": "medium",
+      "expectation": "Crisp plop and short water splash as the marble drops into the lagoon.",
+      "evidence": "00:07.300至00:07.467（第219-224帧），近景中带×2.11标记的弹珠从石质出口端垂直落下，约第222帧（00:07.417）砸入水面（pool-reflection）并溅起王冠形水花。",
+      "status": "gemini_pilot",
+      "type": "instant",
+      "duration_range": [
+        0.06,
+        0.5
+      ],
+      "attribution_policy": "Audio attribution uses interchangeable marble/bucket/channel-seg families, not exact instance number; the visual matching rule is unchanged."
+    },
+    {
+      "id": "E08",
+      "kind": "splash",
+      "source": "marble.07",
+      "target": "pool-reflection",
+      "first_frame": 229,
+      "last_frame": 235,
+      "required": true,
+      "relative_strength": "medium",
+      "expectation": "Crisp water plop and droplet splash immediately following the first marble.",
+      "evidence": "00:07.633至00:07.833（第229-235帧），近景中带×2.13标记的弹珠落入水面（pool-reflection），约第230-233帧（00:07.667-00:07.750）激起明显水花与飞沫。 Source simulation confirms marble07 at frame234; overlapping marble08 contact at233 is treated as a single audible splash cluster.",
+      "status": "gemini_pilot",
+      "type": "instant",
+      "duration_range": [
+        0.06,
+        0.5
+      ],
+      "attribution_policy": "Audio attribution uses interchangeable marble/bucket/channel-seg families, not exact instance number; the visual matching rule is unchanged."
+    },
+    {
+      "id": "E10",
+      "kind": "splash",
+      "source": "marble.13",
+      "target": "pool-reflection",
+      "first_frame": 256,
+      "last_frame": 263,
+      "required": false,
+      "relative_strength": "quiet",
+      "expectation": "Distant light water plop and ripple splash near the base of the spiral tower.",
+      "evidence": "00:08.533至00:08.767（第256-263帧），远景中弹珠自螺旋塔底端落入左侧水面（pool-reflection），第257-263帧可见塔基旁突然出现白色水花并扩散出同心波纹。",
+      "status": "gemini_pilot",
+      "type": "instant",
+      "duration_range": [
+        0.06,
+        0.5
+      ],
+      "attribution_policy": "Audio attribution uses interchangeable marble/bucket/channel-seg families, not exact instance number; the visual matching rule is unchanged."
+    },
+    {
+      "id": "E12",
+      "kind": "metal_hit",
+      "source": "marble.07",
+      "target": "gong-disc",
+      "first_frame": 217,
+      "last_frame": 221,
+      "required": false,
+      "relative_strength": "strong",
+      "expectation": "Resonant deep bronze gong strike with lingering metallic shimmer.",
+      "evidence": "Source simulation second gong strike atframe219; contact partly occluded in reference, optional only.",
+      "status": "gemini_pilot",
+      "type": "instant",
+      "duration_range": [
+        0.12,
+        2.7666666666666666
+      ],
+      "attribution_policy": "Audio attribution uses interchangeable marble/bucket/channel-seg families, not exact instance number; the visual matching rule is unchanged."
+    },
+    {
+      "id": "OPT_SPLASH_176",
+      "kind": "splash",
+      "source": "marble.09",
+      "target": "pool-reflection",
+      "first_frame": 174,
+      "last_frame": 178,
+      "required": false,
+      "relative_strength": "quiet",
+      "expectation": "Optional physically supported water contact; no credit required when occluded.",
+      "evidence": "Private source simulation splash at 5.8583s; allowed not mandatory because visibility is not independently established.",
+      "type": "instant",
+      "duration_range": [
+        0.06,
+        0.6
+      ],
+      "status": "prelabeled"
+    },
+    {
+      "id": "OPT_SPLASH_212",
+      "kind": "splash",
+      "source": "marble.10",
+      "target": "pool-reflection",
+      "first_frame": 210,
+      "last_frame": 214,
+      "required": false,
+      "relative_strength": "quiet",
+      "expectation": "Optional physically supported water contact; no credit required when occluded.",
+      "evidence": "Private source simulation splash at 7.0500s; allowed not mandatory because visibility is not independently established.",
+      "type": "instant",
+      "duration_range": [
+        0.06,
+        0.6
+      ],
+      "status": "prelabeled"
+    },
+    {
+      "id": "OPT_SPLASH_224",
+      "kind": "splash",
+      "source": "marble.11",
+      "target": "pool-reflection",
+      "first_frame": 222,
+      "last_frame": 226,
+      "required": false,
+      "relative_strength": "quiet",
+      "expectation": "Optional physically supported water contact; no credit required when occluded.",
+      "evidence": "Private source simulation splash at 7.4583s; allowed not mandatory because visibility is not independently established.",
+      "type": "instant",
+      "duration_range": [
+        0.06,
+        0.6
+      ],
+      "status": "prelabeled"
+    },
+    {
+      "id": "OPT_SPLASH_236",
+      "kind": "splash",
+      "source": "marble.12",
+      "target": "pool-reflection",
+      "first_frame": 234,
+      "last_frame": 238,
+      "required": false,
+      "relative_strength": "quiet",
+      "expectation": "Optional physically supported water contact; no credit required when occluded.",
+      "evidence": "Private source simulation splash at 7.8500s; allowed not mandatory because visibility is not independently established.",
+      "type": "instant",
+      "duration_range": [
+        0.06,
+        0.6
+      ],
+      "status": "prelabeled"
+    },
+    {
+      "id": "OPT_SPLASH_296",
+      "kind": "splash",
+      "source": "marble.14",
+      "target": "pool-reflection",
+      "first_frame": 294,
+      "last_frame": 298,
+      "required": false,
+      "relative_strength": "quiet",
+      "expectation": "Optional physically supported water contact; no credit required when occluded.",
+      "evidence": "Private source simulation splash at 9.8500s; allowed not mandatory because visibility is not independently established.",
+      "type": "instant",
+      "duration_range": [
+        0.06,
+        0.15000000000000036
+      ],
+      "status": "prelabeled"
+    }
+  ],
+  "reviewers": [],
+  "provenance": "AI visual prelabels from gemini-4-hydrogen. No independent human sign-off. Source identifiers are family-level for interchangeable marbles. Preview experiment only.",
+  "continuous_sound_policy": "Ongoing physical sources may remain audible outside visible shots. Required visible-window union coverage is measured, not camera-cut onset/stop. Split and continuous event declarations are valid."
+}

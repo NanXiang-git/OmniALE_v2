@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "events": [
+    {"id":"wheel-near","source":"wheel-rotor","target":null,"kind":"mechanism","cue_id":"c05","onset":0,"duration":2.35,"gain":0.105,"pan":-0.47},
+    {"id":"wheel-mid","source":"wheel-rotor","target":null,"kind":"mechanism","cue_id":"c05","onset":2.28,"duration":2.5,"gain":0.076,"pan":-0.36},
+    {"id":"wheel-approach","source":"wheel-rotor","target":null,"kind":"mechanism","cue_id":"c05","onset":4.69,"duration":2.58,"gain":0.116,"pan":-0.48},
+    {"id":"wheel-tail","source":"wheel-rotor","target":null,"kind":"mechanism","cue_id":"c05","onset":7.19,"duration":2.81,"gain":0.068,"pan":-0.40},
+    {"id":"water-outflow","source":"bucket.00","target":"pool-reflection","kind":"water_flow","cue_id":"c03","onset":0,"duration":2.41,"gain":0.103,"pan":-0.35},
+    {"id":"water-running","source":"bucket.00","target":"pool-reflection","kind":"water_flow","cue_id":"c03","onset":2.33,"duration":2.52,"gain":0.069,"pan":-0.28},
+    {"id":"water-return","source":"bucket.00","target":"pool-reflection","kind":"water_flow","cue_id":"c03","onset":4.77,"duration":2.59,"gain":0.097,"pan":-0.43},
+    {"id":"water-distant","source":"bucket.00","target":"pool-reflection","kind":"water_flow","cue_id":"c03","onset":7.27,"duration":2.73,"gain":0.064,"pan":-0.31},
+    {"id":"channel-rolling-opening","source":"marble.00","target":"channel-seg.10","kind":"rolling","cue_id":"c01","onset":0,"duration":2.26,"gain":0.123,"pan":0.16},
+    {"id":"helix-rolling","source":"marble.11","target":"tower-helix","kind":"rolling","cue_id":"c01","onset":2.05,"duration":2.39,"gain":0.106,"pan":-0.08},
+    {"id":"upper-ratchet","source":"ratchet-gear","target":"tower-helix","kind":"mechanism","cue_id":"c05","onset":2.46,"duration":1.69,"gain":0.060,"pan":0.15},
+    {"id":"seam-rolling","source":"marble.09","target":"channel-seg.10","kind":"rolling","cue_id":"c01","onset":3.94,"duration":1.53,"gain":0.184,"pan":-0.09},
+    {"id":"lip-chip","source":"marble.11","target":"channel-seg.10","kind":"stone_hit","cue_id":"c06","onset":4.57,"duration":0.45,"gain":0.36,"pan":0.04},
+    {"id":"channel-rolling-middle","source":"marble.06","target":"channel-seg.10","kind":"rolling","cue_id":"c01","onset":5.33,"duration":1.77,"gain":0.114,"pan":0.24},
+    {"id":"gong-contact","source":"marble.14","target":"gong-disc","kind":"metal_hit","cue_id":"c04","onset":6.93,"duration":1.99,"gain":0.54,"pan":0.34},
+    {"id":"first-drop","source":"marble.14","target":"pool-reflection","kind":"splash","cue_id":"c02","onset":7.47,"duration":0.64,"gain":0.42,"pan":0.02},
+    {"id":"second-drop","source":"marble.15","target":"pool-reflection","kind":"splash","cue_id":"c02","onset":7.79,"duration":0.57,"gain":0.36,"pan":0.12},
+    {"id":"lagoon-drop-left","source":"marble.16","target":"pool-reflection","kind":"splash","cue_id":"c02","onset":8.16,"duration":0.68,"gain":0.28,"pan":-0.56},
+    {"id":"lagoon-drop-right","source":"marble.17","target":"pool-reflection","kind":"splash","cue_id":"c02","onset":8.28,"duration":0.58,"gain":0.24,"pan":-0.38},
+    {"id":"channel-rolling-ending","source":"marble.21","target":"channel-seg.10","kind":"rolling","cue_id":"c01","onset":8.47,"duration":1.53,"gain":0.14,"pan":0.14}
+  ]
+}

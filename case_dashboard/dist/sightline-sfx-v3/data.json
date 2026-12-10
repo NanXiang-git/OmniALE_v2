@@ -1,0 +1,3818 @@
+{
+  "updated": 1796915612.0102177,
+  "title": "Sightline · 看画面配音效",
+  "revision": "3.1.1-cue-foley-required-priority",
+  "state": {
+    "status": "complete",
+    "revision": "3.1.1-cue-foley-required-priority",
+    "score": 18.578503022310592,
+    "original_frozen_score": 17.749091257604707,
+    "human_signoff": false,
+    "formal_gpu_container_validated": false
+  },
+  "inputs": [
+    {
+      "path": "ANNOTATION-PROTOCOL.md",
+      "bytes": 2260,
+      "url": "inputs/ANNOTATION-PROTOCOL.md"
+    },
+    {
+      "path": "LEGAL-NOTICES.txt",
+      "bytes": 3032,
+      "url": "inputs/LEGAL-NOTICES.txt"
+    },
+    {
+      "path": "MOTION-GUIDE.md",
+      "bytes": 1565,
+      "url": "inputs/MOTION-GUIDE.md"
+    },
+    {
+      "path": "audio/cues/c01.wav",
+      "bytes": 192044,
+      "url": "inputs/audio/cues/c01.wav"
+    },
+    {
+      "path": "audio/cues/c02.wav",
+      "bytes": 192044,
+      "url": "inputs/audio/cues/c02.wav"
+    },
+    {
+      "path": "audio/cues/c03.wav",
+      "bytes": 192044,
+      "url": "inputs/audio/cues/c03.wav"
+    },
+    {
+      "path": "audio/cues/c04.wav",
+      "bytes": 192044,
+      "url": "inputs/audio/cues/c04.wav"
+    },
+    {
+      "path": "audio/cues/c05.wav",
+      "bytes": 192044,
+      "url": "inputs/audio/cues/c05.wav"
+    },
+    {
+      "path": "audio/cues/c06.wav",
+      "bytes": 192044,
+      "url": "inputs/audio/cues/c06.wav"
+    },
+    {
+      "path": "audio/cues/c07.wav",
+      "bytes": 192044,
+      "url": "inputs/audio/cues/c07.wav"
+    },
+    {
+      "path": "audio/cues/c08.wav",
+      "bytes": 192044,
+      "url": "inputs/audio/cues/c08.wav"
+    },
+    {
+      "path": "audio/events-format.md",
+      "bytes": 4081,
+      "url": "inputs/audio/events-format.md"
+    },
+    {
+      "path": "format.md",
+      "bytes": 3991,
+      "url": "inputs/format.md"
+    },
+    {
+      "path": "materials.json",
+      "bytes": 16370,
+      "url": "inputs/materials.json"
+    },
+    {
+      "path": "motion-contract.json",
+      "bytes": 1371,
+      "url": "inputs/motion-contract.json"
+    },
+    {
+      "path": "motion.cjs",
+      "bytes": 5539,
+      "url": "inputs/motion.cjs"
+    },
+    {
+      "path": "objects.json",
+      "bytes": 6471,
+      "url": "inputs/objects.json"
+    },
+    {
+      "path": "reference.mp4",
+      "bytes": 41987265,
+      "url": "inputs/reference.mp4"
+    },
+    {
+      "path": "render.sh",
+      "bytes": 67,
+      "url": "inputs/render.sh"
+    },
+    {
+      "path": "starter/package-lock.json",
+      "bytes": 161109,
+      "url": "inputs/starter/package-lock.json"
+    },
+    {
+      "path": "starter/package.json",
+      "bytes": 929,
+      "url": "inputs/starter/package.json"
+    },
+    {
+      "path": "starter/public/LEGAL-NOTICES.txt",
+      "bytes": 3032,
+      "url": "inputs/starter/public/LEGAL-NOTICES.txt"
+    },
+    {
+      "path": "starter/public/fonts/README.md",
+      "bytes": 1292,
+      "url": "inputs/starter/public/fonts/README.md"
+    },
+    {
+      "path": "starter/public/fonts/ibm-plex-mono/IBMPlexMono-Bold.ttf",
+      "bytes": 137784,
+      "url": "inputs/starter/public/fonts/ibm-plex-mono/IBMPlexMono-Bold.ttf"
+    },
+    {
+      "path": "starter/public/fonts/ibm-plex-mono/IBMPlexMono-Italic.ttf",
+      "bytes": 143920,
+      "url": "inputs/starter/public/fonts/ibm-plex-mono/IBMPlexMono-Italic.ttf"
+    },
+    {
+      "path": "starter/public/fonts/ibm-plex-mono/IBMPlexMono-Light.ttf",
+      "bytes": 135216,
+      "url": "inputs/starter/public/fonts/ibm-plex-mono/IBMPlexMono-Light.ttf"
+    },
+    {
+      "path": "starter/public/fonts/ibm-plex-mono/IBMPlexMono-Medium.ttf",
+      "bytes": 136704,
+      "url": "inputs/starter/public/fonts/ibm-plex-mono/IBMPlexMono-Medium.ttf"
+    },
+    {
+      "path": "starter/public/fonts/ibm-plex-mono/IBMPlexMono-Regular.ttf",
+      "bytes": 135580,
+      "url": "inputs/starter/public/fonts/ibm-plex-mono/IBMPlexMono-Regular.ttf"
+    },
+    {
+      "path": "starter/public/fonts/ibm-plex-mono/IBMPlexMono-SemiBold.ttf",
+      "bytes": 140216,
+      "url": "inputs/starter/public/fonts/ibm-plex-mono/IBMPlexMono-SemiBold.ttf"
+    },
+    {
+      "path": "starter/public/fonts/ibm-plex-mono/OFL.txt",
+      "bytes": 4456,
+      "url": "inputs/starter/public/fonts/ibm-plex-mono/OFL.txt"
+    },
+    {
+      "path": "starter/public/fonts/ibm-plex-sans/IBMPlexSans-Italic-VF.ttf",
+      "bytes": 599624,
+      "url": "inputs/starter/public/fonts/ibm-plex-sans/IBMPlexSans-Italic-VF.ttf"
+    },
+    {
+      "path": "starter/public/fonts/ibm-plex-sans/IBMPlexSans-VF.ttf",
+      "bytes": 537244,
+      "url": "inputs/starter/public/fonts/ibm-plex-sans/IBMPlexSans-VF.ttf"
+    },
+    {
+      "path": "starter/public/fonts/ibm-plex-sans/OFL.txt",
+      "bytes": 4456,
+      "url": "inputs/starter/public/fonts/ibm-plex-sans/OFL.txt"
+    },
+    {
+      "path": "starter/public/fonts/inter/Inter-Italic-VF.ttf",
+      "bytes": 906596,
+      "url": "inputs/starter/public/fonts/inter/Inter-Italic-VF.ttf"
+    },
+    {
+      "path": "starter/public/fonts/inter/Inter-VF.ttf",
+      "bytes": 876576,
+      "url": "inputs/starter/public/fonts/inter/Inter-VF.ttf"
+    },
+    {
+      "path": "starter/public/fonts/inter/OFL.txt",
+      "bytes": 4377,
+      "url": "inputs/starter/public/fonts/inter/OFL.txt"
+    },
+    {
+      "path": "starter/public/fonts/jetbrains-mono/JetBrainsMono-Italic-VF.ttf",
+      "bytes": 191556,
+      "url": "inputs/starter/public/fonts/jetbrains-mono/JetBrainsMono-Italic-VF.ttf"
+    },
+    {
+      "path": "starter/public/fonts/jetbrains-mono/JetBrainsMono-VF.ttf",
+      "bytes": 187208,
+      "url": "inputs/starter/public/fonts/jetbrains-mono/JetBrainsMono-VF.ttf"
+    },
+    {
+      "path": "starter/public/fonts/jetbrains-mono/OFL.txt",
+      "bytes": 4399,
+      "url": "inputs/starter/public/fonts/jetbrains-mono/OFL.txt"
+    },
+    {
+      "path": "starter/public/fonts/playfair-display/OFL.txt",
+      "bytes": 4449,
+      "url": "inputs/starter/public/fonts/playfair-display/OFL.txt"
+    },
+    {
+      "path": "starter/public/fonts/playfair-display/PlayfairDisplay-Italic-VF.ttf",
+      "bytes": 278688,
+      "url": "inputs/starter/public/fonts/playfair-display/PlayfairDisplay-Italic-VF.ttf"
+    },
+    {
+      "path": "starter/public/fonts/playfair-display/PlayfairDisplay-VF.ttf",
+      "bytes": 300724,
+      "url": "inputs/starter/public/fonts/playfair-display/PlayfairDisplay-VF.ttf"
+    },
+    {
+      "path": "starter/public/fonts/source-serif-4/OFL.txt",
+      "bytes": 4400,
+      "url": "inputs/starter/public/fonts/source-serif-4/OFL.txt"
+    },
+    {
+      "path": "starter/public/fonts/source-serif-4/SourceSerif4-Italic-VF.ttf",
+      "bytes": 855432,
+      "url": "inputs/starter/public/fonts/source-serif-4/SourceSerif4-Italic-VF.ttf"
+    },
+    {
+      "path": "starter/public/fonts/source-serif-4/SourceSerif4-VF.ttf",
+      "bytes": 1209508,
+      "url": "inputs/starter/public/fonts/source-serif-4/SourceSerif4-VF.ttf"
+    },
+    {
+      "path": "starter/public/hdri/venice_sunset_2k.hdr",
+      "bytes": 5723224,
+      "url": "inputs/starter/public/hdri/venice_sunset_2k.hdr"
+    },
+    {
+      "path": "starter/public/tex/concrete_wall_003_diff_2k.jpg",
+      "bytes": 1083378,
+      "url": "inputs/starter/public/tex/concrete_wall_003_diff_2k.jpg"
+    },
+    {
+      "path": "starter/public/tex/concrete_wall_003_nor_gl_2k.jpg",
+      "bytes": 978992,
+      "url": "inputs/starter/public/tex/concrete_wall_003_nor_gl_2k.jpg"
+    },
+    {
+      "path": "starter/public/tex/concrete_wall_003_rough_2k.jpg",
+      "bytes": 1043780,
+      "url": "inputs/starter/public/tex/concrete_wall_003_rough_2k.jpg"
+    },
+    {
+      "path": "starter/public/tex/marble_01_diff_2k.jpg",
+      "bytes": 1269188,
+      "url": "inputs/starter/public/tex/marble_01_diff_2k.jpg"
+    },
+    {
+      "path": "starter/public/tex/marble_01_nor_gl_2k.jpg",
+      "bytes": 409581,
+      "url": "inputs/starter/public/tex/marble_01_nor_gl_2k.jpg"
+    },
+    {
+      "path": "starter/public/tex/marble_01_rough_2k.jpg",
+      "bytes": 281388,
+      "url": "inputs/starter/public/tex/marble_01_rough_2k.jpg"
+    },
+    {
+      "path": "starter/public/tex/metal009_nor_gl.jpg",
+      "bytes": 4120356,
+      "url": "inputs/starter/public/tex/metal009_nor_gl.jpg"
+    },
+    {
+      "path": "starter/public/tex/metal009_rough.jpg",
+      "bytes": 1891607,
+      "url": "inputs/starter/public/tex/metal009_rough.jpg"
+    },
+    {
+      "path": "starter/public/tex/rough_concrete_diff_2k.jpg",
+      "bytes": 4355641,
+      "url": "inputs/starter/public/tex/rough_concrete_diff_2k.jpg"
+    },
+    {
+      "path": "starter/public/tex/rough_concrete_nor_gl_2k.jpg",
+      "bytes": 5351725,
+      "url": "inputs/starter/public/tex/rough_concrete_nor_gl_2k.jpg"
+    },
+    {
+      "path": "starter/public/tex/rough_concrete_rough_2k.jpg",
+      "bytes": 2338332,
+      "url": "inputs/starter/public/tex/rough_concrete_rough_2k.jpg"
+    },
+    {
+      "path": "starter/public/vendor/three/APACHE-2.0.txt",
+      "bytes": 11357,
+      "url": "inputs/starter/public/vendor/three/APACHE-2.0.txt"
+    },
+    {
+      "path": "starter/public/vendor/three/README.md",
+      "bytes": 517,
+      "url": "inputs/starter/public/vendor/three/README.md"
+    },
+    {
+      "path": "starter/public/vendor/three/THREE-LICENSE.txt",
+      "bytes": 1081,
+      "url": "inputs/starter/public/vendor/three/THREE-LICENSE.txt"
+    },
+    {
+      "path": "starter/public/vendor/three/basis/README.md",
+      "bytes": 1448,
+      "url": "inputs/starter/public/vendor/three/basis/README.md"
+    },
+    {
+      "path": "starter/public/vendor/three/basis/basis_transcoder.js",
+      "bytes": 57529,
+      "url": "inputs/starter/public/vendor/three/basis/basis_transcoder.js"
+    },
+    {
+      "path": "starter/public/vendor/three/basis/basis_transcoder.wasm",
+      "bytes": 527333,
+      "url": "inputs/starter/public/vendor/three/basis/basis_transcoder.wasm"
+    },
+    {
+      "path": "starter/public/vendor/three/draco/README.md",
+      "bytes": 1489,
+      "url": "inputs/starter/public/vendor/three/draco/README.md"
+    },
+    {
+      "path": "starter/public/vendor/three/draco/gltf/draco_decoder.js",
+      "bytes": 512465,
+      "url": "inputs/starter/public/vendor/three/draco/gltf/draco_decoder.js"
+    },
+    {
+      "path": "starter/public/vendor/three/draco/gltf/draco_decoder.wasm",
+      "bytes": 192420,
+      "url": "inputs/starter/public/vendor/three/draco/gltf/draco_decoder.wasm"
+    },
+    {
+      "path": "starter/public/vendor/three/draco/gltf/draco_wasm_wrapper.js",
+      "bytes": 58456,
+      "url": "inputs/starter/public/vendor/three/draco/gltf/draco_wasm_wrapper.js"
+    },
+    {
+      "path": "starter/remotion.config.ts",
+      "bytes": 154,
+      "url": "inputs/starter/remotion.config.ts"
+    },
+    {
+      "path": "starter/src/Replica.tsx",
+      "bytes": 150,
+      "url": "inputs/starter/src/Replica.tsx"
+    },
+    {
+      "path": "starter/src/index.tsx",
+      "bytes": 243,
+      "url": "inputs/starter/src/index.tsx"
+    },
+    {
+      "path": "starter/tsconfig.json",
+      "bytes": 371,
+      "url": "inputs/starter/tsconfig.json"
+    },
+    {
+      "path": "submission_schema.json",
+      "bytes": 2124,
+      "url": "inputs/submission_schema.json"
+    }
+  ],
+  "original_result": {
+    "schema_version": "omniale-eval-1",
+    "task_id": "sightline-music",
+    "task_revision": "3.1.0-cue-foley",
+    "aggregation_revision": "visual85-sfx15-cue-foley-v31",
+    "status": "valid",
+    "score": 17.749091257604707,
+    "score_100": 17.749091257604707,
+    "passed": null,
+    "pass_policy": "not_defined_per_specification",
+    "hard_gates": {
+      "submission_directory": {
+        "passed": true,
+        "evidence": "Submission directory required"
+      },
+      "no_symlinks": {
+        "passed": true,
+        "evidence": "Submission symlinks prohibited"
+      },
+      "size_limit": {
+        "passed": true,
+        "evidence": "Source and runtime assets <=512 MiB"
+      },
+      "required_deliverables": {
+        "passed": true,
+        "evidence": []
+      },
+      "parse_video": {
+        "passed": true,
+        "evidence": ""
+      },
+      "video_stream_present": {
+        "passed": true,
+        "evidence": "No delivered video"
+      },
+      "decode_frames": {
+        "passed": true,
+        "evidence": ""
+      },
+      "visual_nonblank": {
+        "passed": true,
+        "evidence": {
+          "sample_std": [
+            0.24850031407954334,
+            0.2760854181399007,
+            0.20429937008023588
+          ],
+          "minimum": 0.00392156862745098
+        }
+      },
+      "audio_required_deliverables": {
+        "passed": true,
+        "evidence": []
+      },
+      "mux_audio_spec": {
+        "passed": true,
+        "evidence": [
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_long_name": "AAC (Advanced Audio Coding)",
+            "profile": "LC",
+            "codec_type": "audio",
+            "codec_tag_string": "mp4a",
+            "codec_tag": "0x6134706d",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "time_base": "1/48000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 480000,
+            "duration": "10.000000",
+            "bit_rate": "319119",
+            "nb_frames": "470",
+            "disposition": {
+              "default": 1,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0
+            },
+            "tags": {
+              "language": "und",
+              "handler_name": "SoundHandler",
+              "vendor_id": "[0][0][0][0]"
+            }
+          }
+        ]
+      },
+      "audio_cue_integrity": {
+        "passed": true,
+        "evidence": {
+          "c01": true,
+          "c02": true,
+          "c03": true,
+          "c04": true,
+          "c05": true,
+          "c06": true,
+          "c07": true,
+          "c08": true
+        }
+      },
+      "audio_events_valid": {
+        "passed": true,
+        "evidence": {
+          "events": 20
+        }
+      },
+      "audio_non_silent_mix": {
+        "passed": true,
+        "evidence": {
+          "impacts": 0.024226754415068615,
+          "motion": 0.019025203535701234,
+          "ambience": 0.0,
+          "mix": 0.03072000703713507
+        }
+      },
+      "audio_unclipped": {
+        "passed": true,
+        "evidence": {
+          "impacts": 0.3248291015625,
+          "motion": 0.117034912109375,
+          "ambience": 0.0,
+          "mix": 0.342132568359375
+        }
+      },
+      "audio_replay_execution": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "seconds": 0.5337250232696533,
+          "network": "isolated",
+          "source_read_only": true
+        }
+      },
+      "audio_reproducible": {
+        "passed": true,
+        "evidence": {
+          "impacts": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "impacts"
+          },
+          "motion": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "motion"
+          },
+          "ambience": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "ambience"
+          },
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "mix"
+          }
+        }
+      },
+      "audio_stems_sum": {
+        "passed": true,
+        "evidence": {
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "linear stem sum"
+          }
+        }
+      },
+      "audio_mux_binding": {
+        "passed": true,
+        "evidence": {
+          "cosine": 0.9993123545652508,
+          "rms_error": 0.0011406474865780264,
+          "max_rms": 0.0061440014074270145
+        }
+      },
+      "audio_declared_transform_binding": {
+        "passed": true,
+        "evidence": {
+          "impacts": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "impacts"
+          },
+          "motion": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "motion"
+          },
+          "ambience": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "ambience"
+          },
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "mix"
+          }
+        }
+      },
+      "audio_empty_execution": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "seconds": 0.44660449028015137,
+          "network": "isolated",
+          "source_read_only": true
+        }
+      },
+      "audio_deletion": {
+        "passed": true,
+        "evidence": {
+          "impacts": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "impacts"
+          },
+          "motion": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "motion"
+          },
+          "ambience": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "ambience"
+          },
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "mix"
+          }
+        }
+      },
+      "audio_gain_execution": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "seconds": 0.4835855960845947,
+          "network": "isolated",
+          "source_read_only": true
+        }
+      },
+      "audio_gain_edit": {
+        "passed": true,
+        "evidence": {
+          "impacts": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "impacts"
+          },
+          "motion": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "motion"
+          },
+          "ambience": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "ambience"
+          },
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "mix"
+          }
+        }
+      },
+      "audio_probe_execution": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "seconds": 0.4844212532043457,
+          "network": "isolated",
+          "source_read_only": true
+        }
+      },
+      "audio_probe_transform": {
+        "passed": true,
+        "evidence": {
+          "impacts": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "impacts"
+          },
+          "motion": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "motion"
+          },
+          "ambience": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "ambience"
+          },
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "mix"
+          }
+        }
+      },
+      "audio_edit_execution": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "seconds": 0.4807429313659668,
+          "network": "isolated",
+          "source_read_only": true
+        }
+      },
+      "audio_edit_transform": {
+        "passed": true,
+        "evidence": {
+          "impacts": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "impacts"
+          },
+          "motion": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "motion"
+          },
+          "ambience": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "ambience"
+          },
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "mix"
+          }
+        }
+      },
+      "visual_required_deliverables": {
+        "passed": true,
+        "evidence": []
+      },
+      "visual_binding_frames_available": {
+        "passed": true,
+        "evidence": {
+          "decoded": 3
+        }
+      },
+      "video_spec": {
+        "passed": true,
+        "evidence": {
+          "streams": [
+            {
+              "index": 0,
+              "codec_name": "h264",
+              "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+              "profile": "High",
+              "codec_type": "video",
+              "codec_tag_string": "avc1",
+              "codec_tag": "0x31637661",
+              "width": 1920,
+              "height": 1080,
+              "coded_width": 1920,
+              "coded_height": 1080,
+              "closed_captions": 0,
+              "has_b_frames": 2,
+              "sample_aspect_ratio": "1:1",
+              "display_aspect_ratio": "16:9",
+              "pix_fmt": "yuvj420p",
+              "level": 40,
+              "color_range": "pc",
+              "color_space": "bt470bg",
+              "chroma_location": "center",
+              "refs": 1,
+              "is_avc": "true",
+              "nal_length_size": "4",
+              "r_frame_rate": "30/1",
+              "avg_frame_rate": "30/1",
+              "time_base": "1/90000",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 900000,
+              "duration": "10.000000",
+              "bit_rate": "21782971",
+              "bits_per_raw_sample": "8",
+              "nb_frames": "300",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "VideoHandler",
+                "vendor_id": "[0][0][0][0]"
+              }
+            }
+          ]
+        }
+      },
+      "visual_native_valid": {
+        "passed": true,
+        "evidence": null
+      },
+      "visible_annotated_objects": {
+        "passed": true,
+        "evidence": {
+          "present_objects": 46
+        }
+      },
+      "source_frame_render_0": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stderr": "<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: EROFS: read-only file system, mkdir '/workspace/output/node_modules/.cache'\n",
+          "stdout": "Bundling 6%\nBundling 21%\nBundling 32%\nBundling 43%\nBundling 54%\nBundling 65%\nBundling 70%\nBundling 75%\nBundling 80%\nBundling 85%\nBundling 91%\nBundling 98%\nBundling 100%\nGetting composition\nComposition          Replica\nFormat               png\nOutput               /workspace/work/results/frame.png\nRendered 0/1\nRendered 0/1\nRendered 1/1\n+                    /workspace/work/results/frame.png\n"
+        }
+      },
+      "source_frame_render_1": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stderr": "<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: EROFS: read-only file system, mkdir '/workspace/output/node_modules/.cache'\n",
+          "stdout": "Bundling 6%\nBundling 21%\nBundling 32%\nBundling 43%\nBundling 54%\nBundling 65%\nBundling 70%\nBundling 75%\nBundling 80%\nBundling 85%\nBundling 91%\nBundling 98%\nBundling 100%\nGetting composition\nComposition          Replica\nFormat               png\nOutput               /workspace/work/results/frame.png\nRendered 0/1\nRendered 0/1\nRendered 1/1\n+                    /workspace/work/results/frame.png\n"
+        }
+      },
+      "source_frame_render_2": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stderr": "<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: EROFS: read-only file system, mkdir '/workspace/output/node_modules/.cache'\n",
+          "stdout": "Bundling 6%\nBundling 21%\nBundling 32%\nBundling 43%\nBundling 54%\nBundling 65%\nBundling 70%\nBundling 75%\nBundling 80%\nBundling 85%\nBundling 91%\nBundling 98%\nBundling 100%\nGetting composition\nComposition          Replica\nFormat               png\nOutput               /workspace/work/results/frame.png\nRendered 0/1\nRendered 0/1\nRendered 1/1\n+                    /workspace/work/results/frame.png\n"
+        }
+      },
+      "source_video_binding": {
+        "passed": true,
+        "evidence": [
+          {
+            "frame": 0,
+            "rgb_mae": 0.009209140240458324,
+            "tolerance": 0.025,
+            "passed": true
+          },
+          {
+            "frame": 149,
+            "rgb_mae": 0.007099400241063503,
+            "tolerance": 0.025,
+            "passed": true
+          },
+          {
+            "frame": 299,
+            "rgb_mae": 0.006111008356531913,
+            "tolerance": 0.025,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "components": {
+      "audio": {
+        "score": 26.55531886836473,
+        "weight": 0.15,
+        "status": "valid"
+      },
+      "visual": {
+        "score": 16.195051091,
+        "weight": 0.85,
+        "status": "valid"
+      }
+    },
+    "formal_gpu_container_validated": false,
+    "runtime": {
+      "mode": "native-bwrap-proot-cpu",
+      "visual_receipt": {
+        "returncode": 0,
+        "seconds": 962.8132953643799,
+        "stdout": "{\"status\": \"valid\", \"score_100\": 18.46, \"delivery\": {\"passed\": null, \"available\": false}}\n{\"quality_protocol\": \"reconstruction-four-attributes-v2\", \"reward\": 0.16195051091, \"score_100\": 16.195051091}\n",
+        "stderr": "",
+        "runtime_mode": "native-bwrap-proot-cpu",
+        "formal_gpu_container_validated": false
+      },
+      "work_directory": "[server-workspace]/agent/sightline_sfx_v31_20261210/evaluation-work/sightline-ru9q4xqf"
+    },
+    "evidence": {
+      "audio_result": "audio-result.json",
+      "visual_native": "visual-native/"
+    },
+    "seconds": 1032.6328814029694
+  },
+  "model": {
+    "model": "gpt-6.2-sol",
+    "effort": "xhigh",
+    "time_limit_seconds": 18000,
+    "started_at": 1796912852.3649836,
+    "status": "exited",
+    "last_provider": "nju-link",
+    "launches": 2,
+    "exit_code": 0,
+    "seconds": 1835.6737265586853,
+    "candidate_unchanged": true
+  },
+  "result": {
+    "schema_version": "omniale-eval-1",
+    "task_id": "sightline-music",
+    "task_revision": "3.1.1-cue-foley-required-priority",
+    "aggregation_revision": "visual85-sfx15-cue-foley-v311",
+    "status": "valid",
+    "score": 18.578503022310592,
+    "score_100": 18.578503022310592,
+    "passed": null,
+    "pass_policy": "not_defined_per_specification",
+    "hard_gates": {
+      "submission_directory": {
+        "passed": true,
+        "evidence": "Submission directory required"
+      },
+      "no_symlinks": {
+        "passed": true,
+        "evidence": "Submission symlinks prohibited"
+      },
+      "size_limit": {
+        "passed": true,
+        "evidence": "Source and runtime assets <=512 MiB"
+      },
+      "required_deliverables": {
+        "passed": true,
+        "evidence": []
+      },
+      "parse_video": {
+        "passed": true,
+        "evidence": ""
+      },
+      "video_stream_present": {
+        "passed": true,
+        "evidence": "No delivered video"
+      },
+      "decode_frames": {
+        "passed": true,
+        "evidence": ""
+      },
+      "visual_nonblank": {
+        "passed": true,
+        "evidence": {
+          "sample_std": [
+            0.24850031407954334,
+            0.2760854181399007,
+            0.20429937008023588
+          ],
+          "minimum": 0.00392156862745098
+        }
+      },
+      "audio_required_deliverables": {
+        "passed": true,
+        "evidence": []
+      },
+      "mux_audio_spec": {
+        "passed": true,
+        "evidence": [
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_long_name": "AAC (Advanced Audio Coding)",
+            "profile": "LC",
+            "codec_type": "audio",
+            "codec_tag_string": "mp4a",
+            "codec_tag": "0x6134706d",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "time_base": "1/48000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 480000,
+            "duration": "10.000000",
+            "bit_rate": "319119",
+            "nb_frames": "470",
+            "disposition": {
+              "default": 1,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0
+            },
+            "tags": {
+              "language": "und",
+              "handler_name": "SoundHandler",
+              "vendor_id": "[0][0][0][0]"
+            }
+          }
+        ]
+      },
+      "audio_cue_integrity": {
+        "passed": true,
+        "evidence": {
+          "c01": true,
+          "c02": true,
+          "c03": true,
+          "c04": true,
+          "c05": true,
+          "c06": true,
+          "c07": true,
+          "c08": true
+        }
+      },
+      "audio_events_valid": {
+        "passed": true,
+        "evidence": {
+          "events": 20
+        }
+      },
+      "audio_non_silent_mix": {
+        "passed": true,
+        "evidence": {
+          "impacts": 0.024226754415068615,
+          "motion": 0.019025203535701234,
+          "ambience": 0.0,
+          "mix": 0.03072000703713507
+        }
+      },
+      "audio_unclipped": {
+        "passed": true,
+        "evidence": {
+          "impacts": 0.3248291015625,
+          "motion": 0.117034912109375,
+          "ambience": 0.0,
+          "mix": 0.342132568359375
+        }
+      },
+      "audio_replay_execution": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "seconds": 0.5295653343200684,
+          "network": "isolated",
+          "source_read_only": true
+        }
+      },
+      "audio_reproducible": {
+        "passed": true,
+        "evidence": {
+          "impacts": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "impacts"
+          },
+          "motion": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "motion"
+          },
+          "ambience": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "ambience"
+          },
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "mix"
+          }
+        }
+      },
+      "audio_stems_sum": {
+        "passed": true,
+        "evidence": {
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "linear stem sum"
+          }
+        }
+      },
+      "audio_mux_binding": {
+        "passed": true,
+        "evidence": {
+          "cosine": 0.9993123545652608,
+          "rms_error": 0.0011406474865780264,
+          "max_rms": 0.0061440014074270145
+        }
+      },
+      "audio_declared_transform_binding": {
+        "passed": true,
+        "evidence": {
+          "impacts": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "impacts"
+          },
+          "motion": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "motion"
+          },
+          "ambience": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "ambience"
+          },
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "mix"
+          }
+        }
+      },
+      "audio_empty_execution": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "seconds": 0.4799180030822754,
+          "network": "isolated",
+          "source_read_only": true
+        }
+      },
+      "audio_deletion": {
+        "passed": true,
+        "evidence": {
+          "impacts": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "impacts"
+          },
+          "motion": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "motion"
+          },
+          "ambience": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "ambience"
+          },
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "mix"
+          }
+        }
+      },
+      "audio_gain_execution": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "seconds": 0.5409948825836182,
+          "network": "isolated",
+          "source_read_only": true
+        }
+      },
+      "audio_gain_edit": {
+        "passed": true,
+        "evidence": {
+          "impacts": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "impacts"
+          },
+          "motion": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "motion"
+          },
+          "ambience": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "ambience"
+          },
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "mix"
+          }
+        }
+      },
+      "audio_probe_execution": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "seconds": 0.4829392433166504,
+          "network": "isolated",
+          "source_read_only": true
+        }
+      },
+      "audio_probe_transform": {
+        "passed": true,
+        "evidence": {
+          "impacts": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "impacts"
+          },
+          "motion": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "motion"
+          },
+          "ambience": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "ambience"
+          },
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "mix"
+          }
+        }
+      },
+      "audio_edit_execution": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "seconds": 0.4842720031738281,
+          "network": "isolated",
+          "source_read_only": true
+        }
+      },
+      "audio_edit_transform": {
+        "passed": true,
+        "evidence": {
+          "impacts": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "impacts"
+          },
+          "motion": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "motion"
+          },
+          "ambience": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "ambience"
+          },
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "mix"
+          }
+        }
+      },
+      "visual_required_deliverables": {
+        "passed": true,
+        "evidence": []
+      },
+      "visual_binding_frames_available": {
+        "passed": true,
+        "evidence": {
+          "decoded": 3
+        }
+      },
+      "video_spec": {
+        "passed": true,
+        "evidence": {
+          "streams": [
+            {
+              "index": 0,
+              "codec_name": "h264",
+              "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+              "profile": "High",
+              "codec_type": "video",
+              "codec_tag_string": "avc1",
+              "codec_tag": "0x31637661",
+              "width": 1920,
+              "height": 1080,
+              "coded_width": 1920,
+              "coded_height": 1080,
+              "closed_captions": 0,
+              "has_b_frames": 2,
+              "sample_aspect_ratio": "1:1",
+              "display_aspect_ratio": "16:9",
+              "pix_fmt": "yuvj420p",
+              "level": 40,
+              "color_range": "pc",
+              "color_space": "bt470bg",
+              "chroma_location": "center",
+              "refs": 1,
+              "is_avc": "true",
+              "nal_length_size": "4",
+              "r_frame_rate": "30/1",
+              "avg_frame_rate": "30/1",
+              "time_base": "1/90000",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 900000,
+              "duration": "10.000000",
+              "bit_rate": "21782971",
+              "bits_per_raw_sample": "8",
+              "nb_frames": "300",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "VideoHandler",
+                "vendor_id": "[0][0][0][0]"
+              }
+            }
+          ]
+        }
+      },
+      "visual_native_valid": {
+        "passed": true,
+        "evidence": null
+      },
+      "visible_annotated_objects": {
+        "passed": true,
+        "evidence": {
+          "present_objects": 46
+        }
+      },
+      "source_frame_render_0": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stderr": "<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: EROFS: read-only file system, mkdir '/workspace/output/node_modules/.cache'\n",
+          "stdout": "Bundling 6%\nBundling 21%\nBundling 32%\nBundling 43%\nBundling 54%\nBundling 65%\nBundling 70%\nBundling 75%\nBundling 80%\nBundling 85%\nBundling 91%\nBundling 98%\nBundling 100%\nGetting composition\nComposition          Replica\nFormat               png\nOutput               /workspace/work/results/frame.png\nRendered 0/1\nRendered 0/1\nRendered 1/1\n+                    /workspace/work/results/frame.png\n"
+        }
+      },
+      "source_frame_render_1": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stderr": "<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: EROFS: read-only file system, mkdir '/workspace/output/node_modules/.cache'\n",
+          "stdout": "Bundling 6%\nBundling 21%\nBundling 32%\nBundling 43%\nBundling 54%\nBundling 65%\nBundling 70%\nBundling 75%\nBundling 80%\nBundling 85%\nBundling 91%\nBundling 98%\nBundling 100%\nGetting composition\nComposition          Replica\nFormat               png\nOutput               /workspace/work/results/frame.png\nRendered 0/1\nRendered 0/1\nRendered 1/1\n+                    /workspace/work/results/frame.png\n"
+        }
+      },
+      "source_frame_render_2": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stderr": "<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: EROFS: read-only file system, mkdir '/workspace/output/node_modules/.cache'\n",
+          "stdout": "Bundling 6%\nBundling 21%\nBundling 32%\nBundling 43%\nBundling 54%\nBundling 65%\nBundling 70%\nBundling 75%\nBundling 80%\nBundling 85%\nBundling 91%\nBundling 98%\nBundling 100%\nGetting composition\nComposition          Replica\nFormat               png\nOutput               /workspace/work/results/frame.png\nRendered 0/1\nRendered 0/1\nRendered 1/1\n+                    /workspace/work/results/frame.png\n"
+        }
+      },
+      "source_video_binding": {
+        "passed": true,
+        "evidence": [
+          {
+            "frame": 0,
+            "rgb_mae": 0.009209140240458324,
+            "tolerance": 0.025,
+            "passed": true
+          },
+          {
+            "frame": 149,
+            "rgb_mae": 0.007099400241063503,
+            "tolerance": 0.025,
+            "passed": true
+          },
+          {
+            "frame": 299,
+            "rgb_mae": 0.006111008356531913,
+            "tolerance": 0.025,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "components": {
+      "audio": {
+        "score": 32.08473063307061,
+        "weight": 0.15,
+        "status": "valid"
+      },
+      "visual": {
+        "score": 16.195051091,
+        "weight": 0.85,
+        "status": "valid"
+      }
+    },
+    "formal_gpu_container_validated": false,
+    "runtime": {
+      "mode": "native-bwrap-proot-cpu",
+      "visual_receipt": {
+        "returncode": 0,
+        "seconds": 962.8132953643799,
+        "stdout": "{\"status\": \"valid\", \"score_100\": 18.46, \"delivery\": {\"passed\": null, \"available\": false}}\n{\"quality_protocol\": \"reconstruction-four-attributes-v2\", \"reward\": 0.16195051091, \"score_100\": 16.195051091}\n",
+        "stderr": "",
+        "runtime_mode": "native-bwrap-proot-cpu",
+        "formal_gpu_container_validated": false
+      },
+      "work_directory": "[server-workspace]/agent/sightline_sfx_v31_20261210/evaluation-work/sightline-ru9q4xqf"
+    },
+    "evidence": {
+      "audio_result": "audio-result.json",
+      "visual_native": "visual-native/"
+    },
+    "seconds": 1032.6328814029694,
+    "scoring_correction": {
+      "old_score": 17.749091257604707,
+      "old_audio": 26.55531886836473,
+      "new_audio": 32.08473063307061,
+      "change": "Mandatory impact matching precedes optional residual matching. Independently reproduced false negative; weights, costs, timing tolerances, truth and model outputs unchanged.",
+      "after_model_delivery": true,
+      "new_model_attempt": false,
+      "visual_evidence": "Exact unmodified native visual result and independent source/frame binding from the original sealed-answer evaluation. No new visual rendering is claimed.",
+      "patch_sha256": "3290ba9cd719b283216b4fcfc4c51a546aec1ffe1a7ca87ac9f2027e2e386660",
+      "regressions": 14
+    }
+  },
+  "audio": {
+    "score_100": 32.08473063307061,
+    "status": "valid",
+    "protocol": "catalog-foley-v31",
+    "truth_status": "prelabeled",
+    "dimensions": {
+      "type_material": {
+        "weight": 0.25,
+        "score": 0.3488532505604415
+      },
+      "onset": {
+        "weight": 0.25,
+        "score": 0.3488532505604415
+      },
+      "duration_envelope": {
+        "weight": 0.15,
+        "score": 0.31355913291338267
+      },
+      "attribution_coverage": {
+        "weight": 0.2,
+        "score": 0.23529411764705882
+      },
+      "balance": {
+        "weight": 0.15,
+        "score": 0.3488532505604415
+      }
+    },
+    "events": [
+      {
+        "id": "M01",
+        "kind": "mechanism",
+        "source": "wheel-rotor",
+        "target": null,
+        "expected_frame_window": [
+          0,
+          299
+        ],
+        "support_required_windows": [
+          [
+            0,
+            93
+          ],
+          [
+            172,
+            207
+          ],
+          [
+            242,
+            285
+          ]
+        ],
+        "expected_onset": 0.0,
+        "candidate_id": "channel-rolling-opening",
+        "candidate_ids": [
+          "channel-rolling-opening",
+          "helix-rolling",
+          "seam-rolling",
+          "channel-rolling-middle",
+          "channel-rolling-ending"
+        ],
+        "cue_ids": [
+          "c01",
+          "c01",
+          "c01",
+          "c01",
+          "c01"
+        ],
+        "observed_onset": 3.94,
+        "observed_end": 5.47,
+        "peak_rms": 0.036403581081604956,
+        "relative_strength": "medium",
+        "criteria": {
+          "type_material": 0.9305052595275047,
+          "onset": 0.9305052595275047,
+          "duration_envelope": 0.9305052595275047,
+          "attribution_coverage": 0.0,
+          "balance": 0.9305052595275048
+        },
+        "reason": "Required windows lack correct audible cue; Required visible motion windows not fully covered; Source/target attribution incomplete"
+      },
+      {
+        "id": "W01",
+        "kind": "water_flow",
+        "source": "wheel-rotor",
+        "target": "pool-reflection",
+        "expected_frame_window": [
+          0,
+          60
+        ],
+        "support_required_windows": [
+          [
+            0,
+            60
+          ]
+        ],
+        "expected_onset": 0.0,
+        "candidate_id": "water-outflow",
+        "candidate_ids": [
+          "water-outflow",
+          "water-running",
+          "water-return",
+          "water-distant"
+        ],
+        "cue_ids": [
+          "c03",
+          "c03",
+          "c03",
+          "c03"
+        ],
+        "observed_onset": 0.0,
+        "observed_end": 2.41,
+        "peak_rms": 0.01554192053991772,
+        "relative_strength": "quiet",
+        "criteria": {
+          "type_material": 1.0,
+          "onset": 1.0,
+          "duration_envelope": 1.0,
+          "attribution_coverage": 1.0,
+          "balance": 1.0
+        },
+        "reason": "Program criteria satisfied"
+      },
+      {
+        "id": "R01",
+        "kind": "rolling",
+        "source": "marble.00",
+        "target": "channel-seg.10",
+        "expected_frame_window": [
+          125,
+          298
+        ],
+        "support_required_windows": [
+          [
+            125,
+            150
+          ],
+          [
+            287,
+            298
+          ]
+        ],
+        "expected_onset": 4.166666666666667,
+        "candidate_id": "wheel-near",
+        "candidate_ids": [
+          "wheel-near",
+          "wheel-mid",
+          "wheel-approach",
+          "wheel-tail",
+          "upper-ratchet"
+        ],
+        "cue_ids": [
+          "c05",
+          "c05",
+          "c05",
+          "c05",
+          "c05"
+        ],
+        "observed_onset": 4.69,
+        "observed_end": 7.265,
+        "peak_rms": 0.02099174793682275,
+        "relative_strength": "quiet",
+        "criteria": {
+          "type_material": 1.0,
+          "onset": 1.0,
+          "duration_envelope": 1.0,
+          "attribution_coverage": 0.0,
+          "balance": 1.0
+        },
+        "reason": "Source/target attribution incomplete"
+      },
+      {
+        "id": "E06",
+        "kind": "metal_hit",
+        "source": "marble.06",
+        "target": "gong-disc",
+        "expected_frame_window": [
+          204,
+          210
+        ],
+        "support_required_windows": [
+          [
+            204,
+            210
+          ]
+        ],
+        "expected_onset": 6.8,
+        "candidate_id": "gong-contact",
+        "candidate_ids": [
+          "gong-contact"
+        ],
+        "cue_ids": [
+          "c04"
+        ],
+        "observed_onset": 6.93,
+        "observed_end": 8.895,
+        "peak_rms": 0.12365317144237664,
+        "relative_strength": "strong",
+        "criteria": {
+          "type_material": 1.0,
+          "onset": 1.0,
+          "duration_envelope": 1.0,
+          "attribution_coverage": 1.0,
+          "balance": 1.0
+        },
+        "reason": "Program criteria satisfied"
+      },
+      {
+        "id": "E07",
+        "kind": "splash",
+        "source": "marble.06",
+        "target": "pool-reflection",
+        "expected_frame_window": [
+          219,
+          224
+        ],
+        "support_required_windows": [
+          [
+            219,
+            224
+          ]
+        ],
+        "expected_onset": 7.3,
+        "candidate_id": "first-drop",
+        "candidate_ids": [
+          "first-drop"
+        ],
+        "cue_ids": [
+          "c02"
+        ],
+        "observed_onset": 7.47,
+        "observed_end": 7.845,
+        "peak_rms": 0.06903294555060903,
+        "relative_strength": "medium",
+        "criteria": {
+          "type_material": 1.0,
+          "onset": 1.0,
+          "duration_envelope": 0.6,
+          "attribution_coverage": 1.0,
+          "balance": 1.0
+        },
+        "reason": "Sound placement duration differs"
+      },
+      {
+        "id": "E08",
+        "kind": "splash",
+        "source": "marble.07",
+        "target": "pool-reflection",
+        "expected_frame_window": [
+          229,
+          235
+        ],
+        "support_required_windows": [
+          [
+            229,
+            235
+          ]
+        ],
+        "expected_onset": 7.633333333333334,
+        "candidate_id": "second-drop",
+        "candidate_ids": [
+          "second-drop"
+        ],
+        "cue_ids": [
+          "c02"
+        ],
+        "observed_onset": 7.79,
+        "observed_end": 8.125,
+        "peak_rms": 0.05831907439684912,
+        "relative_strength": "medium",
+        "criteria": {
+          "type_material": 1.0,
+          "onset": 1.0,
+          "duration_envelope": 0.8000000000000002,
+          "attribution_coverage": 1.0,
+          "balance": 1.0
+        },
+        "reason": "Sound placement duration differs"
+      }
+    ],
+    "extra": [
+      "channel-rolling-ending",
+      "channel-rolling-middle",
+      "channel-rolling-opening",
+      "helix-rolling",
+      "lip-chip",
+      "seam-rolling",
+      "upper-ratchet",
+      "wheel-approach",
+      "wheel-mid",
+      "wheel-near",
+      "wheel-tail"
+    ],
+    "extra_event_multiplier": 0.35294117647058826,
+    "required_count": 6,
+    "limitation": "Catalog selection/placement, not free synthesis or aesthetic quality. Sustained required windows allow merged/split events and legal offscreen bridges. AI prelabels, no human sign-off.",
+    "mix_envelope": [
+      0.01867,
+      0.0204,
+      0.024406,
+      0.019447,
+      0.016307,
+      0.017235,
+      0.02292,
+      0.0224,
+      0.016792,
+      0.019288,
+      0.019428,
+      0.023658,
+      0.019108,
+      0.018119,
+      0.019353,
+      0.023987,
+      0.022065,
+      0.018728,
+      0.019091,
+      0.020166,
+      0.025454,
+      0.018555,
+      0.02029,
+      0.017779,
+      0.021699,
+      0.023291,
+      0.018629,
+      0.017712,
+      0.019314,
+      0.024182,
+      0.019683,
+      0.017509,
+      0.018168,
+      0.020491,
+      0.022875,
+      0.019102,
+      0.017534,
+      0.019555,
+      0.023275,
+      0.020127,
+      0.016695,
+      0.017837,
+      0.021615,
+      0.022183,
+      0.020552,
+      0.018833,
+      0.017926,
+      0.022203,
+      0.022321,
+      0.018241,
+      0.017976,
+      0.021207,
+      0.022365,
+      0.02234,
+      0.022515,
+      0.019951,
+      0.016723,
+      0.020966,
+      0.022234,
+      0.018368,
+      0.013041,
+      0.014242,
+      0.017106,
+      0.020165,
+      0.015275,
+      0.014466,
+      0.014443,
+      0.018967,
+      0.019882,
+      0.014266,
+      0.016203,
+      0.014324,
+      0.017712,
+      0.019244,
+      0.01502,
+      0.016249,
+      0.013972,
+      0.019345,
+      0.017179,
+      0.014708,
+      0.014571,
+      0.015887,
+      0.020615,
+      0.016639,
+      0.014429,
+      0.015199,
+      0.01652,
+      0.020625,
+      0.016123,
+      0.014836,
+      0.014161,
+      0.016798,
+      0.019038,
+      0.015121,
+      0.014931,
+      0.014817,
+      0.018783,
+      0.019304,
+      0.01857,
+      0.02529,
+      0.027067,
+      0.021289,
+      0.024457,
+      0.027403,
+      0.021055,
+      0.02242,
+      0.032442,
+      0.020611,
+      0.020835,
+      0.028536,
+      0.020234,
+      0.020054,
+      0.029784,
+      0.02048,
+      0.0358,
+      0.033232,
+      0.020766,
+      0.020318,
+      0.030713,
+      0.021704,
+      0.02429,
+      0.030226,
+      0.02403,
+      0.020621,
+      0.028359,
+      0.022231,
+      0.020871,
+      0.029489,
+      0.027142,
+      0.02255,
+      0.026203,
+      0.026958,
+      0.022864,
+      0.030442,
+      0.028806,
+      0.026025,
+      0.02054,
+      0.017275,
+      0.022158,
+      0.01893,
+      0.017582,
+      0.020094,
+      0.022977,
+      0.01805,
+      0.018969,
+      0.02264,
+      0.018609,
+      0.017378,
+      0.01779,
+      0.023202,
+      0.018511,
+      0.019235,
+      0.02056,
+      0.02035,
+      0.01857,
+      0.018184,
+      0.023777,
+      0.018928,
+      0.016091,
+      0.019555,
+      0.022478,
+      0.017195,
+      0.018344,
+      0.022899,
+      0.017706,
+      0.017327,
+      0.020225,
+      0.022838,
+      0.018248,
+      0.01781,
+      0.022848,
+      0.017628,
+      0.018812,
+      0.096466,
+      0.112984,
+      0.108183,
+      0.101446,
+      0.096606,
+      0.089491,
+      0.084988,
+      0.082954,
+      0.076169,
+      0.074542,
+      0.069222,
+      0.065959,
+      0.060873,
+      0.064591,
+      0.077621,
+      0.062294,
+      0.055767,
+      0.051034,
+      0.047528,
+      0.045049,
+      0.041773,
+      0.049235,
+      0.056624,
+      0.045099,
+      0.038328,
+      0.034556,
+      0.032922,
+      0.029282,
+      0.027503,
+      0.027257,
+      0.025336,
+      0.045241,
+      0.034549,
+      0.028876,
+      0.042271,
+      0.030548,
+      0.026668,
+      0.023699,
+      0.020706,
+      0.022666,
+      0.027135,
+      0.020219,
+      0.019336,
+      0.023691,
+      0.019034,
+      0.018291,
+      0.024177,
+      0.018241,
+      0.018481,
+      0.023853,
+      0.016649,
+      0.013936,
+      0.022735,
+      0.01521,
+      0.015395,
+      0.022062,
+      0.01655,
+      0.014391,
+      0.021618,
+      0.016529,
+      0.013491,
+      0.020531,
+      0.017901,
+      0.014757,
+      0.019578,
+      0.018345,
+      0.015011,
+      0.01866,
+      0.019462,
+      0.015412,
+      0.016729,
+      0.020323,
+      0.015302,
+      0.016666,
+      0.01972,
+      0.014987,
+      0.013256
+    ],
+    "output_sha256": "97ba45d976b61ab96cb302d7faf79fa2985be41ae9aec0aa27ba9fed99c48ed6",
+    "binary_qc": [
+      {
+        "id": "declared_transform_binding",
+        "answer": "yes",
+        "critical": true,
+        "basis": "Exact cue hash and transformed PCM gates passed."
+      },
+      {
+        "id": "audible_mix",
+        "answer": "yes",
+        "critical": true,
+        "basis": "Non-silence and mux binding gates passed."
+      }
+    ]
+  },
+  "visual": {
+    "status": "valid",
+    "score_100": 16.195051091,
+    "dimensions": {
+      "appearance": {
+        "label": "外观属性",
+        "status": "scored",
+        "score": 17.019808894,
+        "weight": 0.07946707464779754,
+        "contribution": 1.3525144238707465,
+        "checks": [
+          "A3:3:marble/00:shape_y",
+          "A3:3:marble/00:shape_z",
+          "A3:5:marble/01:shape_y",
+          "A3:5:marble/01:shape_z",
+          "A3:7:marble/02:shape_y",
+          "A3:7:marble/02:shape_z",
+          "A3:9:marble/03:shape_y",
+          "A3:9:marble/03:shape_z",
+          "A3:11:marble/04:shape_y",
+          "A3:11:marble/04:shape_z",
+          "A3:13:marble/05:shape_y",
+          "A3:13:marble/05:shape_z",
+          "A3:15:marble/06:shape_y",
+          "A3:15:marble/06:shape_z",
+          "A3:17:marble/07:shape_y",
+          "A3:17:marble/07:shape_z",
+          "A3:19:marble/08:shape_y",
+          "A3:19:marble/08:shape_z",
+          "A3:21:marble/09:shape_y",
+          "A3:21:marble/09:shape_z",
+          "A3:23:marble/10:shape_y",
+          "A3:23:marble/10:shape_z",
+          "A3:25:marble/11:shape_y",
+          "A3:25:marble/11:shape_z",
+          "A3:27:marble/12:shape_y",
+          "A3:27:marble/12:shape_z",
+          "A3:29:marble/13:shape_y",
+          "A3:29:marble/13:shape_z",
+          "A3:31:marble/14:shape_y",
+          "A3:31:marble/14:shape_z",
+          "A3:33:marble/15:shape_y",
+          "A3:33:marble/15:shape_z",
+          "A3:35:marble/16:shape_y",
+          "A3:35:marble/16:shape_z",
+          "A3:37:marble/17:shape_y",
+          "A3:37:marble/17:shape_z",
+          "A3:39:marble/18:shape_y",
+          "A3:39:marble/18:shape_z",
+          "A3:41:marble/19:shape_y",
+          "A3:41:marble/19:shape_z",
+          "A3:43:marble/20:shape_y",
+          "A3:43:marble/20:shape_z",
+          "A3:45:marble/21:shape_y",
+          "A3:45:marble/21:shape_z",
+          "A3:47:tower-helix:shape_y",
+          "A3:47:tower-helix:shape_z",
+          "A3:49:wheel-rotor:shape_y",
+          "A3:49:wheel-rotor:shape_z",
+          "A3:51:gong-disc:shape_y",
+          "A3:51:gong-disc:shape_z",
+          "A3:53:chip:shape_y",
+          "A3:53:chip:shape_z",
+          "A3:55:ratchet-gear:shape_y",
+          "A3:55:ratchet-gear:shape_z",
+          "A3:57:gong-chain/00:shape_y",
+          "A3:57:gong-chain/00:shape_z",
+          "A3:59:gong-chain/01:shape_y",
+          "A3:59:gong-chain/01:shape_z",
+          "A3:61:seam-lamp-glass-1:shape_y",
+          "A3:61:seam-lamp-glass-1:shape_z",
+          "A3:63:seam-lamp-glass-2:shape_y",
+          "A3:63:seam-lamp-glass-2:shape_z",
+          "A3:65:seam-lamp-glass-3:shape_y",
+          "A3:65:seam-lamp-glass-3:shape_z",
+          "A3:67:hopper:shape_y",
+          "A3:67:hopper:shape_z",
+          "A3:69:stub-outlet:shape_y",
+          "A3:69:stub-outlet:shape_z",
+          "A3:71:knuckle-p1:shape_y",
+          "A3:71:knuckle-p1:shape_z",
+          "A3:73:arcade:shape_y",
+          "A3:73:arcade:shape_z",
+          "A3:75:splash-crown/02:shape_y",
+          "A3:75:splash-crown/02:shape_z",
+          "A3:77:splash-crown/05:shape_y",
+          "A3:77:splash-crown/05:shape_z",
+          "A3:79:splash-crown/06:shape_y",
+          "A3:79:splash-crown/06:shape_z",
+          "A3:81:splash-crown/07:shape_y",
+          "A3:81:splash-crown/07:shape_z",
+          "A3:83:bucket/00:shape_y",
+          "A3:83:bucket/00:shape_z",
+          "A3:85:bucket/01:shape_y",
+          "A3:85:bucket/01:shape_z",
+          "A3:87:bucket/02:shape_y",
+          "A3:87:bucket/02:shape_z",
+          "A3:89:bucket/03:shape_y",
+          "A3:89:bucket/03:shape_z",
+          "A3:91:bucket/04:shape_y",
+          "A3:91:bucket/04:shape_z",
+          "A3:93:bucket/05:shape_y",
+          "A3:93:bucket/05:shape_z",
+          "A3:95:bucket/06:shape_y",
+          "A3:95:bucket/06:shape_z",
+          "C3:349:lamp1-lit-start",
+          "C3:350:lamp3-dark-f120",
+          "C3:351:lamp2-lit-f125",
+          "E1:focal",
+          "E4:473:marble/00:material",
+          "E4:474:marble/01:material",
+          "E4:475:marble/02:material",
+          "E4:476:marble/03:material",
+          "E4:477:marble/04:material",
+          "E4:478:marble/05:material",
+          "E4:479:marble/06:material",
+          "E4:480:marble/07:material",
+          "E4:481:marble/08:material",
+          "E4:482:marble/09:material",
+          "E4:483:marble/10:material",
+          "E4:484:marble/11:material",
+          "E4:485:marble/12:material",
+          "E4:486:marble/13:material",
+          "E4:487:marble/14:material",
+          "E4:488:marble/15:material",
+          "E4:489:marble/16:material",
+          "E4:490:marble/17:material",
+          "E4:491:marble/18:material",
+          "E4:492:marble/19:material",
+          "E4:493:marble/20:material",
+          "E4:494:marble/21:material",
+          "E4:495:seam-lamp-glass-1:material",
+          "E4:496:seam-lamp-glass-2:material",
+          "E4:497:seam-lamp-glass-3:material",
+          "E4:498:light-rig"
+        ]
+      },
+      "spatial": {
+        "label": "空间属性",
+        "status": "scored",
+        "score": 9.077522209,
+        "weight": 0.42319755211321475,
+        "contribution": 3.8415851781021413,
+        "checks": [
+          "A2:0:group:marble",
+          "A2:1:group:gong-chain",
+          "A2:2:group:bucket",
+          "A3:3:marble/00:size",
+          "A4:4:marble/00",
+          "A3:5:marble/01:size",
+          "A4:6:marble/01",
+          "A3:7:marble/02:size",
+          "A4:8:marble/02",
+          "A3:9:marble/03:size",
+          "A4:10:marble/03",
+          "A3:11:marble/04:size",
+          "A4:12:marble/04",
+          "A3:13:marble/05:size",
+          "A4:14:marble/05",
+          "A3:15:marble/06:size",
+          "A4:16:marble/06",
+          "A3:17:marble/07:size",
+          "A4:18:marble/07",
+          "A3:19:marble/08:size",
+          "A4:20:marble/08",
+          "A3:21:marble/09:size",
+          "A4:22:marble/09",
+          "A3:23:marble/10:size",
+          "A4:24:marble/10",
+          "A3:25:marble/11:size",
+          "A4:26:marble/11",
+          "A3:27:marble/12:size",
+          "A4:28:marble/12",
+          "A3:29:marble/13:size",
+          "A4:30:marble/13",
+          "A3:31:marble/14:size",
+          "A4:32:marble/14",
+          "A3:33:marble/15:size",
+          "A4:34:marble/15",
+          "A3:35:marble/16:size",
+          "A4:36:marble/16",
+          "A3:37:marble/17:size",
+          "A4:38:marble/17",
+          "A3:39:marble/18:size",
+          "A4:40:marble/18",
+          "A3:41:marble/19:size",
+          "A4:42:marble/19",
+          "A3:43:marble/20:size",
+          "A4:44:marble/20",
+          "A3:45:marble/21:size",
+          "A4:46:marble/21",
+          "A3:47:tower-helix:size",
+          "A4:48:tower-helix",
+          "A3:49:wheel-rotor:size",
+          "A4:50:wheel-rotor",
+          "A3:51:gong-disc:size",
+          "A4:52:gong-disc",
+          "A3:53:chip:size",
+          "A4:54:chip",
+          "A3:55:ratchet-gear:size",
+          "A4:56:ratchet-gear",
+          "A3:57:gong-chain/00:size",
+          "A4:58:gong-chain/00",
+          "A3:59:gong-chain/01:size",
+          "A4:60:gong-chain/01",
+          "A3:61:seam-lamp-glass-1:size",
+          "A4:62:seam-lamp-glass-1",
+          "A3:63:seam-lamp-glass-2:size",
+          "A4:64:seam-lamp-glass-2",
+          "A3:65:seam-lamp-glass-3:size",
+          "A4:66:seam-lamp-glass-3",
+          "A3:67:hopper:size",
+          "A4:68:hopper",
+          "A3:69:stub-outlet:size",
+          "A4:70:stub-outlet",
+          "A3:71:knuckle-p1:size",
+          "A4:72:knuckle-p1",
+          "A3:73:arcade:size",
+          "A4:74:arcade",
+          "A3:75:splash-crown/02:size",
+          "A4:76:splash-crown/02",
+          "A3:77:splash-crown/05:size",
+          "A4:78:splash-crown/05",
+          "A3:79:splash-crown/06:size",
+          "A4:80:splash-crown/06",
+          "A3:81:splash-crown/07:size",
+          "A4:82:splash-crown/07",
+          "A3:83:bucket/00:size",
+          "A4:84:bucket/00",
+          "A3:85:bucket/01:size",
+          "A4:86:bucket/01",
+          "A3:87:bucket/02:size",
+          "A4:88:bucket/02",
+          "A3:89:bucket/03:size",
+          "A4:90:bucket/03",
+          "A3:91:bucket/04:size",
+          "A4:92:bucket/04",
+          "A3:93:bucket/05:size",
+          "A4:94:bucket/05",
+          "A3:95:bucket/06:size",
+          "A4:96:bucket/06",
+          "C3:346:marble06-after-seam-2",
+          "C3:347:marble06-after-seam-3",
+          "C3:348:marble02-original-size-end",
+          "D1:361:conn:marble/06~splash-crown/02",
+          "D1:362:conn:marble/06~splash-crown/05",
+          "D1:363:conn:marble/07~splash-crown/05",
+          "D1:364:conn:wheel-rotor~hopper",
+          "D1:365:conn:wheel-rotor~bucket/00",
+          "D1:366:conn:wheel-rotor~bucket/01",
+          "D1:367:conn:wheel-rotor~bucket/02",
+          "D1:368:conn:wheel-rotor~bucket/03",
+          "D1:369:conn:wheel-rotor~bucket/04",
+          "D1:370:conn:wheel-rotor~bucket/05",
+          "D1:371:conn:wheel-rotor~bucket/06",
+          "D2:372:C2-wedge",
+          "D2:373:C3-queue",
+          "D2:374:C5-strike-marble06",
+          "D2:375:C6-strike-marble07",
+          "D2:376:contact:marble/00~marble/01",
+          "D2:377:contact:marble/00~wheel-rotor#2",
+          "D2:378:contact:marble/00~bucket/02",
+          "D2:379:contact:marble/01~marble/02",
+          "D2:380:contact:marble/01~wheel-rotor",
+          "D2:381:contact:marble/01~bucket/05",
+          "D2:382:contact:marble/01~channel-seg/10",
+          "D2:383:contact:marble/02~wheel-rotor#2",
+          "D2:384:contact:marble/02~bucket/06",
+          "D2:385:contact:marble/02~channel-seg/10",
+          "D2:386:contact:marble/03~wheel-rotor#2",
+          "D2:387:contact:marble/03~bucket/06",
+          "D2:388:contact:marble/04~wheel-rotor#2",
+          "D2:389:contact:marble/04~bucket/00",
+          "D2:390:contact:marble/05~wheel-rotor#2",
+          "D2:391:contact:marble/05~bucket/01",
+          "D2:392:contact:marble/06~tower-helix",
+          "D2:393:contact:marble/06~stub-outlet",
+          "D2:394:contact:marble/07~tower-helix",
+          "D2:395:contact:marble/07~stub-outlet",
+          "D2:396:contact:marble/08~tower-helix",
+          "D2:397:contact:marble/09~marble/10",
+          "D2:398:contact:marble/09~marble/11",
+          "D2:399:contact:marble/09~marble/12",
+          "D2:400:contact:marble/09~tower-helix",
+          "D2:401:contact:marble/10~marble/11",
+          "D2:402:contact:marble/10~marble/12",
+          "D2:403:contact:marble/10~marble/13",
+          "D2:404:contact:marble/11~marble/12",
+          "D2:405:contact:marble/12~marble/13",
+          "D2:406:contact:marble/13~splash-crown/07",
+          "D2:407:contact:marble/17~tower-helix",
+          "D4:423:T8-D1-pool-reflection",
+          "E1:position",
+          "E1:orientation",
+          "E3:472:depth-order"
+        ]
+      },
+      "timing": {
+        "label": "时序属性",
+        "status": "scored",
+        "score": 23.205639839,
+        "weight": 0.296423790399694,
+        "contribution": 6.878703719726524,
+        "checks": [
+          "B4:100:marble/00",
+          "B4:104:marble/01",
+          "B4:108:marble/02",
+          "B4:112:marble/03",
+          "B4:116:marble/04",
+          "B4:120:marble/05",
+          "B4:124:marble/06",
+          "B4:128:marble/07",
+          "B4:132:marble/08",
+          "B4:136:marble/09",
+          "B4:140:marble/10",
+          "B4:144:marble/11",
+          "B4:148:marble/12",
+          "B4:152:marble/13",
+          "B4:156:marble/14",
+          "B4:160:marble/15",
+          "B4:164:marble/16",
+          "B4:168:marble/17",
+          "B4:171:marble/18",
+          "B4:174:marble/19",
+          "B4:177:marble/20",
+          "B4:180:marble/21",
+          "B4:183:wheel-rotor",
+          "B4:185:gong-disc",
+          "B4:187:chip",
+          "B4:190:ratchet-gear",
+          "B4:193:gong-chain/00",
+          "B4:196:gong-chain/01",
+          "B4:200:splash-crown/02",
+          "B4:204:splash-crown/05",
+          "B4:206:splash-crown/06",
+          "B4:208:splash-crown/07",
+          "B4:212:bucket/00",
+          "B4:216:bucket/01",
+          "B4:220:bucket/02",
+          "B4:223:bucket/03",
+          "B4:227:bucket/04",
+          "B4:231:bucket/05",
+          "B4:235:bucket/06",
+          "B4:236:onset-order",
+          "C1:237:marble/00",
+          "C1:238:marble/01",
+          "C1:239:marble/02",
+          "C1:240:marble/03",
+          "C1:241:marble/04",
+          "C1:242:marble/05",
+          "C1:243:marble/06",
+          "C1:244:marble/07",
+          "C1:245:marble/08",
+          "C1:246:marble/09",
+          "C1:247:marble/10",
+          "C1:248:marble/11",
+          "C1:249:marble/12",
+          "C1:250:marble/13",
+          "C1:251:marble/14",
+          "C1:252:marble/15",
+          "C1:253:marble/16",
+          "C1:254:marble/17",
+          "C1:255:marble/18",
+          "C1:256:marble/19",
+          "C1:257:marble/20",
+          "C1:258:marble/21",
+          "C1:259:tower-helix",
+          "C1:260:wheel-rotor",
+          "C1:261:gong-disc",
+          "C1:262:chip",
+          "C1:263:ratchet-gear",
+          "C1:264:gong-chain/00",
+          "C1:265:gong-chain/01",
+          "C1:266:seam-lamp-glass-1",
+          "C1:267:seam-lamp-glass-2",
+          "C1:268:seam-lamp-glass-3",
+          "C1:269:hopper",
+          "C1:270:stub-outlet",
+          "C1:271:knuckle-p1",
+          "C1:272:arcade",
+          "C1:273:splash-crown/02",
+          "C1:274:splash-crown/05",
+          "C1:275:splash-crown/06",
+          "C1:276:splash-crown/07",
+          "C1:277:bucket/00",
+          "C1:278:bucket/01",
+          "C1:279:bucket/02",
+          "C1:280:bucket/03",
+          "C1:281:bucket/04",
+          "C1:282:bucket/05",
+          "C1:283:bucket/06",
+          "C2:284:E01-cross1-marble05",
+          "C2:285:E02-release-marble06",
+          "C2:286:E03-cross1-marble04",
+          "C2:287:E04-release-marble07",
+          "C2:288:E05-cross1-marble03",
+          "C2:289:E06-release-marble08",
+          "C2:290:E07-fall-marble02",
+          "C2:291:E08-release-marble09",
+          "C2:292:E09-bucket-06-tips",
+          "C2:293:E10-fall-marble01",
+          "C2:294:E11-bucket-05-tips",
+          "C2:295:E12-release-marble10",
+          "C2:296:E13-fall-marble00",
+          "C2:297:E14-release-marble11",
+          "C2:298:E15-fall-marble05",
+          "C2:299:E16-cross2-marble06",
+          "C2:300:E17-bucket-02-tips",
+          "C2:301:E18-release-marble12",
+          "C2:302:E19-fall-marble04",
+          "C2:303:E20-cross2-marble07",
+          "C2:304:E21-bucket-01-tips",
+          "C2:305:E22-fall-marble03",
+          "C2:306:E23-cross2-marble08",
+          "C2:307:E24-bucket-00-tips",
+          "C2:308:E25-release-marble13",
+          "C2:309:E26-bucket-06-tips",
+          "C2:310:E27-fall-marble09",
+          "C2:311:E29-release-marble14",
+          "C2:312:E30-deflect-marble06",
+          "C2:313:E31-cross3-marble06",
+          "C2:314:E32-release-marble15",
+          "C2:315:E33-deflect-marble07",
+          "C2:316:E34-cross3-marble07",
+          "C2:317:E35-fall-marble10",
+          "C2:318:E36-release-marble16",
+          "C2:319:E37-gong-swing-marble06",
+          "C2:320:E38-fall-marble11",
+          "C2:321:E39-chip-appears",
+          "C2:322:E39-pop-marble08",
+          "C2:323:E41-fall-marble12",
+          "C2:324:E42-release-marble17",
+          "C2:325:E43-fall-marble13",
+          "C2:326:E44-release-marble18",
+          "C2:327:E45-release-marble19",
+          "C2:328:E46-fall-marble14",
+          "C2:329:E47-release-marble20",
+          "C2:330:E48-cross1-marble02",
+          "C2:331:E49-cross1-marble01",
+          "C2:332:E50-cross1-marble00",
+          "C2:333:X03-crown-02",
+          "C2:334:X06-crown-05",
+          "C2:335:X07-crown-06",
+          "C2:336:X08-crown-07",
+          "C2:337:lamp-1-on-0",
+          "C2:338:lamp-1-on-1",
+          "C2:339:lamp-2-on-0",
+          "C2:340:lamp-3-on-0",
+          "C2:341:cam-move-0",
+          "C2:342:cam-move-1",
+          "C2:343:cam-move-2",
+          "C2:344:cam-cu-seam-2",
+          "C2:345:cam-cu-seam-3"
+        ]
+      },
+      "dynamics": {
+        "label": "动态属性",
+        "status": "scored",
+        "score": 20.517720833,
+        "weight": 0.20091158283929367,
+        "contribution": 4.12224776881278,
+        "checks": [
+          "B1:97:marble/00",
+          "B2:98:marble/00",
+          "B3:99:marble/00",
+          "B1:101:marble/01",
+          "B2:102:marble/01",
+          "B3:103:marble/01",
+          "B1:105:marble/02",
+          "B2:106:marble/02",
+          "B3:107:marble/02",
+          "B1:109:marble/03",
+          "B2:110:marble/03",
+          "B3:111:marble/03",
+          "B1:113:marble/04",
+          "B2:114:marble/04",
+          "B3:115:marble/04",
+          "B1:117:marble/05",
+          "B2:118:marble/05",
+          "B3:119:marble/05",
+          "B1:121:marble/06",
+          "B2:122:marble/06",
+          "B3:123:marble/06",
+          "B1:125:marble/07",
+          "B2:126:marble/07",
+          "B3:127:marble/07",
+          "B1:129:marble/08",
+          "B2:130:marble/08",
+          "B3:131:marble/08",
+          "B1:133:marble/09",
+          "B2:134:marble/09",
+          "B3:135:marble/09",
+          "B1:137:marble/10",
+          "B2:138:marble/10",
+          "B3:139:marble/10",
+          "B1:141:marble/11",
+          "B2:142:marble/11",
+          "B3:143:marble/11",
+          "B1:145:marble/12",
+          "B2:146:marble/12",
+          "B3:147:marble/12",
+          "B1:149:marble/13",
+          "B2:150:marble/13",
+          "B3:151:marble/13",
+          "B1:153:marble/14",
+          "B2:154:marble/14",
+          "B3:155:marble/14",
+          "B1:157:marble/15",
+          "B2:158:marble/15",
+          "B3:159:marble/15",
+          "B1:161:marble/16",
+          "B2:162:marble/16",
+          "B3:163:marble/16",
+          "B1:165:marble/17",
+          "B2:166:marble/17",
+          "B3:167:marble/17",
+          "B1:169:marble/18",
+          "B3:170:marble/18",
+          "B1:172:marble/19",
+          "B3:173:marble/19",
+          "B1:175:marble/20",
+          "B3:176:marble/20",
+          "B1:178:marble/21",
+          "B3:179:marble/21",
+          "B2:181:wheel-rotor",
+          "B3:182:wheel-rotor",
+          "B2:184:gong-disc",
+          "B3:186:chip",
+          "B2:188:ratchet-gear",
+          "B3:189:ratchet-gear",
+          "B2:191:gong-chain/00",
+          "B3:192:gong-chain/00",
+          "B2:194:gong-chain/01",
+          "B3:195:gong-chain/01",
+          "B1:197:splash-crown/02",
+          "B2:198:splash-crown/02",
+          "B3:199:splash-crown/02",
+          "B1:201:splash-crown/05",
+          "B2:202:splash-crown/05",
+          "B3:203:splash-crown/05",
+          "B2:205:splash-crown/06",
+          "B2:207:splash-crown/07",
+          "B1:209:bucket/00",
+          "B2:210:bucket/00",
+          "B3:211:bucket/00",
+          "B1:213:bucket/01",
+          "B2:214:bucket/01",
+          "B3:215:bucket/01",
+          "B1:217:bucket/02",
+          "B2:218:bucket/02",
+          "B3:219:bucket/02",
+          "B1:221:bucket/03",
+          "B3:222:bucket/03",
+          "B1:224:bucket/04",
+          "B2:225:bucket/04",
+          "B3:226:bucket/04",
+          "B1:228:bucket/05",
+          "B2:229:bucket/05",
+          "B3:230:bucket/05",
+          "B1:232:bucket/06",
+          "B2:233:bucket/06",
+          "B3:234:bucket/06",
+          "C4:352:gong-swing-ring",
+          "C4:353:wheel-turns",
+          "C4:354:bucket-02-swing",
+          "C4:355:rep:bucket/00",
+          "C4:356:rep:bucket/01",
+          "C4:357:rep:bucket/03",
+          "C4:358:rep:bucket/04",
+          "C4:359:rep:bucket/05",
+          "C4:360:rep:bucket/06",
+          "D3:408:C4-marble02-bucket-06",
+          "D3:409:C4-marble01-bucket-05",
+          "D3:410:C4-marble00-bucket-02",
+          "D3:411:C4-marble05-bucket-01",
+          "D3:412:C4-marble04-bucket-00",
+          "D3:413:C4-marble03-bucket-06",
+          "D3:414:chain-00-strike-1",
+          "D3:415:chain-01-strike-1",
+          "D3:416:attach:wheel-rotor>bucket/00",
+          "D3:417:attach:wheel-rotor>bucket/01",
+          "D3:418:attach:wheel-rotor>bucket/02",
+          "D3:419:attach:wheel-rotor>bucket/03",
+          "D3:420:attach:wheel-rotor>bucket/04",
+          "D3:421:attach:wheel-rotor>bucket/05",
+          "D3:422:attach:wheel-rotor>bucket/06"
+        ]
+      }
+    },
+    "protocol": "gt-film-annotated-v1",
+    "delivery": {
+      "protocol": "evaluation-levels-v2",
+      "role": "diagnostic",
+      "status": "not_evaluated",
+      "available": false,
+      "passed": null,
+      "issues": [],
+      "frames_compared": 0,
+      "mean_ssim": null,
+      "min_ssim": null,
+      "source_sha256": {},
+      "submitted_video_sha256": null,
+      "rebuilt_video_sha256": null,
+      "reason": "No independent video comparison was completed."
+    },
+    "webgl": {
+      "gpu_device": false,
+      "chrome_gl": "--use-gl=angle --use-angle=swiftshader --enable-unsafe-swiftshader --ignore-gpu-blocklist --ozone-platform=headless",
+      "remotion_gl": "swangle",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+    },
+    "quality_protocol": "reconstruction-four-attributes-v2"
+  },
+  "calibration": {
+    "status": "program_controls_passed",
+    "audio_scores": {
+      "reference": 100.0,
+      "shifted_300ms": 59.39558238854944,
+      "swapped_cues": 36.666666666666664,
+      "missing_event": 83.33333333333334,
+      "alternate_gain": 100.0,
+      "blank": 0.0,
+      "equivalent_water_texture": 100.0,
+      "split_continuous": 100.0,
+      "extra_loop": 23.076923076923077
+    },
+    "wrong_pcm_rejected": true,
+    "ignores_event_edits_rejected": true,
+    "wrong_pcm_details": {
+      "impacts": {
+        "passed": false,
+        "max_absolute_error": 0.43011474609375,
+        "rms_error": 0.024202904756335443,
+        "max_allowed": 0.0001220703125,
+        "rms_allowed": 4.57763671875e-05,
+        "label": "impacts"
+      },
+      "motion": {
+        "passed": false,
+        "max_absolute_error": 0.15936279296875,
+        "rms_error": 0.02982465981392121,
+        "max_allowed": 0.0001220703125,
+        "rms_allowed": 4.57763671875e-05,
+        "label": "motion"
+      },
+      "ambience": {
+        "passed": true,
+        "max_absolute_error": 0.0,
+        "rms_error": 0.0,
+        "max_allowed": 0.0001220703125,
+        "rms_allowed": 4.57763671875e-05,
+        "label": "ambience"
+      },
+      "mix": {
+        "passed": false,
+        "max_absolute_error": 0.462554931640625,
+        "rms_error": 0.03845301279504313,
+        "max_allowed": 0.0001220703125,
+        "rms_allowed": 4.57763671875e-05,
+        "label": "mix"
+      }
+    },
+    "sandbox_checks": {
+      "audio_replay_execution": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "seconds": 0.27807164192199707,
+          "network": "isolated",
+          "source_read_only": true
+        }
+      },
+      "reference_replay": {
+        "passed": true,
+        "evidence": {
+          "impacts": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "impacts"
+          },
+          "motion": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "motion"
+          },
+          "ambience": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "ambience"
+          },
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "mix"
+          }
+        }
+      },
+      "reference_declared_transform": {
+        "passed": true,
+        "evidence": {
+          "impacts": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "impacts"
+          },
+          "motion": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "motion"
+          },
+          "ambience": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "ambience"
+          },
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "mix"
+          }
+        }
+      },
+      "audio_empty_execution": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "seconds": 0.2783968448638916,
+          "network": "isolated",
+          "source_read_only": true
+        }
+      },
+      "audio_deletion": {
+        "passed": true,
+        "evidence": {
+          "impacts": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "impacts"
+          },
+          "motion": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "motion"
+          },
+          "ambience": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "ambience"
+          },
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "mix"
+          }
+        }
+      },
+      "audio_gain_execution": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "seconds": 0.328338623046875,
+          "network": "isolated",
+          "source_read_only": true
+        }
+      },
+      "audio_gain_edit": {
+        "passed": true,
+        "evidence": {
+          "impacts": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "impacts"
+          },
+          "motion": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "motion"
+          },
+          "ambience": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "ambience"
+          },
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "mix"
+          }
+        }
+      },
+      "audio_probe_execution": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "seconds": 0.27825284004211426,
+          "network": "isolated",
+          "source_read_only": true
+        }
+      },
+      "audio_probe_transform": {
+        "passed": true,
+        "evidence": {
+          "impacts": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "impacts"
+          },
+          "motion": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "motion"
+          },
+          "ambience": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "ambience"
+          },
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "mix"
+          }
+        }
+      },
+      "audio_edit_execution": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "seconds": 0.2779674530029297,
+          "network": "isolated",
+          "source_read_only": true
+        }
+      },
+      "audio_edit_transform": {
+        "passed": true,
+        "evidence": {
+          "impacts": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "impacts"
+          },
+          "motion": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "motion"
+          },
+          "ambience": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "ambience"
+          },
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "mix"
+          }
+        }
+      }
+    },
+    "scope": "Actual isolated reference renderer. Objective catalog controls; no human or model judge.",
+    "truth_status": "prelabeled"
+  },
+  "reference_result": {
+    "schema_version": "omniale-eval-1",
+    "task_id": "sightline-music",
+    "task_revision": "3.1.0-cue-foley",
+    "aggregation_revision": "visual85-sfx15-cue-foley-v31",
+    "status": "valid",
+    "score": 99.9999999983,
+    "score_100": 99.9999999983,
+    "passed": null,
+    "pass_policy": "not_defined_per_specification",
+    "hard_gates": {
+      "submission_directory": {
+        "passed": true,
+        "evidence": "Submission directory required"
+      },
+      "no_symlinks": {
+        "passed": true,
+        "evidence": "Submission symlinks prohibited"
+      },
+      "size_limit": {
+        "passed": true,
+        "evidence": "Source and runtime assets <=512 MiB"
+      },
+      "required_deliverables": {
+        "passed": true,
+        "evidence": []
+      },
+      "parse_video": {
+        "passed": true,
+        "evidence": ""
+      },
+      "video_stream_present": {
+        "passed": true,
+        "evidence": "No delivered video"
+      },
+      "decode_frames": {
+        "passed": true,
+        "evidence": ""
+      },
+      "visual_nonblank": {
+        "passed": true,
+        "evidence": {
+          "sample_std": [
+            0.1790271455822794,
+            0.2716266582591226,
+            0.1865470315789623
+          ],
+          "minimum": 0.00392156862745098
+        }
+      },
+      "audio_required_deliverables": {
+        "passed": true,
+        "evidence": []
+      },
+      "mux_audio_spec": {
+        "passed": true,
+        "evidence": [
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_long_name": "AAC (Advanced Audio Coding)",
+            "profile": "LC",
+            "codec_type": "audio",
+            "codec_tag_string": "mp4a",
+            "codec_tag": "0x6134706d",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "time_base": "1/48000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 480000,
+            "duration": "10.000000",
+            "bit_rate": "236495",
+            "nb_frames": "470",
+            "disposition": {
+              "default": 1,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0
+            },
+            "tags": {
+              "language": "und",
+              "handler_name": "SoundHandler",
+              "vendor_id": "[0][0][0][0]"
+            }
+          }
+        ]
+      },
+      "audio_cue_integrity": {
+        "passed": true,
+        "evidence": {
+          "c01": true,
+          "c02": true,
+          "c03": true,
+          "c04": true,
+          "c05": true,
+          "c06": true,
+          "c07": true,
+          "c08": true
+        }
+      },
+      "audio_events_valid": {
+        "passed": true,
+        "evidence": {
+          "events": 6
+        }
+      },
+      "audio_non_silent_mix": {
+        "passed": true,
+        "evidence": {
+          "impacts": 0.02129684089597041,
+          "motion": 0.022349390487597875,
+          "ambience": 0.0,
+          "mix": 0.03092238634077937
+        }
+      },
+      "audio_unclipped": {
+        "passed": true,
+        "evidence": {
+          "impacts": 0.269622802734375,
+          "motion": 0.1131591796875,
+          "ambience": 0.0,
+          "mix": 0.306365966796875
+        }
+      },
+      "audio_replay_execution": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "seconds": 0.27831482887268066,
+          "network": "isolated",
+          "source_read_only": true
+        }
+      },
+      "audio_reproducible": {
+        "passed": true,
+        "evidence": {
+          "impacts": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "impacts"
+          },
+          "motion": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "motion"
+          },
+          "ambience": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "ambience"
+          },
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "mix"
+          }
+        }
+      },
+      "audio_stems_sum": {
+        "passed": true,
+        "evidence": {
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "linear stem sum"
+          }
+        }
+      },
+      "audio_mux_binding": {
+        "passed": true,
+        "evidence": {
+          "cosine": 0.9999667371008227,
+          "rms_error": 0.00025378161623450306,
+          "max_rms": 0.006184477268155874
+        }
+      },
+      "audio_declared_transform_binding": {
+        "passed": true,
+        "evidence": {
+          "impacts": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "impacts"
+          },
+          "motion": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "motion"
+          },
+          "ambience": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "ambience"
+          },
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "mix"
+          }
+        }
+      },
+      "audio_empty_execution": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "seconds": 0.27817463874816895,
+          "network": "isolated",
+          "source_read_only": true
+        }
+      },
+      "audio_deletion": {
+        "passed": true,
+        "evidence": {
+          "impacts": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "impacts"
+          },
+          "motion": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "motion"
+          },
+          "ambience": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "ambience"
+          },
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "mix"
+          }
+        }
+      },
+      "audio_gain_execution": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "seconds": 0.32822680473327637,
+          "network": "isolated",
+          "source_read_only": true
+        }
+      },
+      "audio_gain_edit": {
+        "passed": true,
+        "evidence": {
+          "impacts": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "impacts"
+          },
+          "motion": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "motion"
+          },
+          "ambience": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "ambience"
+          },
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "mix"
+          }
+        }
+      },
+      "audio_probe_execution": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "seconds": 0.290722131729126,
+          "network": "isolated",
+          "source_read_only": true
+        }
+      },
+      "audio_probe_transform": {
+        "passed": true,
+        "evidence": {
+          "impacts": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "impacts"
+          },
+          "motion": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "motion"
+          },
+          "ambience": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "ambience"
+          },
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "mix"
+          }
+        }
+      },
+      "audio_edit_execution": {
+        "passed": true,
+        "evidence": {
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "seconds": 0.28017234802246094,
+          "network": "isolated",
+          "source_read_only": true
+        }
+      },
+      "audio_edit_transform": {
+        "passed": true,
+        "evidence": {
+          "impacts": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "impacts"
+          },
+          "motion": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "motion"
+          },
+          "ambience": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "ambience"
+          },
+          "mix": {
+            "passed": true,
+            "max_absolute_error": 0.0,
+            "rms_error": 0.0,
+            "max_allowed": 0.0001220703125,
+            "rms_allowed": 4.57763671875e-05,
+            "label": "mix"
+          }
+        }
+      },
+      "visual_required_deliverables": {
+        "passed": true,
+        "evidence": []
+      },
+      "visual_binding_frames_available": {
+        "passed": true,
+        "evidence": {
+          "decoded": 3
+        }
+      },
+      "video_spec": {
+        "passed": true,
+        "evidence": {
+          "streams": [
+            {
+              "index": 0,
+              "codec_name": "h264",
+              "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+              "profile": "High",
+              "codec_type": "video",
+              "codec_tag_string": "avc1",
+              "codec_tag": "0x31637661",
+              "width": 1920,
+              "height": 1080,
+              "coded_width": 1920,
+              "coded_height": 1080,
+              "closed_captions": 0,
+              "has_b_frames": 2,
+              "sample_aspect_ratio": "1:1",
+              "display_aspect_ratio": "16:9",
+              "pix_fmt": "yuvj420p",
+              "level": 40,
+              "color_range": "pc",
+              "color_space": "bt470bg",
+              "chroma_location": "center",
+              "refs": 1,
+              "is_avc": "true",
+              "nal_length_size": "4",
+              "r_frame_rate": "30/1",
+              "avg_frame_rate": "30/1",
+              "time_base": "1/90000",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 900000,
+              "duration": "10.000000",
+              "bit_rate": "29612915",
+              "bits_per_raw_sample": "8",
+              "nb_frames": "300",
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "VideoHandler",
+                "vendor_id": "[0][0][0][0]"
+              }
+            }
+          ]
+        }
+      },
+      "visual_native_valid": {
+        "passed": true,
+        "evidence": null
+      },
+      "visible_annotated_objects": {
+        "passed": true,
+        "evidence": {
+          "present_objects": 47
+        }
+      },
+      "source_frame_render_0": {
+        "passed": true,
+        "evidence": {
+          "cache_hit": true,
+          "trusted_manifest_sha256": "1028fc13b0016904252275900627114e7a8dce5e97f73b007c3cc7b4cba1fc43"
+        }
+      },
+      "source_frame_render_1": {
+        "passed": true,
+        "evidence": {
+          "cache_hit": true,
+          "trusted_manifest_sha256": "1028fc13b0016904252275900627114e7a8dce5e97f73b007c3cc7b4cba1fc43"
+        }
+      },
+      "source_frame_render_2": {
+        "passed": true,
+        "evidence": {
+          "cache_hit": true,
+          "trusted_manifest_sha256": "1028fc13b0016904252275900627114e7a8dce5e97f73b007c3cc7b4cba1fc43"
+        }
+      },
+      "source_video_binding": {
+        "passed": true,
+        "evidence": [
+          {
+            "frame": 0,
+            "rgb_mae": 0.010336395798031146,
+            "tolerance": 0.025,
+            "passed": true
+          },
+          {
+            "frame": 149,
+            "rgb_mae": 0.010658799322198015,
+            "tolerance": 0.025,
+            "passed": true
+          },
+          {
+            "frame": 299,
+            "rgb_mae": 0.01047013435003631,
+            "tolerance": 0.025,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "components": {
+      "audio": {
+        "score": 100.0,
+        "weight": 0.15,
+        "status": "valid"
+      },
+      "visual": {
+        "score": 99.999999998,
+        "weight": 0.85,
+        "status": "valid"
+      }
+    },
+    "formal_gpu_container_validated": false,
+    "runtime": {
+      "mode": "native-bwrap-proot-cpu",
+      "visual_receipt": {
+        "cache_hit": true,
+        "trusted_manifest_sha256": "1028fc13b0016904252275900627114e7a8dce5e97f73b007c3cc7b4cba1fc43",
+        "origin": "Actual organizer-approved native source trace and independently rendered sampled source images. Current candidate audio/video always checked afresh.",
+        "scope": "Native source trace and actual independently rendered source frames only; current submitted audio and video checked afresh."
+      },
+      "work_directory": "[server-workspace]/agent/sightline_sfx_v31_20261210/evaluation-work/sightline-wq4y6wo8"
+    },
+    "evidence": {
+      "audio_result": "audio-result.json",
+      "visual_native": "visual-native/"
+    },
+    "seconds": 7.710850238800049
+  },
+  "truth_audit": {
+    "task_id": "sightline-music",
+    "audit_type": "AI source-and-video prelabel audit",
+    "human_signoff": false,
+    "inspected_video": "Original reference viewed through existing v2 published dashboard; no media downloaded locally. v31 silent reference expected identical video stream; verify packet hash independently.",
+    "video_viewed_frames": [
+      130,
+      207,
+      219,
+      222,
+      234,
+      290
+    ],
+    "source_files": {
+      "solution/reference/src/world/sim.js": "9aeb56cdc5c340e3dcc065c3117c61902d399d0b89303754f9270073f616af1f",
+      "solution/reference/src/world/fx.js": "4b11c943154604dfc56b46301517f7d431ca04d934628566a2bdf55398b375e6"
+    },
+    "source_simulation": "qa/source-simulation-audit.json",
+    "binary_findings": [
+      {
+        "id": "T01",
+        "assertion": "Source strike event exists within E06 frame204–210.",
+        "answer": true,
+        "evidence": "SIM strike marble06 at6.8917s/frame207."
+      },
+      {
+        "id": "T02",
+        "assertion": "Source splash event exists within E07 frame219–224.",
+        "answer": true,
+        "evidence": "SIM splash marble06 at7.3833s/frame222; visible water contact at frame222."
+      },
+      {
+        "id": "T03",
+        "assertion": "The x2.13 near-gong splash is correctly identified as marble08.",
+        "answer": false,
+        "evidence": "SIM near-gong second splash marble07 at7.7833/frame234. Marble08 splashes separately at7.7583/frame233 from pop. Frame234 shows x2.13 near gong."
+      },
+      {
+        "id": "T04",
+        "assertion": "Marble08 is rolling on the upper channel in E11.",
+        "answer": false,
+        "evidence": "SIM marble08 is rest and offscreen at287/298; upper-channel rolling marbles are00–05. Frame290 confirms collective marble rolling."
+      },
+      {
+        "id": "T05",
+        "assertion": "Marble08 uniquely identifies the rolling object across all E03 frames.",
+        "answer": false,
+        "evidence": "Marble08 is helix at125/140 and loop150; other marbles traverse foreground channel. Frame130 shows multiple marbles."
+      },
+      {
+        "id": "T06",
+        "assertion": "Source splash event exists within optional E10 frame256–263.",
+        "answer": true,
+        "evidence": "SIM marble13 from lip2 splash8.6583s/frame260; optional status appropriate without detailed visibility validation."
+      },
+      {
+        "id": "T07",
+        "assertion": "Source contains a second gong strike near first splash.",
+        "answer": true,
+        "evidence": "SIM marble07 strike7.2917s/frame219; contact not clearly exposed in inspected frame219, so optional permitted not mandatory."
+      },
+      {
+        "id": "T08",
+        "assertion": "Mechanical sound must stop whenever camera no longer shows wheel.",
+        "answer": false,
+        "evidence": "Wheel continuous time-driven rotation; camera cut does not stop mechanism. Visibility windows are positive evidence coverage, not exclusive sound supports."
+      },
+      {
+        "id": "T09",
+        "assertion": "A human completed independent annotation/sign-off.",
+        "answer": false,
+        "evidence": "This is automated audit and AI prelabel only."
+      }
+    ],
+    "recommendations": [
+      {
+        "priority": "must_fix_before_freeze",
+        "item": "E08",
+        "change": "Display source marble07; audio source comparison family-level marble, allow combined cluster at233–234."
+      },
+      {
+        "priority": "must_fix_before_freeze",
+        "item": "E11",
+        "change": "Display source marble00 or collective marble; never require exact08."
+      },
+      {
+        "priority": "must_fix_before_freeze",
+        "item": "all marble audio attribution",
+        "change": "Use family-level source attribution and same-class target where exact channel ID cannot be recovered visually; preserve original visual scorer identity rules."
+      },
+      {
+        "priority": "must_fix_before_freeze",
+        "item": "sustained mechanism",
+        "change": "Merge wheel rows to one family source with required positive support union[0,93],[172,207],[242,285]. Accept continuous0–10s or equivalent split clips; do not penalize bridging offscreen sound. Physical onset predates clip so no onset synchronization penalty at each camera window."
+      },
+      {
+        "priority": "must_fix_before_freeze",
+        "item": "sustained rolling",
+        "change": "Accept collective rolling covering positive intervals125–150 and287–298, split or continuous quiet sound; exact start/stop outside visible intervals not unique truth."
+      },
+      {
+        "priority": "must_fix_before_freeze",
+        "item": "optional source events",
+        "change": "Add optional strike f219 so physically supported extra strike not treated as hallucinated. Source splash176,212,224,236,296 should be allowed when appropriate, not mandatory without visibility review."
+      },
+      {
+        "priority": "important",
+        "item": "metal decay",
+        "change": "Original proposed0.12–1.1s maximum could reject realistic gong decay; allow ringing up to remaining clip duration if it decays and does not mask splashes."
+      },
+      {
+        "priority": "important",
+        "item": "water flow",
+        "change": "Do not treat source wheel-rotor as uniquely correct sound emitter; bucket water stream/bucket family also semantically correct. Continuous quiet flow may extend beyond camera visibility."
+      }
+    ],
+    "limitations": [
+      "Only key listed frames visually inspected; not full independent frame-by-frame human review.",
+      "Source exact event times support physics but occluded events are not mandatory.",
+      "Source IDs and camera intervals must not become undisclosed exact-match requirements."
+    ]
+  },
+  "output": "output/output.mp4",
+  "expected": "organizer/reference/output.mp4",
+  "publication": {
+    "authorized_by": "User explicit request to upload this dashboard to GitHub",
+    "date": "2026-12-10",
+    "score_revision": "3.1.1-cue-foley-required-priority",
+    "historical_and_corrected_results": "same sealed answer"
+  }
+}

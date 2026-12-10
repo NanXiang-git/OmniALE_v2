@@ -1,0 +1,59 @@
+{
+  "schema_version": "motion-interface-1",
+  "task_id": "sightline-music",
+  "task_version": "2.0.0",
+  "inputs": {
+    "directory": "/workspace/materials",
+    "navigation": {
+      "reference": "reference.mp4",
+      "object_table": "objects.json",
+      "annotation": "ANNOTATION-PROTOCOL.md"
+    },
+    "boundary_evidence_provided": false
+  },
+  "timeline": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "frames": 300,
+    "frame_origin": 0
+  },
+  "submission": {
+    "format": "remotion-project",
+    "default_directory": "/workspace/output",
+    "entry": "src/index.tsx",
+    "composition": "Replica",
+    "mp4_requested": true,
+    "source_entry": "src/index.tsx"
+  },
+  "runtime": {
+    "render_command": "task-render",
+    "preview_gl": "nvidia-otherwise-swangle"
+  },
+  "permissions": {
+    "authority": "instruction.md",
+    "reference_as_output_imagery_allowed": false
+  },
+  "commands": [
+    "motion info",
+    "motion check",
+    "motion preview",
+    "motion render"
+  ],
+  "audio": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "seconds": 10,
+    "reference": "reference.mp4#audio",
+    "guide": "audio/events-format.md",
+    "events": "audio/events.json",
+    "renderer": "audio/render.py",
+    "tracks": [
+      "melody",
+      "bass",
+      "drums",
+      "mix"
+    ]
+  },
+  "package_revision": "2.0.0-free-synthesis-no-anchors"
+}

@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "events"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "events": {
+      "type": "array",
+      "maxItems": 2048,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "source",
+          "target",
+          "kind",
+          "onset",
+          "duration",
+          "gain",
+          "pan",
+          "cue_id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{1,80}$"
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "target": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "kind": {
+            "enum": [
+              "splash",
+              "stone_hit",
+              "rolling",
+              "mechanism",
+              "metal_hit",
+              "water_flow",
+              "ambience",
+              "other"
+            ]
+          },
+          "onset": {
+            "type": "number",
+            "minimum": 0,
+            "exclusiveMaximum": 10
+          },
+          "duration": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "maximum": 10
+          },
+          "gain": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "pan": {
+            "type": "number",
+            "minimum": -1,
+            "maximum": 1
+          },
+          "cue_id": {
+            "enum": [
+              "c01",
+              "c02",
+              "c03",
+              "c04",
+              "c05",
+              "c06",
+              "c07",
+              "c08"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "$comment": "Unique event IDs, known object IDs, kind-dependent environment source, finite nonboolean numbers, and onset+duration<=10 are checked by the runtime validator."
+}

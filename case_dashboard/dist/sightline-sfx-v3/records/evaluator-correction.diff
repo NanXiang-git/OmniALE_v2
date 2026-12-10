@@ -1,0 +1,37 @@
+--- frozen-v31/sfx_metrics.py
++++ repair-v311/sfx_metrics.py
+@@ -23,7 +23,8 @@
+     out=np.zeros(10000,dtype=bool)
+     for a,b in windows(t):out[round(a/30*1000):round((b+1)/30*1000)]=True
+     return out
+-def match(expected,rows):
++def _match_partition(expected, rows):
++    """Original assignment cost and admissibility, within one priority tier."""
+     if not expected or not rows:return {}
+     cost=np.full((len(expected),len(rows)+len(expected)),20.)
+     for i,t in enumerate(expected):
+@@ -35,6 +36,24 @@
+         cost[i,len(rows)+i]=1.05
+     ii,jj=linear_sum_assignment(cost)
+     return {i:rows[j] for i,j in zip(ii,jj) if j<len(rows) and cost[i,j]<1.05}
++
++def match(expected, rows):
++    """Required targets take precedence; optional targets only absorb residuals.
++
++    Matching costs, thresholds, timing tolerance and source equivalence are
++    unchanged. This is required-first Hungarian assignment, not an optimizer
++    for the later earned-credit formula. Category is intentionally still not
++    an assignment cost, preserving the frozen rule outside this priority fix.
++    """
++    required=[i for i,t in enumerate(expected) if t.get("required",True)]
++    optional=[i for i,t in enumerate(expected) if not t.get("required",True)]
++    primary=_match_partition([expected[i] for i in required],rows)
++    result={required[i]:r for i,r in primary.items()}
++    used={r["id"] for r in result.values()}
++    residual=[r for r in rows if r["id"] not in used]
++    secondary=_match_partition([expected[i] for i in optional],residual)
++    result.update({optional[i]:r for i,r in secondary.items()})
++    return result
+ def score_rows(rows,package,truth=None):
+     gt=truth or read(package/"tests/ground_truth/sfx/events.json")
+     if gt.get("status") not in ("prelabeled","reviewed","synthetic_calibration","pilot_gemini"):raise RuntimeError("Unsupported truth status")

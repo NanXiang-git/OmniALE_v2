@@ -1,0 +1,32 @@
+task_id = "sightline-music"
+author = "张逸泽"
+revision = "3.1.1-cue-foley-required-priority"
+scoring_revision = "visual85-sfx15-cue-foley-v311"
+status = "prelabeled"
+domain = "film_broadcast_and_visual_postproduction"
+source_type = "omni_transformed"
+parent_task_id = "reconstruct-motion-art-sightline"
+sensory_tag = "cross_software_production"
+docker_image = "omniale-video:v1.0"
+requires_gui = false
+wall_time_limit_sec = 18000
+reviewers = []
+
+[av_dependency]
+audio_necessity = "The eight numbered audio cues have no textual sound labels. The candidate must audition them to select effects whose audible material and action match the visible scene. The silent picture cannot reveal which numbered recording contains the required sound."
+visual_necessity = "The cue bank does not encode the scene, object geometry, source identities, visible event times, or camera motion. The continuous reference video must be inspected to reconstruct the animation and align sound to its actions."
+limitation = "This is audiovisual production with an audible cue-selection requirement, not unconstrained procedural synthesis or music transcription. Local signal analysis is allowed; the trial does not establish native listening capability. Human review and formal GPU-container validation remain pending."
+
+[packaging]
+case_number = "22"
+format_version = "omniale-harbor-superset-20261205"
+collection = "internal_trial"
+collection_basis = "User-authorized server experiment; status prelabeled is not formal admission acceptance."
+pass_policy = "not_defined_per_specification"
+
+[input_delivery]
+mode = "preloaded_local_materials"
+organizer_only_directory = "organizer"
+preflight = "python3 organizer/verify_materials.py --probe"
+model_source_downloads = false
+preparation_outside_time_budget = true

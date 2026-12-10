@@ -1,0 +1,156 @@
+{
+  "revision": "evaluation-repair-v3.1.1-required-priority",
+  "created_utc": "2026-12-10T15:00:23.442277+00:00",
+  "status": "passed",
+  "scope": "Generic synthetic scorer regressions only; no model artifacts or score inspected.",
+  "algorithm": "Required-first Hungarian using the exact unchanged original cost, eligibility and threshold. Optional Hungarian only on unmatched candidates.",
+  "limitations": [
+    "Not a maximizer of final earned-credit formula.",
+    "Wrong-category assignment costs remain category-agnostic as in frozen evaluator; downstream actual-category scoring remains unchanged.",
+    "No timing, acoustic, source, weight or ground-truth changes."
+  ],
+  "tests": [
+    {
+      "name": "adjacent_optional_7.45",
+      "passed": true,
+      "details": {
+        "old_assignment": {
+          "OPT_SPLASH_224": "candidate"
+        },
+        "new_assignment": {
+          "E07": "candidate"
+        },
+        "old_score": 0.0,
+        "new_score": 100.0
+      }
+    },
+    {
+      "name": "adjacent_optional_7.47",
+      "passed": true,
+      "details": {
+        "old_assignment": {
+          "OPT_SPLASH_224": "candidate"
+        },
+        "new_assignment": {
+          "E07": "candidate"
+        },
+        "old_score": 0.0,
+        "new_score": 100.0
+      }
+    },
+    {
+      "name": "adjacent_optional_7.5",
+      "passed": true,
+      "details": {
+        "old_assignment": {
+          "OPT_SPLASH_224": "candidate"
+        },
+        "new_assignment": {
+          "E07": "candidate"
+        },
+        "old_score": 0.0,
+        "new_score": 100.0
+      }
+    },
+    {
+      "name": "mandatory_absent",
+      "passed": true,
+      "details": {
+        "assignment": {
+          "OPT_SPLASH_224": "candidate"
+        }
+      }
+    },
+    {
+      "name": "optional_only",
+      "passed": true,
+      "details": {
+        "assignment": {
+          "OPT_SPLASH_224": "candidate"
+        }
+      }
+    },
+    {
+      "name": "empty",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "duplicates_one_to_one",
+      "passed": true,
+      "details": {
+        "assignment": {
+          "E07": "a",
+          "OPT_SPLASH_224": "b"
+        }
+      }
+    },
+    {
+      "name": "two_required_one_candidate",
+      "passed": true,
+      "details": {
+        "assignment": {
+          "REQ_TWO": "candidate"
+        }
+      }
+    },
+    {
+      "name": "wrong_category_cost_unchanged",
+      "passed": true,
+      "details": {
+        "old_assignment": {
+          "E07": "candidate"
+        },
+        "new_assignment": {
+          "E07": "candidate"
+        },
+        "note": "Later actual-category score still zero; this patch does not change matching cost semantics."
+      }
+    },
+    {
+      "name": "original_cost_ast_unchanged",
+      "passed": true,
+      "details": {}
+    },
+    {
+      "name": "perfect_unchanged",
+      "passed": true,
+      "details": {
+        "old_score": 100.0,
+        "new_score": 100.0
+      }
+    },
+    {
+      "name": "shift_monotonic",
+      "passed": true,
+      "details": {
+        "reference_score": 100.0,
+        "shifted_score": 84.6559990552161,
+        "old_shifted_score": 59.39558238854944
+      }
+    },
+    {
+      "name": "optional_insertion_required_invariant_27_toys",
+      "passed": true,
+      "details": {
+        "failures": []
+      }
+    },
+    {
+      "name": "frozen_package_unchanged",
+      "passed": true,
+      "details": {
+        "sha256": {
+          "tests/sfx_metrics.py": "c584951d7d537dd2e91cf0f6fbdbab8cb6043b937e1393d90a2f71bd95e049e4",
+          "tests/sfx_score.py": "635c93b84220332114920978374f42fb3506372cb474b3fdab66a0f5fafd63fb",
+          "tests/evaluator.py": "6fecb8f69620905480ee28a60d93cb4c5ee8de2db4b1293ed893e77cd39b5ac6",
+          "tests/rubric.yaml": "ec3a4d0ecdd78e0a3e3af4024da74ebe82dfe50405c89792df0af74fd0f058b5",
+          "tests/ground_truth/sfx/events.json": "f01782392902ef9017921319ef58abde146772a1528254bcd45100a87cc54f65"
+        }
+      }
+    }
+  ],
+  "original_sha256": "c584951d7d537dd2e91cf0f6fbdbab8cb6043b937e1393d90a2f71bd95e049e4",
+  "patched_sha256": "c3750adc6365723d355289fc77465ed78cbd7e5ba4b0df47814449c5fb59f19a",
+  "patch_sha256": "3290ba9cd719b283216b4fcfc4c51a546aec1ffe1a7ca87ac9f2027e2e386660"
+}

@@ -1,0 +1,74 @@
+schema_version: omniale-rubric-1
+task_id: sightline-music
+revision: 3.1.1-cue-foley-required-priority
+scoring_revision: visual85-sfx15-cue-foley-v311
+status: prelabeled
+passed: null
+pass_policy: not_defined_per_specification
+judge: null
+layers:
+  hard_gates:
+    infrastructure_failure: unscored
+    whole_submission_zero:
+      - missing_project_document_or_video
+      - submitted_symlink_or_visual_source_assets_above_512MiB
+      - unreadable_or_blank_film
+      - both_components_invalid
+    visual_component_zero:
+      - missing_project_files_or_invalid_H264_1920x1080_30fps_300frames_10s
+      - invalid_native_visual_or_no_visible_annotated_object
+      - independent_source_render_failure_or_RGB_MAE_above_0.025
+    audio_component_zero:
+      - missing_or_malformed_event_table_renderer_WAVs_or_invalid_AAC
+      - missing_or_modified_cue_files
+      - silent_mix_or_clipped_WAV
+      - failed_isolated_replay_stem_sum_or_mux_binding
+      - failed_declared_cue_transform_binding
+      - failed_gain_cue_timing_duration_pan_or_deletion_probes
+  objective:
+    visual:
+      weight: 0.85
+      protocol: gt-film-annotated-v1-with-global-class-identity-v2
+      quality_protocol: reconstruction-four-attributes-v2
+      quality_formula_unchanged: true
+    audio:
+      weight: 0.15
+      protocol: catalog-foley-v31
+      components:
+        type_material: 0.25
+        onset: 0.25
+        duration_envelope: 0.15
+        attribution_coverage: 0.20
+        balance: 0.15
+      type_material: Correct heard cue category from private catalog map; actual PCM bound to declared cue.
+      onset: Impacts use allowed visual onset window with 1/30s grace and zero at 300ms. Sustained sources use union coverage of required visible support windows.
+      duration_envelope: Sustained required-window coverage accepts split or merged events and offscreen bridges within the clip. Impacts use allowed duration with graded outside penalty.
+      attribution_coverage: Correct audible category and correct source/target family.
+      balance: Event peak block RMS >=0.004 contributes 80%; strong/quiet ordering contributes 20%.
+      false_positive_penalty: required_count / (required_count + unmatched_audible_foreground_events)
+      individual_stem_silence: true
+      optional_ambience: true
+      unsupported_audio_forbidden_by_transform_binding: true
+  checklist:
+    weight: 0
+    answers: ["yes", "no"]
+    criteria:
+      - id: declared_transform_binding
+        assertion: Submitted PCM equals the declared licensed-cue transforms within the disclosed numerical tolerance.
+        critical: true
+      - id: audible_mix
+        assertion: The delivered mix contains nonzero audible waveform evidence above the stated silence threshold.
+        critical: true
+      - id: independent_human_review
+        assertion: Two distinct humans have signed the visual-event truth.
+        critical: false
+        current_answer: "no"
+calibration:
+  samples: [reference, shifted_300ms, swapped_cues, missing_event, extra_loop, wrong_pcm, alternate_gain, blank]
+  reference_type: isolated_sample_arrangement
+  human_judge_agreement: not_applicable_no_scoring_judge
+limitations:
+  - Visual event truth remains AI prelabelled; independent human sign-off pending.
+  - This is cue selection and arrangement, not unrestricted sound synthesis or an aesthetics benchmark.
+  - Duration measures the exact audible-cue playback interval, not a learned perceptual decay.
+formal_gpu_container_validation: pending
