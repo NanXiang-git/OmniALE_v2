@@ -1,0 +1,152 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OmniALE · 四题验收与答卷</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.75 system-ui,'Microsoft YaHei',sans-serif;color:#182923;background:#fcfcf9;font-variant-numeric:tabular-nums}main,nav,header div,footer{max-width:1180px;margin:auto;padding:0 30px}header{background:#123d36;color:white}header div,nav,.line,.tabs{display:flex;align-items:center;gap:18px;flex-wrap:wrap}header div{justify-content:space-between;padding-block:16px}header strong{font-size:21px}header span{color:#c3ddd2;font-size:13px}nav{gap:22px;padding-block:9px;overflow:auto;flex-wrap:nowrap}nav a{white-space:nowrap;color:#53675f;border-bottom:3px solid transparent;padding:4px 0}nav a[aria-current=true]{border-color:#13785f;color:#104f41;font-weight:700}section{background:white;border-bottom:1px solid #d7dfd9;position:sticky;top:0;z-index:2}a{color:#086853;text-decoration:none}a:hover{text-decoration:underline}h1{font-size:29px;line-height:1.4;margin:26px 0 6px}h2{font-size:18px;margin:22px 0 10px}p{margin:6px 0 12px}small,.sub,footer{color:#556761;font-size:13px}.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin:22px 0}.case{display:grid;grid-template-columns:39% 1fr;gap:18px;padding:15px;border:1px solid #d9e1da;border-radius:6px;background:white;color:inherit;align-items:center}.case:hover{border-color:#237a66;text-decoration:none}.case video,video{width:100%;display:block;aspect-ratio:16/9;background:#111;object-fit:contain}.case h2{font-size:17px;margin:3px 0}.case strong,.num{color:#086853;font-size:21px}.line{justify-content:space-between;gap:5px}.yes{font-weight:600;color:#17654d}.grid{display:grid;grid-template-columns:minmax(0,1.26fr) minmax(0,1fr);gap:32px;margin:18px 0}.grid>div{min-width:0}.grid h2:first-child{margin-top:0}.tabs{gap:5px;margin:10px 0}button{cursor:pointer;font:inherit;font-size:13px;padding:6px 11px;color:#13493e;background:white;border:1px solid #b7cac3;border-radius:4px}button[aria-pressed=true]{background:#145b4c;color:white}table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:10px 9px;text-align:left;border-bottom:1px solid #dce4de}th{background:#edf2ee;font-weight:600}td:first-child{font-weight:600}.num{font-weight:700;white-space:nowrap}td small{display:block}dl{display:grid;grid-template-columns:90px 1fr;margin:12px 0}dt,dd{padding:12px 0;margin:0;border-top:1px solid #d9e1da;overflow-wrap:anywhere}dt{font-weight:bold}code{font-size:13px;overflow-wrap:anywhere}.flag{border-left:3px solid #c07c31;padding:6px 12px;background:#faf3e8;font-size:14px;margin:14px 0}footer{padding-block:20px 34px;border-top:1px solid #d9e1da;margin-top:26px}#error{color:#894514}summary{cursor:pointer;color:#086853}details{margin:14px 0}.case div{min-width:0}.case span{display:block;font-size:13px}.case b{color:#82571f}.scroll{overflow:auto}.scroll table{min-width:520px}@media(max-width:900px){.cards,.grid{grid-template-columns:1fr}.grid{gap:12px}}@media(max-width:600px){main,header div,footer,nav{padding-inline:15px}header div{gap:3px}nav{gap:16px;font-size:14px}h1{font-size:23px}.case{gap:12px;padding:10px;grid-template-columns:34% 1fr}.case h2{font-size:15px}.case strong{font-size:17px}dl{grid-template-columns:75px 1fr}td,th{padding:8px 5px}td{font-size:13px}.num{font-size:18px}.grid{margin-top:10px}}
+</style>
+<header><div><strong>OmniALE　/　验收记录</strong><span>2026.12.13　·　四题签收版</span></div></header><section><nav></nav></section><main></main><footer>独立验收双签：xsy、zyz　·　依据项目负责人确认登记<br>本轮留空：专家参考解、多轮 Judge、人机一致性测试。正式 GPU 容器实测和版权放行另行记录。</footer>
+<script>
+const snapshot={
+  "22": {
+    "title": "三维联动动画重建与同步拟音",
+    "revision": "3.1.3-lagoon-cluster",
+    "scoring": "visual85-sfx15-lagoon-v313",
+    "signoff": [
+      "xsy",
+      "zyz"
+    ],
+    "history": [
+      {
+        "model": "gpt-6.2-sol",
+        "score": 18.578503022310592,
+        "previous": 17.749091257604707,
+        "visual": 16.195051091,
+        "audio": 32.08473063307061,
+        "revision": "3.1.1-cue-foley-required-priority"
+      }
+    ],
+    "receipt": "366b87be8e54b524c2394c82f88beca22ff9789e1f4a2e86b08717f2960aafcd",
+    "inputs": 72,
+    "gt": 9
+  },
+  "23": {
+    "title": "轮胎躲避",
+    "revision": "1.0.0-admission",
+    "scoring": "av-wheel-equal-within-group-v4",
+    "signoff": [
+      "xsy",
+      "zyz"
+    ],
+    "history": [
+      {
+        "model": "Sol",
+        "score": 60.76,
+        "previous": 42.33,
+        "l1": 8.0,
+        "groups": {
+          "IF": {
+            "count": 15,
+            "yes": 13,
+            "points": 17.333333333333332
+          },
+          "FP": {
+            "count": 14,
+            "yes": 4,
+            "points": 11.428571428571429
+          },
+          "quality": {
+            "count": 6,
+            "yes": 6,
+            "points": 24.0
+          }
+        }
+      },
+      {
+        "model": "Astra",
+        "score": 40.49,
+        "previous": 34.63,
+        "l1": 4.3,
+        "groups": {
+          "IF": {
+            "count": 15,
+            "yes": 13,
+            "points": 17.333333333333332
+          },
+          "FP": {
+            "count": 14,
+            "yes": 1,
+            "points": 2.857142857142857
+          },
+          "quality": {
+            "count": 6,
+            "yes": 4,
+            "points": 16.0
+          }
+        }
+      }
+    ],
+    "receipt": "e60c964b5d835a57647e360bc593a7002d3af1780f92e5fa22d58d1b4df040ad",
+    "inputs": 2,
+    "gt": 7
+  },
+  "25": {
+    "title": "《春》三重奏独立音轨编辑",
+    "revision": "1.0.0-admission",
+    "scoring": "urmp-objective-v1",
+    "signoff": [
+      "xsy",
+      "zyz"
+    ],
+    "history": [
+      {
+        "model": "Sol",
+        "score": 10.78,
+        "parts": [
+          9.6,
+          13.48,
+          9.26
+        ]
+      }
+    ],
+    "receipt": "dd371ca0bda64af5ddbcaf8ee3cd93d2970d6b7364cf0472d2c3de4ccec91b17",
+    "inputs": 2,
+    "gt": 7
+  },
+  "26": {
+    "title": "KVVAS 演唱会主唱提取",
+    "revision": "2.0.0-admission",
+    "scoring": "lead-reference-min-v2",
+    "signoff": [
+      "xsy",
+      "zyz"
+    ],
+    "history": [
+      {
+        "model": "Astra",
+        "score": 23.88,
+        "R": 23.8779,
+        "C": 24.8748
+      },
+      {
+        "model": "audio",
+        "score": 19.03,
+        "R": 19.0269,
+        "C": 27.3853
+      }
+    ],
+    "receipt": "f9df6497ede56e8fe793535263d860a3ca35798d167bc98491bc0994314f5d34",
+    "inputs": 2,
+    "gt": 2
+  }
+}
+,root='https://nanxiang-git.github.io/OmniALE_v2/case_dashboard/dist/',sight='https://nanxiang-git.github.io/sightline-sfx-dashboard/',trio=root+'urmp-spring-trio/',concert=root+'kvvas-lead-vocal/',wheel=root+'avcodeedit-reproduction/';
+const data={22:{name:'三维重建与同步拟音',short:'三维拟音',ver:'v3.1.3',info:'10 秒 · 1080p · 30 fps',task:'用 Remotion 和 Three.js 复现无声参考片里的物体、运镜、遮挡和联动。试听 8 个候选音效，按动作和接触关系制作同步音轨。',av:'画面决定动作时刻与接触对象；听音区分材质、音色和持续声是否自然。水车在镜头外也要持续可听，两次撞锣均必选。',out:'提交可重新渲染的三维工程、成片 output.mp4、可编辑的音效事件、渲染代码、混音与 PROJECT.md。',rule:'视觉 85 分，拟音 15 分。视觉检查外观、空间、运动与状态。8.20–8.87 秒的弹珠聚集按一次接触检查。持续声检查分段可听性与变速失真。',zero:'成片或必需工程缺失、无法有效重渲染、画面和工程不一致等会触发技术门控。单个音效失配按对应项扣分。',rights:'FrontierVideo 改造题。团队媒体 CC BY 4.0，代码 Apache 2.0，8 个自制音效 CC0。已准备输入草包，保留各组件声明。',note:'Sol 成绩来自 v3.1.1：修正必选音效匹配顺序后，17.75 → 18.58。当前 v3.1.3 未重跑该答卷。',cal:'视觉参考和拟音参考分项均为 100。14 组拟音校准中，错配音效 25.43、整体偏移 300 ms 为 84.48、静音 0。',media:[['无声输入',sight+'inputs/reference.mp4'],['Sol 答卷',sight+'output/output.mp4'],['核准拟音',sight+'truth/foley-v312.mp4']],more:sight+'q22-peer/?v=313-3169237',label:'查看视觉复核记录',seek:[[0,'水车起转'],[8.2,'弹珠聚集']]},
+23:{name:'轮胎躲避',short:'轮胎躲避',ver:'评分 v4',info:'199.076 秒 · 640 × 272',task:'按参考片完整重建。把两次提问改为 “Are you a machine?”，随后喊出 “Then stop racing like one!”。把两处圈数改为 150 和 175，飞轮段恢复常速，重做落地和掠过声，延长后续镜头以保持总时长。',av:'画面核对文字、轮胎运动与镜头衔接；听音核对台词、角色声线和常速撞击声，未指定部分应保留。',out:'交付 final.mp4、render.sh、README.md、代码和素材。隔离重放时移除输入原片和已交付成片，工程须独立生成完整视频。',rule:'L1 技术项 16 分。L2 指令执行 20 分 / 15 项、原片保真 40 分 / 14 项、制作质量 24 分 / 6 项。每个大类内等权，保真与质量独立计分。',zero:'缺必交文件、静音、规格或同步超限、解码失败、实际隔离重放失败会判零。尚无有效重放回执时为待评。',rights:'AVCodeEdit 改造，商业原片限内部使用。发放草包仅含元数据和本地校验脚本。标注与清单 CC BY-NC 4.0，代码 Apache 2.0。',note:'沿用历史逐项判断按 v4 重算。Sol 42.33 → 60.76，Astra 34.63 → 40.49。两份都是模型答卷。',cal:'空答卷、截断、静音均为 0。两份历史答卷都通过了工程重放门控。',media:[['Sol 重建答卷',wheel+'0004/final.mp4']],more:wheel+'astra-sol-comparison/?v=4-review-1#23',label:'查看两份答卷的 35 项对比',seek:[[57,'台词'],[119,'圈数 150'],[131,'圈数 175'],[184,'飞轮常速']]},
+25:{name:'春之三重奏声部编辑',short:'春之三重奏',ver:'客观评分 v1',info:'130.931 秒 · 1080p · 单声道混音',task:'从同一份原混音分别制作三个完整版本：中间小提琴降低 6 dB；左侧小提琴提高 4 dB；仅保留左侧小提琴与右侧大提琴，维持原有电平。',av:'用画面区分同类乐器的座次，再从单声道混音中分离目标声部。每次都从原片开始，其他声部保持不变。',out:'01_middle_violin_down.mp4、02_left_violin_up.mp4、03_left_violin_right_cello.mp4。保留原画面、时间轴与同步。',rule:'每份分别计算编辑信号还原度 60 分、全曲增益 25 分、局部增益 15 分。三份成绩取平均。无主观 Judge。',zero:'某一份缺失、静音、解码失败、画面或长度超限，该份为零；其他两份照常计分。',rights:'URMP 第 12 曲，DOI 10.5061/dryad.ng3r749，CC0。已列明视频、混音和三条分轨的来源。输入草包只提供合成片及格式说明，独立分轨留在评测侧。',note:'三份都保留了画面。左侧小提琴实测提升 2.55 dB，未达到 4 dB；中间声部也未完全去除。',cal:'参考编辑 100，缺一项的校准样本 33.33，改错声部 5.46，原样提交 0.01，静音或移位 0。',media:[['原始混音',trio+'source.mp4'],['① 中间减弱',trio+'model0.mp4'],['② 左侧增强',trio+'model1.mp4'],['③ 二重奏',trio+'model2.mp4']],more:trio,label:'查看三份答卷与参考对照'},
+26:{name:'KVVAS 演唱会主唱提取',short:'主唱提取',ver:'主唱评分 v2',info:'30 秒 · 720p · 60 fps',task:'保留主唱的歌词、喊唱、起音、尾音和离开镜头后的演唱。去掉乐器、观众喊声、应答和其他声音，保持原画面、立体声位置与相对电平。',av:'麦克风位置和演唱动作帮助判断谁在发声；听音区分主唱、观众应答及伴奏，并检查画外延续。',out:'只交 lead_vocal.mp4，保留原始画面、帧顺序、时间戳、分辨率和时长，搭配可听的立体声 AAC。',rule:'R 衡量主唱保留，C 衡量非主唱声音去除。最终取两者较低值，过度消音或伴奏残留都会限制得分。',zero:'缺交、格式错误、画面或时间轴不合格、音轨不可用会判零。直接提交原混音或静音的校准结果也为零。',rights:'KVVAS，影像署名 live moments，截取 00:38–01:08。发布者标注 BY-SA，版本待核。主唱参考为人工认可的模型提取结果，非现场独立分轨。',note:'Astra 的瓶颈是主唱保留。纯音频基线是对照实验，单独列出。',cal:'已知参考人声回封为 100。串音比例从 5% 到 20%、50%，得分依次为 78.39、34.59、5.71。',media:[['原始现场',concert+'input.mp4'],['Astra 答卷',concert+'lead_vocal.mp4']],more:concert,label:'查看主唱分段得分'}};
+
+const ids=Object.keys(data),fmt=x=>x.toFixed(2),model=x=>x.model==='audio'?'纯音频基线':x.model.includes('sol')?'Sol':x.model,main=document.querySelector('main');
+function breakdown(n,x){if(n==='22')return `视觉 ${fmt(x.visual)} · 拟音 ${fmt(x.audio)}`;if(n==='23')return `技术 ${fmt(x.l1)}<br>`+Object.entries(x.groups).map(([k,v])=>`${({IF:'执行',FP:'保真',quality:'质量'})[k]} ${fmt(v.points)} (${v.yes}/${v.count})`).join(' · ');if(n==='25')return x.parts.map((v,i)=>['①','②','③'][i]+fmt(v)).join('　');return `保留 R ${fmt(x.R)} · 去除 C ${fmt(x.C)}`}
+function draw(){let n=location.hash.slice(2),d=data[n],s=snapshot[n];document.querySelector('nav').innerHTML=`<a href="#all" aria-current="${!d}">总览</a>`+ids.map(k=>`<a href="#q${k}" aria-current="${k===n}">${k} ${data[k].short}</a>`).join('');document.title='OmniALE · '+(d?n+' '+d.name:'四题验收与答卷');window.scrollTo(0,0);
+if(!d){main.innerHTML=`<div class="line"><h1>四题验收与历史答卷</h1><span class="yes">4 / 4 已双签　·　xsy、zyz</span></div><p class="sub">历史模型答卷按百分制展示。22 保留旧版成绩，23 按现版重算，26 另列纯音频基线。</p><div class="cards">`+ids.map(k=>{let v=data[k];return `<a class="case" href="#q${k}"><video muted playsinline preload="metadata" src="${v.media[0][1]}#t=${k==='23'?59:1}"></video><div><small>${k}　/　${v.ver}</small><h2>${v.name} ↗</h2>${snapshot[k].history.map(x=>`<span>${model(x)}　<strong>${fmt(x.score)}</strong>${k==='22'?' <b>v3.1.1</b>':''}</span>`).join('')}</div></a>`}).join('')+'</div>';return}
+main.innerHTML=`<div class="line"><h1>${n}　${d.name}</h1><span class="yes">已双签 · ${s.signoff.join(' / ')}</span></div><div class="sub">${d.ver}　/　${d.info}</div><div class="grid"><div><video id="player" controls playsinline preload="metadata" src="${d.media[0][1]}"></video><div id="error"></div><div class="tabs">${d.media.map(([t],i)=>`<button data-i="${i}" aria-pressed="${i===0}">${t}</button>`).join('')}</div><div class="tabs">${(d.seek||[]).map(([sec,t])=>`<button data-t="${sec}">${sec}s · ${t}</button>`).join('')}</div></div><div><h2>历史答卷　<small>满分 100</small></h2><table><thead><tr><th>答卷</th><th>总分</th><th>分项</th></tr></thead><tbody>${s.history.map(x=>`<tr><td>${model(x)}<small>${n==='22'?'v3.1.1':n==='23'?'v4':x.model==='audio'?'对照':'xhigh'}</small></td><td class="num">${fmt(x.score)}</td><td>${breakdown(n,x)}</td></tr>`).join('')}</tbody></table><div class="flag">${d.note}</div><a href="${d.more}" target="_blank" rel="noopener">${d.label} ↗</a></div></div><dl>${[['任务要求',d.task],['音画依赖',d.av],['交付文件',d.out],['评分规则',d.rule],['判零条件',d.zero],['校准样本',d.cal],['来源与发放',d.rights]].map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl><details><summary>验收版本与包摘要</summary>题包 ${s.revision} · 评分 ${s.scoring}<br>输入 ${s.inputs} 个文件 · 真值冻结 ${s.gt} 个文件<br>回执 SHA-256　<code>${s.receipt}</code></details>`;
+let player=document.querySelector('#player'),msg=document.querySelector('#error');player.onerror=()=>msg.textContent='视频未加载，可通过答卷详情链接查看。';main.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>{let t=player.currentTime,play=!player.paused;msg.textContent='';player.onloadedmetadata=()=>{player.currentTime=Math.min(t,player.duration);if(play)player.play().catch(()=>{});player.onloadedmetadata=null};player.src=d.media[Number(b.dataset.i)][1];main.querySelectorAll('[data-i]').forEach(v=>v.setAttribute('aria-pressed',String(v===b)))});main.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{player.currentTime=Number(b.dataset.t);player.play().catch(()=>{})})}
+window.addEventListener('hashchange',draw);draw();</script></html>
