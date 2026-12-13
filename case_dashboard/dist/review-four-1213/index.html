@@ -166,15 +166,45 @@ function section(title,fields){return `<div><h2>${title}</h2>${fields.map(([labe
 function casePage(n,d,s){
  return `<div class="intro"><div class="line"><h1>${n}　${s.title}</h1><span class="tag">已双签 · ${s.signoff.join(' / ')}</span></div><div class="meta"><span>${d.info}</span><span>${d.ver}</span></div><p>${d.task}</p></div><div class="workspace"><div><div class="screen"><div class="playerhead"><b id="source">${d.media[0][0]}</b><span>Q${n} · 影音审阅</span></div><video id="player" controls playsinline preload="metadata" src="${d.media[0][1]}"></video></div><div class="error" role="status"></div><div class="tabs" aria-label="视频版本">${d.media.map(([name],i)=>`<button data-i="${i}" aria-pressed="${i===0}">${name}</button>`).join('')}</div>${d.seek?`<div class="jumps"><small>定位</small>${d.seek.map(([sec,label])=>`<button data-t="${sec}">${label} · ${sec}s</button>`).join('')}</div>`:''}</div>${scores(n,d,s)}</div><div class="brief">${section('任务与交付',[['音画线索',d.av],['交付文件',d.out]])}${section('评测依据',[['计分方式',d.rule],['判零条件',d.zero],['校准样本',d.cal]])}</div><details class="record"><summary>验收记录与素材来源</summary><p>${d.rights}</p><p>题包 ${s.revision} · 评分 ${s.scoring}<br>输入 ${s.inputs} 个文件 · 冻结真值 ${s.gt} 个文件<br>包回执 SHA-256　<code>${s.receipt}</code></p></details><div class="bottom"><a href="#all">‹ 四题总览</a>${ids.indexOf(n)<ids.length-1?`<a href="#q${ids[ids.indexOf(n)+1]}">下一题 · ${data[ids[ids.indexOf(n)+1]].short} ›</a>`:''}</div>`;
 }
+function wheelInput(player,selectLocal){
+ const panel=document.createElement('details');
+ panel.className='record';
+ panel.open=true;
+ panel.innerHTML='<summary>输入视频 · 原始片段</summary><iframe title="第 23 题原始片段 · Movieclips" src="https://www.youtube-nocookie.com/embed/spy6L78o3-A" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen style="display:block;width:100%;aspect-ratio:16/9;border:0;margin:8px 0"></iframe><a href="https://www.youtube.com/watch?v=spy6L78o3-A" target="_blank" rel="noopener">在 Movieclips 观看 ↗</a><p><label>用准入包原片对照　<input type="file" accept="video/mp4,.mp4" style="max-width:100%"></label></p><small role="status"></small>';
+ player.closest('.workspace').querySelector('.screen').before(panel);
+ const picker=panel.querySelector('input'),status=panel.querySelector('[role=status]');
+ picker.onchange=async()=>{
+  const file=picker.files[0];if(!file)return;
+  status.textContent='正在核对准入包原片…';
+  try{
+   if(file.size!==16021050)throw Error();
+   const hash=new Uint8Array(await crypto.subtle.digest('SHA-256',await file.arrayBuffer()));
+   if(Array.from(hash,v=>v.toString(16).padStart(2,'0')).join('')!=='bfcbb76c04918653d91d9871b99a2c1f109c730d9633485870653598e4474b3c')throw Error();
+   if(!panel.isConnected||picker.files[0]!==file)return;
+   selectLocal(file);status.textContent='原片校验通过';panel.open=false;
+  }catch{status.textContent='文件与第 23 题输入不一致，请选择准入包中的 source.mp4。'}
+ };
+}
 function mediaControls(d){
  const player=document.querySelector('#player'),error=main.querySelector('.error'),source=main.querySelector('#source');
  let pending=null,resume=false;
  player.onerror=()=>{error.textContent='该视频暂时无法加载，可打开答卷详情查看。'};
  player.onloadedmetadata=()=>{if(pending!==null){player.currentTime=Math.min(pending,player.duration);pending=null;if(resume)player.play().catch(()=>{})}};
- for(const b of main.querySelectorAll('[data-i]'))b.onclick=()=>{
+ const tabs=main.querySelector('.tabs');
+ let localUrl=null;
+ if(d===data[23])wheelInput(player,file=>{
+  if(!localUrl){
+   localUrl=URL.createObjectURL(file);
+   const button=document.createElement('button');button.dataset.i='local';button.textContent='准入包原片';tabs.prepend(button);
+   window.addEventListener('hashchange',()=>URL.revokeObjectURL(localUrl),{once:true});
+  }
+  tabs.querySelector('[data-i="local"]').click();
+ });
+ tabs.onclick=event=>{
+  const b=event.target.closest('[data-i]');if(!b)return;
   if(b.getAttribute('aria-pressed')==='true')return;
   pending=pending??player.currentTime;resume=resume&&!player.readyState||!player.paused;
-  const [title,url]=d.media[Number(b.dataset.i)];error.textContent='';source.textContent=title;player.src=url;
+  const [title,url]=b.dataset.i==='local'?['准入包原片',localUrl]:d.media[Number(b.dataset.i)];error.textContent='';source.textContent=title;player.src=url;
   for(const other of main.querySelectorAll('[data-i]'))other.setAttribute('aria-pressed',String(other===b));
  };
  for(const b of main.querySelectorAll('[data-t]'))b.onclick=()=>{const time=Number(b.dataset.t);if(player.readyState){player.currentTime=time;player.play().catch(()=>{})}else{pending=time;resume=true}};
