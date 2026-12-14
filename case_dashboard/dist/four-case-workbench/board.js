@@ -53,7 +53,7 @@ const assets = {
     ],
     items: [["L1 技术项",16,"起点与时长误差按原片一帧的尺度计分。"],["指令执行",20,"15 项组内等权，核对指定台词、数字、复速和音效。"],["原片保真",40,"14 项组内等权，核对未要求修改的画面和听觉内容。"],["成片质量",24,"6 项组内等权，核对声音、构图和衔接等制作质量。"]],
     rule: "L1 加三个 L2 分组。每组按通过项比例给分，最终分数保留两位小数。",
-    gate: "缺文件、静音、规格或同步超限、无法解码、实际重放失败会触发零分。缺有效重放回执时为待评。",
+    gate: "缺文件、静音、规格或同步超限、无法解码、实际重放失败会触发零分。缺有效重放回执或语义裁判回执时待评。",
     insight: "v4 沿用原判断重算。Sol 从 42.33 到 60.76，Astra 从 34.63 到 40.49。两份均通过 13/15 个指令项，原片保真分别通过 4/14 和 1/14 项。",
     control: "公开记录中，空答卷、截断与静音均为 0。两份历史答卷均通过当时的隔离重放检查。v1.0.1 要求独立重放生成音画均可解码的成片，取消了回放与提交成片之间的像素和音轨相似度门槛。",
     clips: [["模型答卷 · Sol",av+"0004/final.mp4"]],
@@ -96,9 +96,9 @@ const assets = {
     rule: "总分 = min(R, C)。保留不足与干扰残留中，表现较弱的一项决定总分。两项各自独立满分 100。",
     gate: "缺交、解码失败、静音、画面或时间轴不符合要求会触发零分。",
     insight: "Astra 的 R = 23.88，C = 24.87，主唱保留决定总分。纯音频对照得 19.03，和正式模型答卷分开标注。",
-    control: "把核定参考声音回封可得 100，用于检查评分上限。该参考来自经过人工审听的提取结果。原看板保留素材署名，影像许可版本仍待核对。",
+    control: "把核定参考声音回封可得 100，用于检查评分上限。该参考来自经过人工审听的提取结果。KVVAS 演出，live moments 拍摄，原片 00:38–01:08 节选。来源标注为 CC BY-SA，具体版本待核对。",
     clips: [["输入 · 现场原声",live+"input.mp4"],["模型答卷 · Astra",live+"lead_vocal.mp4"]],
-    sources: [["原题视听看板",live],["半秒窗口评分 JSON",live+"scores.json"]]
+    sources: [["影像来源 · live moments","https://www.yiny.org/w/pEPatb6kCZ4bzx6jrck3uw"],["原题视听看板",live],["半秒窗口评分 JSON",live+"scores.json"]]
   }
 };
 
@@ -173,14 +173,10 @@ const guide = {
 const list = ids.flatMap(id=>snapshot[id].history.map(r=>[id,r]));
 function overview(){
   return `<div class="intro"><div><p class="kicker">OMNIALE &nbsp; / &nbsp; AV BENCHMARK</p>
-    <h1>视听任务评测</h1><p>逐段对照输入素材、模型成片与评分依据。</p></div>
+    <h1>视听任务评测</h1><p>点开题目查看交付和评分，或从下方时间码直接播放关键片段。</p></div>
     <div class="tally">${[[4,"评测任务"],[5,"模型答卷"],[1,"对照实验"]].map(([n,t])=>`<div><b>${n}</b>${t}</div>`).join("")}</div></div>
-    <div class="case-grid">${ids.map(id=>{
-      const [title,time,desc,,rule]=guide[id];
-      return `<a class="case-card case-theme-${id}" href="#q${id}"><div class="poster">${cover(id)}<span>Q${id}</span><time>${time}</time></div>
-        <div class="card-body"><h3>${title}</h3><p>${desc}</p></div><div class="card-foot"><strong>${rule}</strong><b>→</b></div></a>`;
-    }).join("")}</div>
-    <section class="section"><div class="heading"><h2>答卷表现</h2><div class="tabs" aria-label="筛选答卷">${["全部","Sol","Astra","纯音频基线"].map((n,i)=>`<button data-model="${n}" aria-pressed="${!i}">${n}</button>`).join("")}</div></div>
+    <div class="case-grid">${ids.map(scoreCard).join("")}</div>
+    <section class="section"><div class="heading"><h2>成绩明细</h2><div class="tabs" aria-label="筛选答卷">${["全部","Sol","Astra","纯音频基线"].map((n,i)=>`<button data-model="${n}" aria-pressed="${!i}">${n}</button>`).join("")}<button data-export="all">导出 CSV ↓</button></div></div>
     <div class="summary panel">${list.map(([id,r],i)=>`<a data-author="${scoreName(r)}" class="overview-row case-theme-${id}" href="#q${id}/results">
       <strong><em>Q${id}</em>${guide[id][0]}</strong><span>${scoreName(r)}</span><div><progress value="${r.score}" max="100"></progress><b class="num">${fmt(r.score)}</b></div>
       <span>${scoreBasis(id,r)}</span><small>${["视觉 16.20，拟音 32.08，按 85 / 15 加权。","制作质量满分，原片细节保留 4/14 项。","仅保留 1/14 项原片细节，另丢两项制作分。","三版画面均通过，左侧增强得分最高。","主唱保留比去干扰低约 1 分。","去干扰达到 27.39，主唱保留仅 19.03。"][i]}</small><b>↗</b></a>`).join("")}</div>
@@ -189,7 +185,7 @@ function overview(){
 function moments(id){
   return ({
     22:[[0,"持续水车"],[1.83,"弹珠跌落"],[6.6,"两次撞锣"],[8.2,"弹珠聚集"]],
-    23:assets[23].seeks,
+    23:[[11,"队服"],[57,"对话"],[61,"吼声"],[119,"圈数 150"],[131,"圈数 175"],[184,"复速"],[193,"排行榜"]],
     25:[[15,"前段"],[65,"中段"],[115,"尾段"]],
     26:[[3.5,"去干扰最低"],[27,"主唱保留最低"]]
   })[id];
@@ -249,15 +245,20 @@ function wheelDetail() {
       ({L1:"技术项",IF:"指令执行",FP:"原片保真",quality:"制作质量"})[k],v,
       ({L1:16,IF:20,FP:40,quality:24})[k])).join("")}</div></div>`).join("")}</div>
     <details id="wheel-detail"><summary>展开 Sol / Astra 的 35 项判断和证据</summary>
-    <label>筛选评分项 <select class="filter" id="wheel-filter"><option value="all">全部 35 项</option>
+    <div class="searchbar"><label>筛选评分项 <select class="filter" id="wheel-filter"><option value="all">全部 35 项</option>
       <option value="diff">仅看分歧</option><option value="both">共同失分</option><option value="miss">至少一份答卷失分</option><option value="IF">指令执行</option>
       <option value="FP">原片保真</option><option value="quality">制作质量</option>
-    </select></label>
+    </select></label><input id="query" type="search" class="filter" placeholder="搜索时间、问题或评语" aria-label="搜索时间、问题或评语"><span id="hits" role="status"></span><button data-export="23">导出筛选结果 ↓</button></div>
     <div class="table-scroll"><table><thead><tr><th>判断项</th><th>Sol</th><th>Astra</th></tr></thead><tbody id="wheel-rows"></tbody></table></div></details>`;
 }
-function wheelRows(filter) {
-  const shown = wheel.items.filter(r => filter === "all" ||
-    (filter === "diff" ? r.sol.credited!==r.astra.credited : filter==="both" ? !r.sol.credited&&!r.astra.credited : filter === "miss" ? !r.sol.credited || !r.astra.credited : r.id.startsWith(filter+"-")));
+function filteredWheel() {
+  const filter=main.querySelector("#wheel-filter").value, q=main.querySelector("#query").value.trim().toLowerCase();
+  return wheel.items.filter(r => filter === "all" ||
+    (filter === "diff" ? r.sol.credited!==r.astra.credited : filter==="both" ? !r.sol.credited&&!r.astra.credited : filter === "miss" ? !r.sol.credited || !r.astra.credited : r.id.startsWith(filter+"-"))).filter(r=>[r.id,r.scope,r.question,r.sol.text,r.astra.text].join(" ").toLowerCase().includes(q));
+}
+function wheelRows(){
+  const shown=filteredWheel();
+  main.querySelector("#hits").textContent=`${shown.length} / 35 项`;
   document.querySelector("#wheel-rows").innerHTML = shown.map(r => `<tr>
     <td><strong>${safe(r.id)}</strong> · ${/^\d\d:/.test(r.scope)?cue(+r.scope.slice(0,2)*60+Number(r.scope.slice(3,5)),safe(r.scope)):r.scope==="entire film"?"全片":"修改段落"}<p>${safe(r.question)}</p></td>
     ${["sol","astra"].map(m => `<td class="item-result"><span class="item-status ${r[m].credited?"":"miss"}">${fmt(r[m].points)} / ${fmt(r.maximum)}</span>${safe(r[m].text)}</td>`).join("")}</tr>`).join("");
@@ -271,13 +272,13 @@ function showResults(id) {
   if (id === "25") {
     const rows = trio.map((r,i) => `<tr><td>${["中间减弱","左侧增强","保留二重奏"][i]}</td>
       <td class="num">${fmt(r.score)}</td><td>${fmt(r.edit_sdr_db)} dB / ${r.active_windows} 段</td>
-      <td>${fmt(r.edit_points)} / ${fmt(r.gain_points)} / ${fmt(r.window_points)}</td></tr>`).join("");
-    return `<div class="table-scroll"><table><thead><tr><th>交付</th><th>得分</th><th>编辑信噪比 / 有效窗口</th><th>编辑 / 全曲 / 局部分</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+      <td>${r.edit_points.toFixed(3)} / ${r.gain_points.toFixed(3)} / ${r.window_points.toFixed(3)}</td></tr>`).join("");
+    return `<div class="table-scroll"><table><thead><tr><th>交付</th><th>得分</th><th>编辑信噪比 / 有效窗口</th><th>编辑 / 全曲 / 局部分</th></tr></thead><tbody>${rows}</tbody></table></div><p class="muted">分项显示三位小数，成绩按未舍入值计算。</p>`;
   }
   return `<div class="bars">${bar("Astra · R",row.R,100)}${bar("Astra · C",row.C,100)}</div>
     <details open id="concert-detail"><summary>60 个半秒窗口 · 选择一段查看得分</summary>
-    <div class="legend"><span><i></i>主唱保留 R</span><span><i></i>干扰去除 C</span></div>
-    <div class="window-scroll"><div class="windows" aria-label="半秒窗口评分">${concert.map((r,i) =>
+    <div class="legend"><span><i></i>主唱保留 R</span><span><i></i>干扰去除 C</span><button data-export="26">导出 60 段 CSV ↓</button></div>
+    <div class="window-scroll"><div class="scale">${[0,5,10,15,20,25,30].map(n=>`<span>${n}s</span>`).join("")}</div><div class="windows" aria-label="半秒窗口评分">${concert.map((r,i) =>
       `<button class="window-button" title="${r.start_s}–${r.end_s} 秒" type="button" data-window="${i}" aria-pressed="false" aria-label="${r.start_s} 到 ${r.end_s} 秒，R ${fmt(r.R)}，C ${fmt(r.C)}">
       <span style="height:${r.R ?? 0}%;visibility:${r.R==null?"hidden":"visible"}"></span><span style="height:${r.C ?? 0}%"></span></button>`).join("")}</div></div>
     <p id="window-readout" aria-live="polite">选择窗口查看数值。没有登记 R 的窗口显示为 —。</p><div class="seek" id="win-actions"></div></details>`;
@@ -290,20 +291,99 @@ function scoring(id,d) {
       `<li><strong>${label} · ${weight} 分</strong><p>${text}</p></li>`).join("")}</ul>
     <p class="note">${d.gate}</p></div>`;
 }
-function media(d,id) {
-  return `<div class="panel media-layout"><div>
-    <div class="screen"><video id="player" aria-label="任务视频" controls playsinline preload="none"></video>
-      <button class="play-cover" type="button" data-clip="0">${cover(id)}<span aria-hidden="true">▶</span><strong>${d.clips[0][0]}</strong></button></div>
-    <div class="seek">${moments(id).map(([sec,label]) =>
-      `<button type="button" data-seek="${sec}">${sec} 秒 · ${label}</button>`).join("")}</div>
-    <p class="media-status" id="media-status" aria-live="polite">选择素材开始播放。</p>
-    </div><div><h3>对照提示</h3><p class="muted">${guide[id][5]}</p>${id==="23"?fullLink(d.sources[0]):'<label class="sync"><input type="checkbox" checked id="sync"> 切换视频时保留播放位置</label>'}
-    <div class="media-actions">${d.clips.map(([label],i) =>
-      `<button type="button" data-clip="${i}" aria-pressed="false">${label}</button>`).join("")}</div>
-    <a id="direct-media" href="${safe(d.clips[0][1])}" target="_blank" rel="noopener">单独打开当前视频 ↗</a><div class="seek"><button type="button" data-repeat aria-pressed="false">循环当前 3 秒</button><button type="button" data-reset>从头播放</button></div>
-    </div></div>`;
-}
 
+const insight = {
+  22: ["视觉复现拖低了总分","视觉原始分 16.20，拟音 32.08。视觉占总分的 85%。","看两次撞锣",6.6,1],
+  23: ["相同指令完成度，差了 20.27 分","两份答卷都完成 13 项指令。仅原片保真一项，Sol 就多得 8.57 分。","听两份都失分的台词",61,0],
+  25: ["目标是二重奏，第三声部仍在","中间小提琴只降低 9.55 dB，左侧小提琴也被压低了 2.25 dB。","试听二重奏",65,3],
+  26: ["主唱保留限制了总分","Astra 比纯音频基线多得 4.85 分。27 秒处的主唱保留分最低。","听主唱损失最重的一段",27,1]
+};
+function scoreCard(id){
+  const [title,time,desc]=guide[id], [lead,why,cta,t,clip]=insight[id];
+  return `<article class="case-card case-theme-${id}">
+    <a href="#q${id}" class="case-entry"><div class="poster">${cover(id)}<span>Q${id}</span><time>${time}</time></div>
+    <div class="card-body"><h3>${title}<span aria-hidden="true">↗</span></h3><p>${desc}</p>
+    <div class="compact-score">${snapshot[id].history.map(r=>`<div>${scoreName(r)} <b>${fmt(r.score)}</b></div>`).join("")}</div>
+    <small>${id==="22"?"历史答卷 v3.1.1":id==="23"?"历史答卷 · v4 重算":guide[id][4]}</small></div></a>
+    <div class="review"><strong>${lead}</strong><p>${why}</p></div>
+    <a class="card-foot" href="#q${id}/media/${clip}/${t}"><strong>▶　${cta}</strong><time>${clock(t)}</time></a></article>`;
+}
+function exportCSV(id){
+  let rows,filename;
+  if(id==="23"){
+    rows=[["判断项","片段","问题","满分","Sol 得分","Sol 证据","Astra 得分","Astra 证据"],...filteredWheel().map(r=>[r.id,r.scope,r.question,r.maximum,r.sol.points,r.sol.text,r.astra.points,r.astra.text])];
+    filename="Q23-v4";
+  } else if(id==="26"){
+    rows=[["起始秒","结束秒","主唱保留 R","干扰去除 C"],...concert.map(r=>[r.start_s,r.end_s,r.R,r.C])];
+    filename="Q26-Astra";
+  } else {
+    rows=[["题号","任务","答卷","得分","评分依据","当前题包"],...list.filter((_,i)=>!main.querySelectorAll("[data-author]")[i].hidden).map(([k,r])=>[k,guide[k][0],scoreName(r),fmt(r.score),scoreBasis(k,r),snapshot[k].revision])];
+    filename="OmniALE";
+  }
+  const csv=rows.map(row=>row.map(x=>`"${String(x??"").replace(/"/g,'""')}"`).join(",")).join("\r\n");
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob(["\uFEFF",csv],{type:"text/csv;charset=utf-8"}));
+  a.download=filename+"-scores.csv";
+  a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+}
+function clock(t){
+  return [Math.floor(t/60),Math.floor(t%60)].map(x=>String(x).padStart(2,"0")).join(":")+(t%1?String(Math.round((t%1)*100)/100).slice(1):"");
+}
+const timeInSeconds=s=>s.split(":").reduce((a,x)=>a*60+Number(x),0);
+function context(id,t,i){
+  if(id==="23"){
+    const items=wheel.items.filter(r=>{
+      const [a,b]=r.scope.split("–");
+      return b&&timeInSeconds(a)<=t&&(b==="end"||timeInSeconds(b)>t);
+    });
+    const row=(x,m)=>`<span class="${x[m].credited?"yes":"no"}">${m==="sol"?"Sol":"Astra"} ${x[m].credited?"✓":"×"}</span>`;
+    if(!items.length) return `<h3>这段没有单独的时间标注</h3><p>全片还要检查画面文字、角色一致性、镜头衔接与混音。下方可搜索全部 35 项记录。</p>`;
+    return items.map(x=>`<div class="observation"><small>${x.id}　${x.scope}</small><strong>${safe(x.question)}</strong>${row(x,"sol")}${row(x,"astra")}<details><summary>评审依据</summary><p>Sol · ${safe(x.sol.text)}</p><p>Astra · ${safe(x.astra.text)}</p></details></div>`).join("");
+  }
+  if(id==="26"){
+    const w=concert[Math.min(59,Math.floor(t*2))];
+    return `<h3>${w.start_s}–${w.end_s} 秒 · Astra</h3>
+    ${[["主唱保留",w.R],["干扰去除",w.C]].map(([k,v])=>`<div class="metric"><strong>${k}</strong><b>${fmt(v)}</b></div><progress value="${v??0}" max="100"></progress>`).join("")}
+    <p>${w.R==null?"参考人声音量较低，本段只计干扰去除。":w.R<w.C?"这半秒主唱保留较弱，切换原声听起音和尾音是否完整。":"这半秒干扰去除较弱，对照现场原声听伴奏与观众声是否残留。"}</p>`;
+  }
+  if(id==="25"){
+    if(i===0) return `<h3>混音中的三位演奏者</h3><p>从左到右是小提琴、小提琴、大提琴。请切到任意一版答卷，查看目标和实际音量。</p>${trio.map((r,j)=>`<div class="metric"><strong>${["中间减弱","左侧增强","保留二重奏"][j]}</strong><b>${fmt(r.score)} 分</b></div>`).join("")}`;
+    const j=(i-1)%3,r=trio[j];
+    return `<h3>${i>3?"同版 Sol 答卷":"Sol 答卷"} ${j+1} · ${fmt(r.score)} 分</h3><p>全曲增益 · 目标 → 实测（dB）</p>
+    ${r.gain_db.map((x,k)=>`<div class="metric"><strong>${["左侧小提琴","中间小提琴","右侧大提琴"][k]}</strong><b>${[[0,-6,0],[4,0,0],[0,"移除",0]][j][k]} → ${fmt(x)}</b></div>`).join("")}
+    <p>编辑还原 ${fmt(r.edit_points)} / 60<br>全曲增益 ${fmt(r.gain_points)} / 25<br>局部增益 ${fmt(r.window_points)} / 15</p>`;
+  }
+  const events=[[0,"水车与弹珠","水车运转声应贯穿整段，离开画面时也应保持可听。"],[1.83,"弹珠跌落","观察弹珠错过接缝后进入水车漏斗，听碰撞声能否跟上落点。"],[6.6,"两次撞锣","约 6.9 和 7.3 秒分别发生撞击。留意两次起音，以及锣链是否随撞击依次摆动。"],[8.2,"弹珠聚集","8.20–8.87 秒检查弹珠群整体位置和范围。无需给每对相邻弹珠额外配音。"]];
+  const [,name,desc]=events.filter(x=>x[0]<=t).pop();
+  return `<h3>${name}</h3><p>${desc}</p><div class="metric"><strong>Sol 视觉贡献</strong><b>13.77 / 85</b></div><div class="metric"><strong>Sol 拟音贡献</strong><b>4.81 / 15</b></div><p>以上为历史整卷分项。片段用于对照动作与声音。</p>`;
+}
+function media(d,id) {
+  const options=d.clips.map(([label],i)=>`<option value="${i}">${label}</option>`).join("");
+  return `<div class="panel media-layout">
+    <div class="desk">
+      <div class="deskbar"><strong>音视频对照</strong><button data-compare aria-pressed="false" ${id==="23"?"disabled":""}>双画面对照</button>
+      <button data-share>复制片段链接</button></div>
+      <div class="viewports">
+        <div><div class="screen"><video id="player" aria-label="主视频" controls playsinline preload="none"></video>
+        <button class="play-cover" type="button" data-clip="0">${cover(id)}<span aria-hidden="true">▶</span><strong>${d.clips[0][0]}</strong></button></div>
+        <label class="source-select">A<select id="primary" aria-label="主视频">${options}</select></label></div>
+        <div id="secondary" hidden><div class="screen"><video id="peer" aria-label="对照视频" playsinline muted preload="none"></video></div>
+        <label class="source-select">B<select id="partner" aria-label="对照视频">${options}</select></label></div>
+      </div>
+      <div class="transport"><div class="seek">${moments(id).map(([sec,label])=>cue(sec,clock(sec)+" "+label)).join("")}</div>
+      <div class="seek"><button data-repeat aria-pressed="false">循环当前 3 秒</button><button data-reset>从头播放</button><button data-sound hidden>听 B</button>
+      <label class="sync"><input type="checkbox" checked id="sync"> 切换时保留进度</label></div></div>
+      <div class="feedback"><span class="media-status" id="media-status" aria-live="polite">选择时间点或按播放键开始。</span><a id="direct-media" href="${safe(d.clips[0][1])}" target="_blank" rel="noopener">单独打开 A ↗</a></div>
+      <p class="muted" id="peer-status" role="status"></p><p class="muted" id="share-status" role="status"></p>
+    </div>
+    <aside class="evidence">
+      <div class="evidence-title"><b>对照笔记</b><time id="now">00:00</time></div>
+      <div id="annotation">${context(id,0,0)}</div>
+      ${id==="23"?`<div class="local">${fullLink(d.sources[0])}<label>载入本地原片<input id="original" type="file" accept="video/*"></label><p>仅在本机播放。选择有权使用的 199 秒原片后可开启双画面。</p></div>`:`<p class="muted">${guide[id][5]}</p>`}
+      <a href="#q${id}/results">完整评分分析 ↓</a>
+    </aside></div>`;
+}
 
 const workflow={
   22:[["搭建真实几何体","按 ID 标记可编辑物体，重建运镜、遮挡和状态变化。参考帧不能当成片底图。"],["按接触点排声音","水车全程可听，两次锣声分别处理。持续运动可分段铺音，环境声可选。"],["复现工程与混音","检查隔离重渲、事件编辑、分轨求和和封装音轨。每份 WAV 为 48 万帧立体声 PCM16。"]],
@@ -347,22 +427,166 @@ function bindDetail(id) {
     repeat.textContent=at==null?"循环当前 3 秒":"关闭循环";
   }
   player.addEventListener("timeupdate",()=>{
-    if(loop!=null && player.currentTime>=loop+3) player.currentTime=loop;
+    if(loop!=null && (player.currentTime>=loop+3 || player.currentTime<loop-.1)) player.currentTime=loop;
   });
   player.addEventListener("ended",()=>{
-    if(loop!=null){ player.currentTime=loop; player.play().catch(()=>{}); }
+    if(loop!=null&&loop<player.duration){ player.currentTime=loop; player.play().catch(()=>{}); }
   });
   let selected = -1;
   let jumpTo = null;
+
+  const primary=main.querySelector("#primary"),peer=main.querySelector("#peer"),other=main.querySelector("#partner");
+  const compare=main.querySelector("[data-compare]"),sound=main.querySelector("[data-sound]");
+  const warning=main.querySelector("#peer-status"), annotation=main.querySelector("#annotation");
+  let localURL, dual=false, lastNote="",lastSide,mutedBefore=false;
+  const position=()=>jumpTo??player.currentTime;
+  const suggested=i=>id==="25"&&i>0?(i>3?i-3:i+3):i===0?1:0;
+  other.value="1";
+  function note(t){
+    const i=+primary.value;
+    const content=context(id,t,i);
+    if(lastNote!==content){
+      annotation.innerHTML=content;
+      annotation.scrollTop=0;
+      lastNote=content;
+    }
+    main.querySelector("#now").textContent=clock(Math.floor(t*10)/10);
+  }
+  function audio(usePeer){
+    peer.muted=!usePeer;
+    player.muted=usePeer||mutedBefore;
+    sound.textContent=usePeer?"切回 A 声音":"切到 B 声音";
+    sound.setAttribute("aria-pressed",String(usePeer));
+  }
+  function align(force=false){
+    if(!dual||!peer.readyState) return;
+    const t=position();
+    if(force||Math.abs(peer.currentTime-t)>.18) peer.currentTime=Math.min(t,peer.duration);
+    if(peer.playbackRate!==player.playbackRate)peer.playbackRate=player.playbackRate;
+    if(player.paused||player.readyState<3) peer.pause();
+    else if(peer.paused&&!peer.ended) peer.play().catch(err=>{
+      if(err.name==="NotAllowedError") warning.textContent="浏览器暂停了 B，请重新播放 A。";
+    });
+  }
+  function changePeer(){
+    const i=+primary.value;
+    if(!dual) return;
+    for(const o of other.options)o.disabled=+o.value===i;
+    if(+other.value===i||!other.value) other.value=String(suggested(i));
+    const src=id==="23"?localURL:d.clips[+other.value][1];
+    if(lastSide===src)return;
+    lastSide=src;
+    warning.textContent="正在加载对照视频 B…";
+    peer.src=src;
+    peer.preload="auto";
+    peer.load();
+  }
+  function toggle(enabled){
+    if(enabled) mutedBefore=player.muted;
+    dual=enabled;
+    main.querySelector("#secondary").hidden=!dual;
+    main.querySelector(".media-layout").classList.toggle("paired",dual);
+    compare.setAttribute("aria-pressed",String(dual));
+    compare.textContent=dual?"返回单画面":"双画面对照";
+    sound.hidden=!dual;
+    if(dual){
+      other.value=String(suggested(+primary.value));
+      changePeer();
+      if(selected<0) selectClip(+primary.value,position());
+    }else{
+      audio(false);
+      peer.pause();
+      peer.removeAttribute("src");
+      peer.load();
+      lastSide=null;
+      warning.textContent="";
+    }
+  }
+  main.querySelector("#original")?.addEventListener("change",e=>{
+    const file=e.target.files[0];
+    if(!file) return;
+    if(localURL)URL.revokeObjectURL(localURL);
+    localURL=URL.createObjectURL(file);
+    compare.disabled=false;
+    other.replaceChildren(new Option("本地原片","1"));
+    if(dual) changePeer();
+    else toggle(true);
+  });
+  events.signal.addEventListener("abort",()=>{
+    peer.pause();
+    peer.removeAttribute("src");
+    peer.load();
+    if(localURL) URL.revokeObjectURL(localURL);
+  });
+  peer.addEventListener("loadedmetadata",()=>{
+    if(!dual)return;
+    if(id==="23"&&Math.abs(peer.duration-199.076)>1){
+      toggle(false);
+      compare.disabled=true;
+      warning.textContent="时长与 199 秒原片不匹配，请重新选择。";
+      return;
+    }
+    align(true);
+  });
+  peer.addEventListener("canplay",()=>{
+    if(!dual)return;
+    warning.textContent="以 A 的进度为准。两路视频可能因网络缓冲短暂错位。";
+    align();
+  });
+  peer.addEventListener("error",()=>{
+    if(dual){toggle(false);warning.textContent="无法解码 B，请确认视频可用或换用其他浏览器。";}
+  });
+  player.addEventListener("pause",()=>peer.pause());
+  player.addEventListener("waiting",()=>peer.pause());
+  player.addEventListener("playing",()=>align());
+  player.addEventListener("ratechange",()=>align());
+  player.addEventListener("seeked",()=>{align(true);note(position())});
+  player.addEventListener("timeupdate",()=>{align();note(position())});
+  player.addEventListener("volumechange",()=>{
+    if(dual&&!player.muted){mutedBefore=false;audio(false)}
+    peer.volume=player.volume;
+  });
+  other.addEventListener("change",changePeer);
+  primary.addEventListener("change",()=>{
+    const sync=main.querySelector("#sync").checked;
+    if(!sync)setLoop(null);
+    selectClip(+primary.value,sync?(loop??position()):0);
+  });
+  compare.addEventListener("click",()=>toggle(!dual));
+  sound.addEventListener("click",()=>{mutedBefore=false;audio(peer.muted)});
+  main.querySelector("[data-share]").addEventListener("click",async()=>{
+    const msg=main.querySelector("#share-status");
+    const url=new URL(location.href);
+    url.hash=`q${id}/media/${primary.value}/${player.ended?0:Math.floor(position()*100)/100}`;
+    try{
+      await navigator.clipboard.writeText(url.href);
+      msg.textContent="已复制 A 的视频和时间点链接。";
+    }catch{
+      const field=document.createElement("input");
+      field.readOnly=true;
+      field.value=url.href;
+      msg.replaceChildren(field);
+      field.select();
+    }
+  });
+  openClip=(clip,t)=>{
+    if(!Number.isInteger(clip)||clip<0||clip>=d.clips.length||!Number.isFinite(t)||t<0||t>=({22:10,23:199.03,25:130.93,26:30})[id])return;
+    setLoop(null);
+    selectClip(clip,t);
+  };
+
   function selectClip(i, time) {
     main.querySelector(".play-cover").hidden = true;
-    if (selected !== i) {
+    primary.value=String(i);
+    note(time??position());
+    changePeer();
+    if (selected !== i || player.error) {
+      peer.pause();
       const [name,url] = d.clips[i];
       selected = i;
       direct.href = url;
       status.textContent = "正在打开 " + name;
       player.src = url;
-      main.querySelectorAll(".media-actions [data-clip]").forEach(el => el.setAttribute("aria-pressed",String(Number(el.dataset.clip) === i)));
     }
     if (time != null) {
       jumpTo = time;
@@ -378,6 +602,7 @@ function bindDetail(id) {
   player.addEventListener("loadedmetadata",() => {
     if (jumpTo != null) { player.currentTime = jumpTo; jumpTo = null; }
     if (selected >= 0) status.textContent = d.clips[selected][0];
+    align(true);
   });
   player.addEventListener("waiting",()=>{
     if(selected>=0) status.textContent="正在缓冲 "+d.clips[selected][0]+"，也可以单独打开视频。";
@@ -397,14 +622,14 @@ function bindDetail(id) {
       selectClip(+b.dataset.clip,sync?(loop??jumpTo??player.currentTime):0);
     }
     if("repeat" in b.dataset){
-      setLoop(loop==null?(jumpTo??player.currentTime):null);
+      setLoop(loop==null?(player.ended?0:(jumpTo??player.currentTime)):null);
       if(loop!=null) selectClip(Math.max(0,selected),loop);
     }
     if("seek" in b.dataset||"reset" in b.dataset){
       const time=Number(b.dataset.seek||0);
       if(loop!=null) setLoop(time);
       selectClip(b.dataset.target==null?Math.max(0,selected):+b.dataset.target,time);
-      if(!b.closest(".media-layout")) player.closest(".screen").scrollIntoView({block:"center"});
+      if(!b.closest(".media-layout")) player.closest(".media-layout").scrollIntoView({block:"center"});
     }
     if ("window" in b.dataset) {
       const w = concert[Number(b.dataset.window)];
@@ -416,13 +641,18 @@ function bindDetail(id) {
     }
   }, { signal: events.signal });
   if (id === "23") {
-    wheelRows("all");
-    main.querySelector("#wheel-filter").addEventListener("change",e => wheelRows(e.target.value));
+    wheelRows();
+    main.querySelector("#query").addEventListener("input",wheelRows);
+    main.querySelector("#wheel-filter").addEventListener("change",wheelRows);
   }
 }
-let active, events;
+main.addEventListener("click",e=>{
+  const btn=e.target.closest("[data-export]");
+  if(btn)exportCSV(btn.dataset.export);
+});
+let active, events, openClip;
 function route() {
-  const [key,part] = location.hash.slice(1).split("/");
+  const [key,part,clip,sec] = location.hash.slice(1).split("/");
   if (key === "main" && active!==undefined) return;
   const id = /^q\d+$/.test(key) && assets[key.slice(1)] ? key.slice(1) : null;
   if (active !== id) {
@@ -445,6 +675,7 @@ function route() {
     document.title = id ? assets[id].name + " · OmniALE" : "视听任务评测 · OmniALE";
     
   }
+  if(id&&part==="media"&&sec!=null) openClip(Number(clip),Number(sec));
   if (!part) window.scrollTo(0,0);
   if (part) document.getElementById(key+"/"+part)?.scrollIntoView({block:"start"});
 }
