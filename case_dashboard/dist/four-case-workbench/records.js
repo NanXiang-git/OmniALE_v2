@@ -2,12 +2,8 @@ window.reviewRecords = {
   "snapshot": {
     "22": {
       "title": "三维联动动画重建与同步拟音",
-      "revision": "3.1.3-lagoon-cluster",
-      "scoring": "visual85-sfx15-lagoon-v313",
-      "signoff": [
-        "xsy",
-        "zyz"
-      ],
+      "revision": "3.1.4-no-rgb-gate",
+      "scoring": "visual85-sfx15-lagoon-v314",
       "history": [
         {
           "model": "gpt-6.2-sol",
@@ -17,19 +13,12 @@ window.reviewRecords = {
           "audio": 32.08473063307061,
           "revision": "3.1.1-cue-foley-required-priority"
         }
-      ],
-      "receipt": "366b87be8e54b524c2394c82f88beca22ff9789e1f4a2e86b08717f2960aafcd",
-      "inputs": 72,
-      "gt": 9
+      ]
     },
     "23": {
       "title": "轮胎躲避",
-      "revision": "1.0.0-admission",
-      "scoring": "av-wheel-equal-within-group-v4",
-      "signoff": [
-        "xsy",
-        "zyz"
-      ],
+      "revision": "1.0.1-admission",
+      "scoring": "av-wheel-equal-within-group-v4-replay-output",
       "history": [
         {
           "model": "Sol",
@@ -77,19 +66,12 @@ window.reviewRecords = {
             }
           }
         }
-      ],
-      "receipt": "e60c964b5d835a57647e360bc593a7002d3af1780f92e5fa22d58d1b4df040ad",
-      "inputs": 2,
-      "gt": 7
+      ]
     },
     "25": {
       "title": "《春》三重奏独立音轨编辑",
       "revision": "1.0.0-admission",
       "scoring": "urmp-objective-v1",
-      "signoff": [
-        "xsy",
-        "zyz"
-      ],
       "history": [
         {
           "model": "Sol",
@@ -100,19 +82,12 @@ window.reviewRecords = {
             9.26
           ]
         }
-      ],
-      "receipt": "dd371ca0bda64af5ddbcaf8ee3cd93d2970d6b7364cf0472d2c3de4ccec91b17",
-      "inputs": 2,
-      "gt": 7
+      ]
     },
     "26": {
       "title": "KVVAS 演唱会主唱提取",
       "revision": "2.0.0-admission",
       "scoring": "lead-reference-min-v2",
-      "signoff": [
-        "xsy",
-        "zyz"
-      ],
       "history": [
         {
           "model": "Astra",
@@ -126,10 +101,7 @@ window.reviewRecords = {
           "R": 19.0269,
           "C": 27.3853
         }
-      ],
-      "receipt": "f9df6497ede56e8fe793535263d860a3ca35798d167bc98491bc0994314f5d34",
-      "inputs": 2,
-      "gt": 2
+      ]
     }
   },
   "wheel": {
