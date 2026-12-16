@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>弦乐五重奏扒谱 · OmniALE</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;color:#192d2b;font:14px/1.6 system-ui,'Microsoft YaHei',sans-serif;font-variant-numeric:tabular-nums;background:#fcfdfb}main,header{max-width:1150px;margin:auto;padding:0 24px}header,.row,.stats,.pair,footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header{height:60px;border-bottom:1px solid #ccd7d2}strong{font-size:19px}a,summary,label{color:#006959;cursor:pointer}a:hover,label:hover{text-decoration:underline}small,p,footer{color:#526665;font-size:13px}h1{font-size:29px;margin:24px 0 3px}p{margin:5px 0 14px}h2{font-size:18px;margin:0}h2 span{color:#00846b;font:14px monospace;margin-right:10px}section,footer{border-top:1px solid #ccd7d2;padding:22px 0}.stats{background:#133b34;color:white;padding:17px 22px;margin:18px 0 25px;border-radius:6px}.stats div{flex:1;min-width:110px}.stats small{color:#cce7dc;display:block}.stats b{font-size:23px;font-weight:550}.stats div:first-child{color:#b0edbd;flex:1.5}.pair{align-items:flex-start;gap:36px}.pair>div{flex:1;min-width:0}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;text-align:left;white-space:nowrap;margin-top:10px}td,th{padding:10px 12px;border-bottom:1px solid #e1e9e6}th{font-size:12px;color:#556965;background:#f0f5f1;font-weight:500}td:first-child{font-weight:600}td:last-child{text-align:right}th:last-child{text-align:right}#heat{display:grid;grid-template-columns:105px repeat(9,1fr) 56px;gap:4px;text-align:center;align-items:center;min-width:630px;margin:10px 0}button{font:inherit;border:0;cursor:pointer;color:inherit;border-radius:3px;padding:8px 0}button:hover,button[aria-pressed=true]{outline:2px solid #b94b12;outline-offset:-2px}#heat b{text-align:left;font-size:13px}#heat small{font-size:12px}#focus{background:#eff5f0;border-left:3px solid #00916d;padding:10px 14px;margin:12px 0 0}label{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600}label:focus-within{outline:2px solid}input{position:absolute;width:1px;height:1px;opacity:0}video{width:100%;max-height:460px;background:#101716;margin-top:14px}article{display:grid;grid-template-columns:134px 1fr 64px;align-items:center;gap:12px;margin:12px 0;font-size:13px}article b{text-align:right}i{background:#e6efeb;height:9px}i span{display:block;height:100%;background:#09816a}#checks i span{background:#bd672f}details{padding:12px 0}summary{font-weight:600}#err{color:#b34020}footer{padding-bottom:40px}@media(max-width:720px){main,header{padding:0 15px}h1{font-size:23px}.pair{display:block}.pair>div+div{margin-top:26px}.stats{padding:14px;display:grid;grid-template-columns:1fr 1fr}.stats b{font-size:19px}article{grid-template-columns:114px auto 60px;gap:7px}header{font-size:12px}strong{font-size:16px}td,th{padding:8px}#heat{min-width:610px}}
+</style>
+<header><strong>OmniALE　/　音乐评测</strong><small>URMP 44　·　K. 515</small></header>
+<main><h1>基于演奏者视觉定位的合奏扒谱</h1><p>莫扎特 · C 大调弦乐五重奏　 /　极难版　 /　GPT-6.2-sol · xhigh</p>
+<div class="stats"><div><small>不限时重跑 · 总分</small><b id="score">待评分</b></div><div><small>评分时长</small><b>90 秒</b></div><div><small>演奏者</small><b>5 人</b></div><div><small>参考起音</small><b>1,005</b></div><div><small>同类乐器重点音</small><b>345</b></div></div>
+<div class="row"><h2><span>01</span>两轮对比</h2><label>导入评分 JSON<input id="file" type="file" accept=".json"></label></div><div id="err" role="alert"></div>
+<div class="scroll"><table><thead><tr><th>轮次</th><th>开始时间 · 北京</th><th>耗时</th><th>交付</th><th>状态</th><th>得分 / 100</th></tr></thead><tbody><tr><td>02 · 不限时</td><td>12-16 09:57</td><td id="time">待结算</td><td id="files">待核对</td><td id="state">已启动</td><td id="total">—</td></tr><tr><td>01 · 限时</td><td>12-15 23:25</td><td>60 分钟</td><td>0 / 3</td><td>超时未交卷</td><td>0.00</td></tr></tbody></table></div>
+<p id="info">2026-12-16 09:57 启动不限时重跑。首轮缺少 notes.csv，未计算逐音 F1；5 次网关超时共占 314.6 秒。</p>
+<section><div class="row"><h2><span>02</span>五声部起音分布</h2><label>载入本地演奏视频<input id="clip" type="file" accept="video/*"></label></div>
+<p>参考标注 · 每格 10 秒，颜色越深起音越多。P1 至 P5 按画面从左至右排列。</p><div class="scroll"><div id="heat"></div></div><div id="focus" aria-live="polite"></div><video id="video" hidden controls playsinline></video>
+<div id="players" class="scroll"></div></section>
+<section class="pair"><div><h2><span>03</span>七项评分</h2><p id="legend">各项分值上限，共 100 分</p><div id="weights"></div></div><div><h2><span>04</span>评分器校准</h2><p>对参考答卷作受控修改 · 得分 / 100</p><div id="checks"></div></div></section>
+<section><h2><span>05</span>题目与判分</h2><p>从 94 秒的 1080p 原座次视频和单声道混音中，恢复每人的实际演奏。仅计入视频 [2, 92) 秒起音的音符，允许尾音延续至第 94 秒。</p>
+<details><summary>交付要求与时间容差</summary><p>notes.csv：演奏者、MIDI 音高、起止秒数。performance.mid：五条独立音轨，保留实际时间。score.musicxml：五个声部，包含节拍、小节、休止与连音。</p><p>按音高和时间一对一匹配，起音容差 80 毫秒，止音容差为 100 毫秒与参考时值 20% 中较大者。MIDI 和 MusicXML 的一致性按各声部起音 F1 加权。</p></details>
+<details><summary>同类乐器重点片段与标注</summary><p>两把小提琴和两把中提琴分别以整秒分段，单人演奏、声部交叉或齐奏累计达到 200 毫秒时纳入。参考音符来自 URMP 实奏标注，30 个近半音分界的音允许相邻两种音高。AV 依赖已人工审核。</p></details></section>
+<footer><span>OmniALE · quintet-1 · 2026.12</span><a href="https://labsites.rochester.edu/air/projects/URMP.html">URMP 数据来源 ↗</a></footer></main>
+<script>
+const $=id=>document.getElementById(id),heat=$('heat'),v=$('video'),sum=a=>a.reduce((x,y)=>x+y,0);
+const notes=[[38,16,22,22,26,26,28,32,25],[32,20,11,21,27,16,13,23,28],[26,18,11,23,22,18,12,20,43],[26,26,23,22,29,20,15,17,44],[24,18,23,13,23,16,13,19,15]];
+const names=['小提琴 I','小提琴 II','中提琴 I','中提琴 II','大提琴'],start=j=>2+10*j;
+let selected=0;
+function choose(i,j,seek=true){selected=j;const t=start(j);heat.querySelectorAll('button').forEach((b,k)=>b.setAttribute('aria-pressed',k%9===j&&(i<0||Math.floor(k/9)===i)));
+$('focus').textContent=`${t} 至 ${t+10} 秒 · 合计 ${sum(notes.map(a=>a[j]))} 个起音　`+(i<0?notes.map((a,k)=>`P${k+1}: ${a[j]}`).join('　'):`P${i+1} ${names[i]}：${notes[i][j]} 个`);if(seek&&v.src)v.currentTime=t}
+heat.innerHTML='<b>演奏者</b>'+notes[0].map((_,j)=>`<small>${start(j)}–${start(j)+10}s</small>`).join('')+'<small>合计</small>';
+notes.forEach((a,i)=>{heat.insertAdjacentHTML('beforeend',`<b>P${i+1} ${names[i]}</b>`);a.forEach((n,j)=>{let b=document.createElement('button');b.textContent=n;b.setAttribute('aria-label',`P${i+1} · ${start(j)}秒起 · ${n}个起音`);b.style.background=`hsl(164 48% ${107-n*1.8}%)`;b.style.color=n>=30?'white':'#132d27';b.onclick=()=>choose(i,j);heat.append(b)});heat.insertAdjacentHTML('beforeend',`<strong>${sum(a)}</strong>`)});choose(-1,0);
+$('clip').onchange=e=>{let f=e.target.files[0];if(!f)return;if(v.src)URL.revokeObjectURL(v.src);v.hidden=false;v.src=URL.createObjectURL(f);v.onloadedmetadata=()=>v.currentTime=start(selected);v.onerror=()=>$('err').textContent='浏览器无法解码此视频。'};
+v.ontimeupdate=()=>{let j=Math.floor((v.currentTime-2)/10);if(j!==selected&&j>=0&&j<9)choose(-1,j,false)};
+const rubric=[['全局音高与起音',15,'global_onset'],['逐人音高与起音',30,'player_onset'],['逐人起止与音高',20,'player_release'],['同类乐器重点音',15,'paired'],['演奏与休止',10,'activity'],['MIDI 一致性',5,'midi'],['MusicXML 一致性',5,'musicxml']];
+function chart(id,rows,max,values){$(id).innerHTML=rows.map(([name,n,key])=>{let x=values?values[key]:n;return `<article>${name}<i><span style="width:${100*x/(values?n:max)}%"></span></i><b>${values?x.toFixed(2)+'/'+n:id==='checks'?n.toFixed(2):n}</b></article>`}).join('')}
+chart('weights',rubric,30);chart('checks',[['标准答案',100],['等价时值单位',100],['只交 CSV',90],['时值压至 25%',77.090771],['交换中提琴',68.95887],['交换小提琴',68.16831],['两组同时交换',37.127179],['复制第一声部',27.587544],['仅第一声部',26.685484],['整体延迟 200 ms',13.634224],['空白答卷',0],['含非数值时间',0]],100);
+function show({run:r,grade:g}){
+if(r.model!=='gpt-6.2-sol'||!r.verified||Math.abs(Date.parse(r.started)-1797386220767)>1000||!Number.isFinite(r.seconds)||g.task_id!=='visual-grounded-ensemble-transcription'||g.revision!=='quintet-1'||!Number.isFinite(g.score)||g.score<0||g.score>100)throw Error();
+let rows='',pct=x=>{if(!Number.isFinite(x)||x<0||x>1)throw Error();return (100*x).toFixed(1)+'%'};
+if(g.components){if(!rubric.every(([,n,k])=>Number.isFinite(g.components[k])&&g.components[k]>=0&&g.components[k]<=n)||Math.abs(sum(rubric.map(a=>g.components[a[2]]))-g.score)>.001)throw Error();
+rows='<table><thead><tr><th>声部</th><th>参考</th><th>提交</th><th>起音 F1</th><th>起止 F1</th><th>活动 F1</th></tr></thead><tbody>'+notes.map((a,i)=>{let x=g.players[i+1];if(x.expected!==sum(a)||!Number.isInteger(x.submitted))throw Error();return `<tr><td>P${i+1}</td><td>${x.expected}</td><td>${x.submitted}</td><td>${pct(x.onset)}</td><td>${pct(x.release)}</td><td>${pct(x.activity)}</td></tr>`}).join('')+'</tbody></table>'}
+else if(g.status!=='invalid_csv'||g.score!==0)throw Error();
+let n=['notes.csv','score.musicxml','performance.mid'].filter(k=>r.files[k]).length;
+$('time').textContent=Math.floor(r.seconds/60)+' 分 '+Math.floor(r.seconds%60)+' 秒';$('files').textContent=n+' / 3';$('state').textContent=r.exit_code!==0?'运行中断':g.status==='ok'?'评分完成':g.status==='partial'?'部分有效':'CSV 无效或缺交';$('total').textContent=$('score').textContent=g.score.toFixed(2);$('players').innerHTML=rows;$('legend').textContent=rows?'不限时重跑 · 得分 / 上限':'各项分值上限，共 100 分';chart('weights',rubric,30,g.components);$('err').textContent='';
+}
+$('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{show(JSON.parse(await f.text()))}catch{$('err').textContent='报告与本轮不匹配，需要不限时重跑的 summary.json。'}};
+const published=null;
+if(published)show(published);
+</script></html>
