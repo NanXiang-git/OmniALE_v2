@@ -30,7 +30,7 @@ def store(p,o):
     t=p.with_suffix('.tmp');t.write_text(json.dumps(o,ensure_ascii=False,indent=2));t.replace(p)
 
 def judge(src,dest):
-    dest.mkdir(exist_ok=True,parents=True);home=Path('/root/.codex');cfg=tomllib.loads((home/'config.toml').read_text());url=cfg['model_providers'][cfg['model_provider']]['base_url'].rstrip('/')+'/responses';key=json.loads((home/'auth.json').read_text())['OPENAI_API_KEY']
+    dest.mkdir(exist_ok=True,parents=True)
     record=dict(params=PARAMS,prompt=PROMPT,detail='high',scale=3,sha256=hashlib.sha256(src.read_bytes()).hexdigest(),part=src.stem)
     manifest=dest/'manifest.json'
     if manifest.exists():assert json.loads(manifest.read_text())==record
@@ -45,17 +45,25 @@ def judge(src,dest):
     for trial in range(1,4):
         result=dest/f'vote{trial}.json'
         if result.exists():votes.append(validate(json.loads(result.read_text()),n));continue
-        for retry in range(4):
+        import os
+        url=os.environ.get('OMNIALE_GEMINI_URL')
+        key=os.environ.get('OMNIALE_GEMINI_KEY')
+        if MODEL!='gemini-4-hydrogen' or not (url and key):return None
+        parts=[{'text':a['text']} if 'text' in a else {'inlineData':{'mimeType':'image/jpeg','data':a['image_url'].split(',',1)[1]}} for a in inputs]
+        for retry in range(3):
             log=dest/f'raw-{trial}-{time.time_ns()}.json'
             try:
-                r=requests.post(url,headers={'Authorization':'Bearer '+key},json={**PARAMS,'input':[dict(role='user',content=inputs)]},timeout=(20,600));log.write_bytes(r.content);r.raise_for_status();data=next((json.loads(line[6:])['response'] for line in r.content.splitlines() if line.startswith(b'data: ') and b'response.completed' in line and json.loads(line[6:]).get('type')=='response.completed'),None) if 'event-stream' in r.headers.get('Content-Type','') else r.json();assert data['status']=='completed' and data['model']==MODEL
-                text=''.join(c['text'] for m in data['output'] if m['type']=='message' for c in m['content'] if c['type']=='output_text')
+                r=requests.post(url.rstrip('/')+'/models/'+MODEL+':generateContent',headers={'x-goog-api-key':key},json={'contents':[{'role':'user','parts':parts}],'generationConfig':PARAMS['generationConfig']},timeout=(15,120))
+                log.write_bytes(r.content);r.raise_for_status();data=r.json();assert data['modelVersion']==MODEL
+                text=''.join(z.get('text','') for z in data['candidates'][0]['content']['parts'] if not z.get('thought'))
                 v=validate(json.loads(text),n);store(result,v);votes.append(v);print(dest,trial,'ok',flush=True);break
             except Exception as e:
                 with (dest/'errors.log').open('a') as fp:print(log.name,type(e).__name__,str(e)[:200],file=fp)
                 print(dest,trial,retry,type(e).__name__,flush=True);time.sleep(2**retry)
     if len(votes)!=3: return None
     majority={k:dict(v=int(sum(v[k]['v'] for v in votes)>=2),evidence=[dict(trial=j,**v[k]) for j,v in enumerate(votes,1) if not v[k]['v']]) for k in KEYS};store(dest/'majority.json',majority);return majority
-if __name__=='__main__':
-    for file in sys.argv[2:]:
-        src=Path(file);judge(src,Path(sys.argv[1])/src.stem)
+
+def formal():
+    global MODEL,PARAMS
+    MODEL='gemini-4-hydrogen'
+    PARAMS=dict(model=MODEL,generationConfig=dict(temperature=0,thinkingConfig=dict(thinkingLevel='HIGH'),responseMimeType='application/json'))

@@ -2,10 +2,34 @@ task_id = "visual-grounded-ensemble-score-reconstruction"
 sensory_tag = "non_speech_omni_native"
 docker_image = "omniale:v1.0"
 requires_gui = false
-author = "OmniALE"
-status = "candidate"
-revision = "1.1.0"
-scoring_revision = "quintet-1.1"
+author = "张逸泽"
+reviewers = []
+wall_time_limit_sec = 18000
+domain = "audio_post_and_sound_engineering"
+source_type = "omni_transformed"
+parent_task_id = ""
+title = "Visual-Grounded Ensemble Score Reconstruction"
+status = "prelabeled"
+revision = "1.1.1"
+scoring_revision = "quintet-1.1.1"
 [av_dependency]
 audio_necessity = "Estimate pitches and performance times from the ensemble mix."
 visual_necessity = "Attribute notes to five fixed screen seats using performer movements. Human review reported complete."
+
+[packaging]
+case_number = "Q44"
+format_version = "omniale-harbor-superset-20261205"
+collection = "development"
+pass_policy = "not_defined_per_specification"
+
+[input_delivery]
+mode = "preloaded_local_materials"
+organizer_only_directory = "organizer"
+preflight = "python3 organizer/verify_materials.py --probe"
+model_source_downloads = false
+preparation_outside_time_budget = true
+
+[admission]
+revision = "rc1"
+independent_review = "pending"
+public_release = false

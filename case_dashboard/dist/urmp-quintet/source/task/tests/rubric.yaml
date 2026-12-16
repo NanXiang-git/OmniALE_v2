@@ -1,0 +1,59 @@
+{
+  "revision": "1.1.1",
+  "task_id": "visual-grounded-ensemble-score-reconstruction",
+  "pass_policy": "not_defined_per_specification",
+  "L0": {
+    "cap": "min(sum,20*valid_pdf_count)",
+    "required": "nonblank distinct staff PDF with usable single-part XML and normalized ink agreement >=0.55"
+  },
+  "L1": {
+    "maximum": 90,
+    "components": {
+      "A": [
+        10,
+        5
+      ],
+      "B": [
+        15
+      ],
+      "C": [
+        20
+      ],
+      "D": [
+        10,
+        6.25,
+        3.75,
+        2.5,
+        2.5
+      ],
+      "E": [
+        1.5,
+        1.5,
+        2
+      ],
+      "F": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "G": [
+        2.5,
+        2.5
+      ]
+    },
+    "onset_ms": 80,
+    "release": "max(100ms,0.20*duration)",
+    "paired_notes": 345,
+    "alignment": "one shared map; see SCORING.md"
+  },
+  "L2": {
+    "maximum": 10,
+    "checklist": "judge_prompts/checklist.json",
+    "vote": "majority of three independent all-page reads per player",
+    "per_item": 0.2,
+    "missing": "pending_judge; score null",
+    "invalid_pdf_credit": 0
+  }
+}

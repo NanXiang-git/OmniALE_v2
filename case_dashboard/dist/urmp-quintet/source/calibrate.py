@@ -1,7 +1,7 @@
 from oracle import part
 from legacy import *
 import xml.etree.ElementTree as X
-from evaluator import evaluate,store
+from engine import evaluate,store
 import shutil,pymupdf as pdf
 from engrave import render
 base=Path('reference');R=split(truth());results=json.loads(Path("qa/calibration.json").read_text()) if Path("qa/calibration.json").exists() else {}

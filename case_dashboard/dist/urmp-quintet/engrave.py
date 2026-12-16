@@ -1,4 +1,4 @@
-"""python /workspace/materials/engrave.py /output/player_1.musicxml [...]"""
+"""python /workspace/materials/engrave.py /workspace/output/player_1.musicxml [...]"""
 import sys,re,io
 from pathlib import Path
 from defusedxml import ElementTree as ET
