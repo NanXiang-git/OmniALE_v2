@@ -1,0 +1,11 @@
+task_id = "visual-grounded-ensemble-score-reconstruction"
+sensory_tag = "non_speech_omni_native"
+docker_image = "omniale:v1.0"
+requires_gui = false
+author = "OmniALE"
+status = "candidate"
+revision = "1.1.0"
+scoring_revision = "quintet-1.1"
+[av_dependency]
+audio_necessity = "Estimate pitches and performance times from the ensemble mix."
+visual_necessity = "Attribute notes to five fixed screen seats using performer movements. Human review reported complete."
